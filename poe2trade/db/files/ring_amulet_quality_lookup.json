@@ -1,0 +1,77 @@
+{
+  "Life": [
+    "# life regeneration per second",
+    "# to maximum life",
+    "#% increased life regeneration rate",
+    "gain # life per enemy killed",
+    "leech #% of physical attack damage as life",
+    "#% increased maximum life",
+    "#% of damage taken recouped as life"
+  ],
+  "Mana": [
+    "# to maximum mana",
+    "#% increased mana regeneration rate",
+    "gain # mana per enemy killed",
+    "leech #% of physical attack damage as mana",
+    "#% increased maximum mana",
+    "#% of damage taken recouped as mana"
+  ],
+  "Defence": [
+    "# to evasion rating",
+    "# to maximum energy shield",
+    "#% increased armour",
+    "#% increased evasion rating",
+    "#% increased maximum energy shield"
+  ],
+  "Attribute": [
+    "# to all attributes",
+    "# to dexterity",
+    "# to intelligence",
+    "# to strength"
+  ],
+  "Fire": [
+    "#% increased fire damage",
+    "#% to all elemental resistances",
+    "#% to fire resistance",
+    "adds # to # fire damage to attacks",
+    "#% to all maximum elemental resistances"
+  ],
+  "Cold": [
+    "#% increased cold damage",
+    "#% to all elemental resistances",
+    "#% to cold resistance",
+    "adds # to # cold damage to attacks",
+    "#% to all maximum elemental resistances"
+  ],
+  "Lightning": [
+    "#% increased lightning damage",
+    "#% to all elemental resistances",
+    "#% to lightning resistance",
+    "adds # to # lightning damage to attacks",
+    "#% to all maximum elemental resistances"
+  ],
+  "Physical": [
+    "adds # to # physical damage to attacks",
+    "leech #% of physical attack damage as life",
+    "leech #% of physical attack damage as mana"
+  ],
+  "Attack": [
+    "adds # to # cold damage to attacks",
+    "adds # to # fire damage to attacks",
+    "adds # to # lightning damage to attacks",
+    "adds # to # physical damage to attacks",
+    "leech #% of physical attack damage as life",
+    "leech #% of physical attack damage as mana"
+  ],
+  "Caster": [
+    "#% increased cast speed",
+    "#% increased spell damage"
+  ],
+  "Chaos": [
+    "#% increased chaos damage",
+    "#% to chaos resistance"
+  ],
+  "Speed": [
+    "#% increased cast speed"
+  ]
+}

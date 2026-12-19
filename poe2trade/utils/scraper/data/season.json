@@ -1,0 +1,107 @@
+{
+  "league": "Conquerors of Wraeclast",
+  "search_url": "https://www.pathofexile.com/api/trade2/search/poe2/Conquerors%20of%20Wraeclast",
+  "fetch_url": "https://www.pathofexile.com/api/trade2/fetch/",
+  "range": "market_adjusted",
+  "categories": [
+    "amulets",
+    "belts",
+    "rings",
+    "body_armour",
+    "boots",
+    "foci",
+    "gloves",
+    "helmets",
+    "quivers",
+    "wands",
+    "sceptres",
+    "crossbows",
+    "daggers",
+    "maces",
+    "quarterstaves",
+    "spears",
+    "staves",
+    "swords",
+    "jewels",
+    "talismans",
+    "traps",
+    "waystones",
+    "tablets",
+    "shields",
+    "bows"
+  ],
+  "output_dir": "output",
+  "user_agent": "poe2trade-app/1.0",
+  "types_file": "trade_api_active_live_types.json",
+  "skip_bases": [
+    "Runemastered"
+  ],
+  "category_price_top_ends": {
+    "amulets": {
+      "divine": "open"
+    },
+    "belts": {
+      "divine": 1500
+    },
+    "body_armour": {
+      "divine": 1000
+    },
+    "boots": {
+      "divine": 1000
+    },
+    "bows": {
+      "divine": 10000
+    },
+    "crossbows": {
+      "divine": 1500
+    },
+    "foci": {
+      "divine": 500
+    },
+    "gloves": {
+      "divine": 5000
+    },
+    "helmets": {
+      "divine": 10000
+    },
+    "jewels": {
+      "divine": "open"
+    },
+    "talismans": {
+      "divine": 1000
+    },
+    "waystones": {
+      "divine": 5000
+    },
+    "tablets": {
+      "divine": 1500
+    },
+    "maces": {
+      "divine": 1000
+    },
+    "quarterstaves": {
+      "divine": 10000
+    },
+    "quivers": {
+      "divine": 5000
+    },
+    "rings": {
+      "divine": 10000
+    },
+    "sceptres": {
+      "divine": 10000
+    },
+    "shields": {
+      "divine": 500
+    },
+    "spears": {
+      "divine": 10000
+    },
+    "staves": {
+      "divine": 5000
+    },
+    "wands": {
+      "divine": 10000
+    }
+  }
+}

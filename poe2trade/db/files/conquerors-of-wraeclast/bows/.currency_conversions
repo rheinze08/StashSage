@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "bows",
+  "run_id": "20261216T162147Z-bows-88cca6",
+  "captured_at": "2026-12-16T18:05:23.855453+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797438107.9382968,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.58923628679425,
+    "divine": 231.66281607585944
+  }
+}

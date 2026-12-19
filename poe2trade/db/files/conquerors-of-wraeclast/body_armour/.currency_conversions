@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "body_armour",
+  "run_id": "20261217T063111Z-body_armour-169e46",
+  "captured_at": "2026-12-17T16:10:39.962253+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797489071.7937007,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.238854453627181,
+    "divine": 203.0349402589087
+  }
+}

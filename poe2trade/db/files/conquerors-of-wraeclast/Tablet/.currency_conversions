@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "tablets",
+  "run_id": "20261216T214054Z-tablets-1d8e70",
+  "captured_at": "2026-12-16T22:24:24.079487+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797457254.597551,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.637564209509593,
+    "divine": 236.2745363937245
+  }
+}

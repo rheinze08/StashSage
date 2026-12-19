@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "staves",
+  "run_id": "20261217T124758Z-staves-ad3c4a",
+  "captured_at": "2026-12-17T14:27:51.248645+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797511678.6579874,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 8.778526482181398,
+    "divine": 210.92502667865168
+  }
+}

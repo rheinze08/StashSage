@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "quarterstaves",
+  "run_id": "20261217T141653Z-quarterstaves-d38211",
+  "captured_at": "2026-12-17T15:36:19.677533+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797517013.9015315,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 10.347366203890253,
+    "divine": 238.94092592445736
+  }
+}

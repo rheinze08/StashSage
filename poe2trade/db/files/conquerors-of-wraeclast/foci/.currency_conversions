@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "foci",
+  "run_id": "20261217T020949Z-foci-023378",
+  "captured_at": "2026-12-17T02:56:58.437203+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797473389.129824,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.384809350189117,
+    "divine": 241.51181351340793
+  }
+}

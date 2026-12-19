@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "waystones",
+  "run_id": "20261216T210244Z-waystones-bf259a",
+  "captured_at": "2026-12-16T21:28:09.660615+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797454964.2038703,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.624547310752788,
+    "divine": 236.20558464699008
+  }
+}

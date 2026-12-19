@@ -1,0 +1,736 @@
+# Ctrl+0 validation samples for Conquerors of Wraeclast
+# Sweeps 20261216T151439Z-13524862 + 20261218T155527Z-64c9b160
+# Items 1-20: one identified rare per gear category at the median price
+# in its most common currency. Items 21-29: three each of swords,
+# daggers, and traps at a cheap/mid/expensive spread from the targeted
+# 1.0.3 sweep - the categories that had never been swept before.
+# Identical set to StashSage_Serve validation_items.json (!test) so the
+# Discord bot (Serve API) and the app can be compared item for item.
+
+# Listed for 15 exalted
+Item Class: Amulets
+Rarity: Rare
+Brood Medallion
+Azure Amulet
+--------
+Item Level: 80
+--------
+{ Implicit Modifier }
+29% increased Mana Regeneration Rate
+--------
+{ Explicit Modifier }
++100 to maximum Mana
+{ Explicit Modifier }
+14% increased rarity of items found
+{ Explicit Modifier }
++2 to Level of all Minion Skills
+{ Explicit Modifier }
++14 to all Attributes
+{ Explicit Modifier }
++7% to Fire Resistance
+$$$$
+# Listed for 11 exalted
+Item Class: Belts
+Rarity: Rare
+Phoenix Cord
+Fine Belt
+--------
+Item Level: 82
+--------
+{ Implicit Modifier }
+Has 1 Charm Slot
+flasks gain 0.33 charges per Second
+--------
+{ Explicit Modifier }
++178 to Armour
+{ Explicit Modifier }
++96 to maximum Life
+{ Explicit Modifier }
++77 to maximum Mana
+{ Explicit Modifier }
++27% to Cold Resistance
+{ Explicit Modifier }
+33% increased Charm Charges gained
+{ Explicit Modifier }
+12% reduced Charm Charges used
+$$$$
+# Listed for 6 divine
+Item Class: Rings
+Rarity: Rare
+Eagle Band
+Amethyst Ring
+--------
+Item Level: 80
+--------
+{ Implicit Modifier }
++11% to Chaos Resistance
+--------
+{ Explicit Modifier }
+Adds 1 to 13 Lightning damage to attacks
+{ Explicit Modifier }
+22% increased Cold Damage
+{ Explicit Modifier }
+17% increased rarity of items found
+{ Explicit Modifier }
++40% to Cold Resistance
+{ Explicit Modifier }
++13% to Lightning and Chaos Resistances
+{ Explicit Modifier }
+17% increased rarity of items found
+$$$$
+# Listed for 12 exalted
+Item Class: Helmets
+Rarity: Rare
+Rune Crest
+Ancestral Tiara
+--------
+Energy Shield: 109
+--------
+Item Level: 80
+--------
+{ Explicit Modifier }
++136 to maximum Life
+{ Explicit Modifier }
++36% to Fire Resistance
+{ Explicit Modifier }
++34% to Lightning Resistance
+$$$$
+# Listed for 9 exalted
+Item Class: Gloves
+Rarity: Rare
+Dread Vise
+Adherent Cuffs
+--------
+Armour: 98
+Energy Shield: 27
+--------
+Item Level: 80
+--------
+{ Explicit Modifier }
+Adds 11 to 15 Fire damage to attacks
+{ Explicit Modifier }
+Adds 11 to 19 Cold damage to attacks
+{ Explicit Modifier }
+Adds 1 to 24 Lightning damage to attacks
+{ Explicit Modifier }
++19 to Strength
+{ Explicit Modifier }
++19 to Intelligence
+{ Explicit Modifier }
++16% to Lightning Resistance
+$$$$
+# Listed for 5 divine
+Item Class: Boots
+Rarity: Rare
+Fate Spark
+Blacksteel Sabatons
+--------
+Quality: +16% (augmented)
+Armour: 447 (augmented)
+Evasion Rating: 406 (augmented)
+--------
+Sockets: S
+--------
+Item Level: 80
+--------
+18% increased Armour, Evasion and Energy Shield (rune)
+Bonded: +20 to maximum Life (rune)
+Bonded: +20 to maximum Mana (rune)
+--------
+{ Explicit Modifier }
+25% increased Movement Speed
+{ Explicit Modifier }
+132% increased Armour and Evasion
+{ Explicit Modifier }
++27% to Cold Resistance
+{ Explicit Modifier }
++36% of Armour also applies to Elemental Damage
+{ Explicit Modifier }
++48 to stun threshold
+$$$$
+# Listed for 6 exalted
+Item Class: Body Armours
+Rarity: Rare
+Honour Sanctuary
+Altar Robe
+--------
+Energy Shield: 151 (augmented)
+--------
+Item Level: 49
+--------
+{ Explicit Modifier }
++23 to maximum Energy Shield
+{ Explicit Modifier }
+28% increased Energy Shield
+{ Explicit Modifier }
++28 to maximum Life
+{ Explicit Modifier }
++22% to Fire Resistance
+{ Explicit Modifier }
++24% to Cold Resistance
+{ Explicit Modifier }
+13 to 20 Physical Thorns damage
+$$$$
+# Listed for 5 chaos
+Item Class: Shields
+Rarity: Rare
+Carrion Ward
+Ancestor Tower Shield
+--------
+Block chance: 26%
+Armour: 411 (augmented)
+--------
+Item Level: 75
+--------
+Grants Skill: Raise Shield
+--------
+{ Explicit Modifier }
++251 to Armour
+{ Explicit Modifier }
++18 to Strength
+{ Explicit Modifier }
+5% additional Physical Damage Reduction
+{ Explicit Modifier }
++19% to Cold Resistance
+$$$$
+# Listed for 8 exalted
+Item Class: Bows
+Rarity: Rare
+Tempest Mark
+Cavalry Bow
+--------
+Physical Damage: 49-82
+Cold Damage: 25-36
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.20
+--------
+Item Level: 81
+--------
+{ Explicit Modifier }
+Adds 25 to 36 Cold Damage
+{ Explicit Modifier }
++42 to Accuracy Rating
+{ Explicit Modifier }
++3 to Level of all Projectile Skills
+{ Explicit Modifier }
+Gain 79 Life per enemy killed
+{ Explicit Modifier }
+15% increased Light Radius
+$$$$
+# Listed for 4 exalted
+Item Class: Crossbows
+Rarity: Rare
+Gale Core
+Blackfire Crossbow
+--------
+Physical Damage: 11-66
+Elemental Damage: 6-36 (fire), 12-22 (cold), 4-74 (lightning)
+Critical Hit Chance: 6.15% (augmented)
+Attacks per Second: 1.50
+Reload Time: 0.85
+--------
+Item Level: 46
+--------
+{ Implicit Modifier }
+20% more Ignite duration
+--------
+{ Explicit Modifier }
+Adds 12 to 22 Cold Damage
+{ Explicit Modifier }
+Adds 4 to 74 Lightning Damage
+{ Explicit Modifier }
++156 to Accuracy Rating
+{ Explicit Modifier }
+Leeches 5.47% of Physical Damage as Mana
+{ Explicit Modifier }
+10% increased Light Radius
+{ Explicit Modifier }
+23% increased critical hit Chance
+$$$$
+# Listed for 10 exalted
+Item Class: Wands
+Rarity: Rare
+Mind Needle
+Attuned Wand
+--------
+Item Level: 77
+--------
+Grants Skill: Level 17 Mana Drain
+--------
+{ Explicit Modifier }
+26% more Spell Damage
+{ Explicit Modifier }
++59 to maximum Mana
+{ Explicit Modifier }
+43% increased Mana Regeneration Rate
+{ Explicit Modifier }
+79% increased chance to Shock
+$$$$
+# Listed for 15 exalted
+Item Class: Sceptres
+Rarity: Rare
+Horror Gnarl
+Omen Sceptre
+--------
+Spirit: 135 (augmented)
+--------
+Item Level: 42
+--------
+Grants Skill: Level 11 Malice
+--------
+{ Explicit Modifier }
+35% increased Spirit
+{ Explicit Modifier }
+Allies in your Presence deal 53% increased Damage
+{ Explicit Modifier }
+Allies in your Presence deal 1 to 5 added Attack Lightning Damage
+{ Explicit Modifier }
++10 to Strength
+{ Explicit Modifier }
+minions have 33% increased maximum Life
+{ Explicit Modifier }
+21% increased Mana Regeneration Rate
+$$$$
+# Listed for 15 exalted
+Item Class: Staves
+Rarity: Rare
+Brimstone Beam
+Chiming Staff
+--------
+Item Level: 82
+--------
+Grants Skill: Level 18 Sigil of Power
+--------
+{ Explicit Modifier }
++4 to Level of all Fire Spell Skills
+{ Explicit Modifier }
+21% increased Mana Regeneration Rate
+{ Explicit Modifier }
+67% increased Flammability magnitude
+{ Explicit Modifier }
+15% increased Light Radius
+{ Explicit Modifier }
++1 to maximum number of Elemental Infusions
+$$$$
+# Listed for 5 chaos
+Item Class: Quarterstaves
+Rarity: Rare
+Pandemonium Call
+Aegis Quarterstaff
+--------
+Physical Damage: 102-168 (augmented)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.57 (augmented)
+--------
+Item Level: 80
+--------
+{ Implicit Modifier }
++18% to Block chance
+--------
+{ Explicit Modifier }
+62% increased Physical Damage
+{ Explicit Modifier }
++142 to Accuracy Rating
+{ Explicit Modifier }
+21% increased Attack Speed
+{ Explicit Modifier }
+Leeches 8.76% of Physical Damage as Life
+{ Explicit Modifier }
+Gain 43 Life per enemy killed
+$$$$
+# Listed for 5 chaos
+Item Class: One Hand Maces
+Rarity: Rare
+Brood Blow
+Akoyan Club
+--------
+Physical Damage: 72-124 (augmented)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.40
+--------
+Sockets: S
+--------
+Item Level: 81
+--------
+{ Implicit Modifier }
+Generate 1 Glory when you kill an enemy
+--------
+{ Explicit Modifier }
+Adds 22 to 41 Physical Damage
+{ Explicit Modifier }
++2 to Level of all Melee Skills
+{ Explicit Modifier }
++26 to Strength
+{ Explicit Modifier }
+23% Surpassing chance for Slam Skills you use yourself to cause an Aftershock
+$$$$
+# Listed for 4 exalted
+Item Class: Spears
+Rarity: Rare
+Entropy Edge
+Barbed Spear
+--------
+Physical Damage: 30-56 (augmented)
+Critical Hit Chance: 6.00%
+Attacks per Second: 1.77 (augmented)
+--------
+Item Level: 51
+--------
+Grants Skill: Spear Throw
+--------
+{ Implicit Modifier }
+Bleeding you inflict deals damage 15% faster
+--------
+{ Explicit Modifier }
+Adds 10 to 18 Physical Damage
+{ Explicit Modifier }
++18% to critical damage bonus
+{ Explicit Modifier }
+18% increased Attack Speed
+{ Explicit Modifier }
+Leeches 7.64% of Physical Damage as Life
+$$$$
+# Listed for 4 exalted
+Item Class: Foci
+Rarity: Rare
+Foe Call
+Druidic Focus
+--------
+Energy Shield: 156 (augmented)
+--------
+Item Level: 69
+--------
+{ Explicit Modifier }
++58 to maximum Energy Shield
+{ Explicit Modifier }
+30% increased Energy Shield
+{ Explicit Modifier }
++131 to maximum Mana
+{ Explicit Modifier }
+34% increased Critical Hit Chance for Spells
+{ Explicit Modifier }
+26% increased Critical Spell Damage Bonus
+{ Explicit Modifier }
++29% to Fire Resistance
+$$$$
+# Listed for 10 exalted
+Item Class: Quivers
+Rarity: Rare
+Morbid Bolt
+Blunt Quiver
+--------
+Item Level: 34
+--------
+{ Implicit Modifier }
+35% increased Stun Buildup
+--------
+{ Explicit Modifier }
+Adds 3 to 4 Physical Damage to attacks
+{ Explicit Modifier }
++1 to Level of all Projectile Skills
+{ Explicit Modifier }
+24% increased critical damage bonus for Attack Damage
+{ Explicit Modifier }
+Gain 8 Life per enemy killed
+$$$$
+# Listed for 15 exalted
+Item Class: Jewels
+Rarity: Rare
+Plague Ornament
+Emerald
+--------
+Item Level: 54
+--------
+{ Explicit Modifier }
+15% increased evasion rating
+{ Explicit Modifier }
+12% increased Damage with Crossbows
+{ Explicit Modifier }
+debuffs on you expire 9% faster
+{ Explicit Modifier }
+Shades have 15% increased maximum Life
+$$$$
+# Listed for 7 exalted
+Item Class: Talismans
+Rarity: Rare
+Druidic Rend
+Ashbark Talisman
+--------
+Physical Damage: 82-148 (augmented)
+Elemental Damage: 69-100 (fire), 4-75 (lightning)
+Critical Hit Chance: 8.00%
+Attacks per Second: 1.20
+--------
+Item Level: 72
+--------
+{ Implicit Modifier }
+61% increased Flammability magnitude
+--------
+{ Explicit Modifier }
+Adds 31 to 41 Physical Damage
+{ Explicit Modifier }
+Adds 47 to 55 Fire Damage
+{ Explicit Modifier }
+Adds 4 to 75 Lightning Damage
+{ Explicit Modifier }
++4 to Level of all Melee Skills
+{ Explicit Modifier }
+Causes 62% increased Stun Buildup
+$$$$
+# Listed for 3 exalted
+Item Class: One Hand Swords
+Rarity: Rare
+Rage Thirst
+Commander Sword
+--------
+Physical Damage: 52-70 (augmented)
+Lightning Damage: 1-68
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.45
+--------
+Item Level: 67
+--------
+{ Implicit Modifier }
+Rallies for 11% of Weapon Damage
+--------
+{ Explicit Modifier }
+30% increased Physical Damage
+{ Explicit Modifier }
+Adds 1 to 68 Lightning Damage
+{ Explicit Modifier }
++55 to Accuracy Rating
+{ Explicit Modifier }
+25% reduced attribute Requirements
+{ Explicit Modifier }
+Leeches 6.43% of Physical Damage as Mana
+{ Explicit Modifier }
+Causes 41% increased Stun Buildup
+$$$$
+# Listed for 4 exalted
+Item Class: One Hand Swords
+Rarity: Rare
+Horror Sever
+Slaughter Blade
+--------
+Physical Damage: 50-74 (augmented)
+Lightning Damage: 2-25
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.43 (augmented)
+--------
+Sockets: S
+--------
+Item Level: 36
+--------
+{ Explicit Modifier }
+71% increased Physical Damage
+{ Explicit Modifier }
+Adds 2 to 25 Lightning Damage
+{ Explicit Modifier }
++53 to Accuracy Rating
+{ Explicit Modifier }
+6% increased Attack Speed
+{ Explicit Modifier }
+Gain 10 Life per enemy killed
+{ Explicit Modifier }
+15% increased Light Radius
+$$$$
+# Listed for 20 exalted
+Item Class: Two Hand Swords
+Rarity: Rare
+Pandemonium Needle
+Chieftain Sword
+--------
+Physical Damage: 39-72
+Cold Damage: 5-13
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.25
+--------
+Item Level: 50
+--------
+{ Implicit Modifier }
+Buried Blades are Ancestrally Boosted
+--------
+{ Explicit Modifier }
+Adds 5 to 13 Cold Damage
+{ Explicit Modifier }
++9 to Dexterity
+{ Explicit Modifier }
+Gain 4 Life per enemy killed
+{ Explicit Modifier }
+Leeches 6.85% of Physical Damage as Mana
+$$$$
+# Listed for 3 exalted
+Item Class: Daggers
+Rarity: Rare
+Doom Spiker
+Obsidian Dagger
+--------
+Physical Damage: 10-29
+Cold Damage: 7-14
+Critical Hit Chance: 20.16% (augmented)
+Attacks per Second: 1.80
+--------
+Sockets: S
+--------
+Item Level: 49
+--------
+{ Implicit Modifier }
+Ambushing Hits with this weapon inflict Bleeding
+--------
+{ Explicit Modifier }
+Adds 7 to 14 Cold Damage
+{ Explicit Modifier }
++1 to Level of all Melee Skills
+{ Explicit Modifier }
+Gain 19 Mana per enemy killed
+{ Explicit Modifier }
+26% increased critical hit Chance
+$$$$
+# Listed for 10 exalted
+Item Class: Daggers
+Rarity: Rare
+Foe Skewer
+Obsidian Dagger
+--------
+Physical Damage: 14-40 (augmented)
+Lightning Damage: 1-23
+Critical Hit Chance: 16.00%
+Attacks per Second: 1.80
+--------
+Item Level: 41
+--------
+{ Implicit Modifier }
+Ambushing Hits with this weapon inflict Bleeding
+--------
+{ Explicit Modifier }
+Adds 4 to 11 Physical Damage
+{ Explicit Modifier }
+Adds 1 to 23 Lightning Damage
+{ Explicit Modifier }
++11 to Accuracy Rating
+{ Explicit Modifier }
++1 to Level of all Melee Skills
+{ Explicit Modifier }
+Causes 43% increased Stun Buildup
+{ Explicit Modifier }
+5% increased Light Radius
+$$$$
+# Listed for 25 exalted
+Item Class: Daggers
+Rarity: Rare
+Behemoth Slicer
+Cinquedea
+--------
+Physical Damage: 39-77 (augmented)
+Lightning Damage: 2-106
+Critical Hit Chance: 15.00%
+Attacks per Second: 1.75
+--------
+Item Level: 69
+--------
+{ Implicit Modifier }
+Extracts an additional Impale on Hit
+--------
+{ Explicit Modifier }
+Adds 2 to 106 Lightning Damage
+{ Explicit Modifier }
+Leeches 8.33% of Physical Damage as Life
+{ Explicit Modifier }
+Gain 46 Life per enemy killed
+{ Explicit Modifier }
+Gain 26 Mana per enemy killed
+{ Explicit Modifier }
+58% increased elemental Damage with attacks
+{ Explicit Modifier }
+Adds 24 to 32 Physical Damage
+$$$$
+# Listed for 2 exalted
+Item Class: Traps
+Rarity: Rare
+Viper Instrument
+Urn Trap
+--------
+Quality: +14% (augmented)
+Physical Damage: 23-39 (augmented)
+Elemental Damage: 5-15 (fire), 1-6 (lightning)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.75
+--------
+Sockets: S S
+--------
+Item Level: 18
+--------
+28% increased Physical Damage (rune)
+Bonded: 40% increased effect of Fully Broken Armour (rune)
+--------
+Grants Skill: Shrapnel Trap
+Grants Skill: Level 6 Release Toxins
+--------
+{ Explicit Modifier }
++3 to Level of all Trap Skills
+{ Explicit Modifier }
+Adds 3 to 7 Physical Damage
+{ Explicit Modifier }
+Adds 5 to 15 Fire Damage
+{ Explicit Modifier }
+Adds 1 to 6 Lightning Damage
+{ Explicit Modifier }
++26 to Accuracy Rating
+{ Explicit Modifier }
+10% increased Light Radius
+--------
+Fractured Item
+$$$$
+# Listed for 4 exalted
+Item Class: Traps
+Rarity: Rare
+Loath Contraption
+Bladed Trap
+--------
+Physical Damage: 18-33
+Fire Damage: 14-18
+Critical Hit Chance: 14.00%
+Attacks per Second: 1.75
+--------
+Item Level: 26
+--------
+Grants Skill: Shrapnel Trap
+--------
+{ Explicit Modifier }
+Adds 14 to 18 Fire Damage
+{ Explicit Modifier }
++2 to Level of all Trap Skills
+{ Explicit Modifier }
++5 to Dexterity
+{ Explicit Modifier }
+Grants 2 Life per Enemy Hit
+$$$$
+# Listed for 10 exalted
+Item Class: Traps
+Rarity: Rare
+Phoenix Material
+Urn Trap
+--------
+Physical Damage: 23-35 (augmented)
+Lightning Damage: 3-30
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.75
+--------
+Item Level: 17
+--------
+Grants Skill: Shrapnel Trap
+Grants Skill: Level 5 Release Toxins
+--------
+{ Explicit Modifier }
+52% increased Physical Damage
+{ Explicit Modifier }
+22% increased Physical Damage
+{ Explicit Modifier }
+Adds 3 to 30 Lightning Damage
+{ Explicit Modifier }
++31 to Accuracy Rating
+{ Explicit Modifier }
++8 to Intelligence
+--------
+Fractured Item
+$$$$

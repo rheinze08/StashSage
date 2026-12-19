@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "maces",
+  "run_id": "20261217T142835Z-maces-da106b",
+  "captured_at": "2026-12-17T17:06:36.248621+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797517715.9332407,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 10.347366203890253,
+    "divine": 238.94092592445736
+  }
+}

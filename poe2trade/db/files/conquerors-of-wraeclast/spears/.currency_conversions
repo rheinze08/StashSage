@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "spears",
+  "run_id": "20261216T193324Z-spears-4b65f6",
+  "captured_at": "2026-12-16T21:02:04.592609+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797449604.054657,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.802605664488017,
+    "divine": 239.4729329458594
+  }
+}

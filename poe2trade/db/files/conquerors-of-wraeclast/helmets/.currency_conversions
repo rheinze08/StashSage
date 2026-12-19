@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "helmets",
+  "run_id": "20261216T182656Z-helmets-45d3f3",
+  "captured_at": "2026-12-17T02:08:41.563182+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797445616.458851,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.6874111526342785,
+    "divine": 239.1013361124453
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "wands",
+  "run_id": "20261216T160655Z-wands-fbcf0e",
+  "captured_at": "2026-12-16T17:09:04.282800+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797437215.2613995,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.58923628679425,
+    "divine": 231.66281607585944
+  }
+}

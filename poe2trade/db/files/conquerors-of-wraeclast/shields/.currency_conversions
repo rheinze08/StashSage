@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "shields",
+  "run_id": "20261218T222236Z-shields-681603",
+  "captured_at": "2026-12-18T22:28:18.833329+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797632556.504589,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 15.193807220411468,
+    "divine": 295.6494987429677
+  }
+}

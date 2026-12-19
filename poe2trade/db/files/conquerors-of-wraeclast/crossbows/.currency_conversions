@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "crossbows",
+  "run_id": "20261216T212833Z-crossbows-19bbad",
+  "captured_at": "2026-12-16T23:05:45.902641+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797456513.9781892,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.637564209509593,
+    "divine": 236.2745363937245
+  }
+}

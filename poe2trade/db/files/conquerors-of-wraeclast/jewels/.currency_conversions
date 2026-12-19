@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "jewels",
+  "run_id": "20261216T151514Z-jewels-2f2fa8",
+  "captured_at": "2026-12-16T16:21:30.764647+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797434114.4003296,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.3576947455410515,
+    "divine": 214.60712620973604
+  }
+}

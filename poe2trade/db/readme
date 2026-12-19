@@ -1,0 +1,140 @@
+# poe2trade.db Submodule
+
+For a detailed, branch-by-branch reference of the entire parse/matrix/training
+pipeline (armour-segmented, jewellery, and simple categories), see
+docs/PIPELINE.md at the repo root.
+
+## Overview
+
+The `poe2trade.db` package owns the offline item pipeline used by the app.
+It parses raw item JSON, builds feature matrices, trains supervised and
+unsupervised models, and writes the artifacts consumed by the GUI overlays.
+
+Quick pipeline example:
+- `python -m poe2trade.db parse matrix train_super score_super Body_Armour Boots`
+- `python -m poe2trade.db --league conquerors-of-wraeclast all` reads from
+  `db/files/conquerors-of-wraeclast/` and writes `db/model_sets/conquerors-of-wraeclast/`.
+- `python -m poe2trade.db --all-leagues all` runs each configured league in a
+  fresh subprocess and prints a combined summary.
+- Use this when the per-item JSON already exists and you want the full ML flow.
+- The valid action names are `clean`, `combine`, `scrape_selenium`, `parse`,
+  `matrix`, `train_super`, `score_super`, `train_unsuper`, `validate`, and
+  `test`; `all` runs the standard pipeline sequence.
+- Actions and categories can be passed together in one command; the CLI runs
+  the actions in its built-in order.
+- `clean` deletes generated artifacts (feature matrices, trained models,
+  scoring/report output, old run logs) for a fresh rebuild. It always runs
+  first regardless of where it appears, so you can chain a full rebuild:
+  `python -m poe2trade.db clean combine all`. Add `--clean-raw` to also delete
+  raw scraped item JSON and scrape staging dirs (off by default; those are
+  expensive to reacquire). See `poe2trade/db/artifacts.py` for the exact set.
+
+## File Descriptions
+
+1) `__main__.py`
+   - Command-line entry point for the pipeline.
+   - Supports chaining multiple actions in one invocation.
+   - Example:
+     - `python -m poe2trade.db parse matrix train_super score_super Body_Armour Boots`
+     - `python -m poe2trade.db train_unsuper Amulet Ring`
+
+2) `scrape_selenium_cat.py`
+   - Drives the trade site with Selenium and writes one JSON file per item.
+   - This is the data acquisition step used before parsing.
+
+3) `parse_cat.py`
+   - Reads the per-item JSON files and flattens them into aggregated tables.
+   - Writes `<category>_agg_parsed.xlsx` and `<category>_agg_parsed.parquet`.
+
+4) `matrix_cat.py`
+   - Builds the feature matrices from the parsed parquet.
+   - Writes overlay and model-ready parquet/xlsx files.
+
+5) `train_super_cat.py`
+   - Trains the supervised regressors from the model-ready feature matrix.
+   - League runs save models under `db/model_sets/<league>/super_models/`.
+     The flat directory is only a compatibility mirror.
+   - When invoked via `python -m poe2trade.db`, the currency-ratio
+     confirmation prompt fires once at the very start of the run (see WORKFLOW),
+     not here. Calling this module directly still prompts.
+
+6) `score_super_cat.py`
+   - Scores the matrices with the trained supervised models.
+   - Updates the category/segment statistics used by the app.
+
+7) `train_unsuper_cat.py`
+   - Trains the unsupervised KNN bundles used by the Price Mirror overlay.
+   - League runs save models under `db/model_sets/<league>/unsuper_models/`.
+
+## Workflow
+
+**Note:** Any `python -m poe2trade.db ...` invocation first prints the current
+currency conversion ratios and waits for Enter before running any stage,
+regardless of which stages you requested (parse/matrix/train_super/score_super/
+train_unsuper). Confirm the ratios are accurate, then press Enter to continue.
+
+1) Parse
+   - `python -m poe2trade.db parse <Category...>`
+   - Converts per-item JSON into aggregated parsed tables.
+2) Matrix
+   - `python -m poe2trade.db matrix <Category...>`
+   - Produces overlay and model feature matrices.
+3) Train
+   - `python -m poe2trade.db train_super <Category...>`
+   - Trains the supervised price models.
+   - (Currency confirmation already happened at the start of the run; see NOTE.)
+4) Score
+   - `python -m poe2trade.db score_super <Category...>`
+   - Scores the matrices with the trained models.
+5) Unsupervised
+   - `python -m poe2trade.db train_unsuper <Category...>`
+   - Trains the KNN bundles used for the unsupervised overlay.
+
+## Examples
+
+- `python -m poe2trade.db parse matrix train_super score_super Body_Armour Boots`
+- `python -m poe2trade.db parse matrix train_super score_super Amulet Ring`
+- `python -m poe2trade.db train_unsuper Body_Armour`
+
+## Important Folders
+
+- `db/files/`
+  - Shared lookup files at the root.
+  - League inputs, parsed tables, and matrices under
+    `db/files/<league>/<Category>/`.
+  - Each league run refreshes and validates rates once, then writes
+    `db/files/<league>/currency_conversions.json`. Matrix price conversion and
+    its model sidecars consume that same immutable snapshot for the whole run.
+- `db/model_sets/<league>/`
+  - Atomic supervised and KNN output sets published to the app and API.
+- `db/super_models/`
+  - Supervised model pickles and summary files.
+- `db/unsuper_models/`
+  - KNN reference bundles for the unsupervised overlay.
+- `db/base_icons/`
+  - Base-type PNG icons used by the GUI.
+- `logs/db_pipeline_runs/<timestamp>/`
+  - Per-stage transcripts for `parse`, `matrix`, `train_super`,
+    `train_unsuper`, `score_super`, and `validate`.
+  - Each stage writes to its own `.txt` file so you can review warnings,
+    tracebacks, and summary output after a run.
+
+## Naming Conventions
+
+- Category folder names use underscores, for example `Body Armour` -> `Body_Armour`.
+- Armour categories are segmented by defence combinations such as `ar_only`,
+  `ev_only`, `es_only`, `ar_ev_only`, `ar_es_only`, `ev_es_only`, and `all_three`.
+- Supervised model names are based on category and segment.
+
+## How the App Uses These Artifacts
+
+- Supervised overlay:
+  - Loads models from `db/super_models/` and produces price estimates.
+- Unsupervised overlay:
+  - Loads KNN bundles from `db/unsuper_models/` and returns nearest-neighbor comparisons.
+
+## Dependencies
+
+- Core: pandas, numpy, scikit-learn, xgboost, matplotlib, openpyxl.
+- Scraping: selenium, pyautogui, Chrome.
+- Optional: shap for feature explanations.

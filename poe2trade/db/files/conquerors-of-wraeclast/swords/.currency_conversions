@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "swords",
+  "run_id": "20261218T155618Z-swords-ad46a6",
+  "captured_at": "2026-12-18T18:43:41.885821+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797609378.6051524,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 15.694586538461536,
+    "divine": 278.25042988583687
+  }
+}

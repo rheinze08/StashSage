@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "rings",
+  "run_id": "20261216T170927Z-rings-e2dff2",
+  "captured_at": "2026-12-16T19:31:08.425013+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797440967.33094,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.831554369579719,
+    "divine": 247.03701969066782
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "amulets",
+  "run_id": "20261216T180556Z-amulets-5f5b4a",
+  "captured_at": "2026-12-16T20:09:19.868091+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797444356.3217025,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.6874111526342785,
+    "divine": 239.1013361124453
+  }
+}

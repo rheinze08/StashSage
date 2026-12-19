@@ -1,0 +1,6222 @@
+{
+  "dirs": {
+    "amulets": "Amulet",
+    "belts": "Belt",
+    "body_armour": "Body_Armour",
+    "boots": "Boots",
+    "bows": "Bow",
+    "crossbows": "Crossbow",
+    "daggers": "Dagger",
+    "foci": "Focus",
+    "gloves": "Gloves",
+    "helmets": "Helmet",
+    "jewels": "Jewel",
+    "maces": "Mace",
+    "quarterstaves": "Quarterstaff",
+    "quivers": "Quiver",
+    "rings": "Ring",
+    "sceptres": "Sceptre",
+    "shields": "Shield",
+    "spears": "Spear",
+    "staves": "Staff",
+    "swords": "Sword",
+    "talismans": "Talisman",
+    "wands": "Wand",
+    "waystones": "Waystone",
+    "tablets": "Tablet",
+    "daggers": "Dagger",
+    "swords": "Sword",
+    "traps": "Trap"
+  },
+  "entries": {
+    "accessory": {
+      "amulets": [
+        {
+          "type": "Absent Amulet"
+        },
+        {
+          "type": "Amber Amulet"
+        },
+        {
+          "type": "Azure Amulet"
+        },
+        {
+          "type": "Bloodstone Amulet"
+        },
+        {
+          "type": "Corona Amulet"
+        },
+        {
+          "type": "Crimson Amulet"
+        },
+        {
+          "type": "Distorted Amulet"
+        },
+        {
+          "type": "Dusk Amulet"
+        },
+        {
+          "type": "Gloam Amulet"
+        },
+        {
+          "type": "Gold Amulet"
+        },
+        {
+          "type": "Jade Amulet"
+        },
+        {
+          "type": "Lament Amulet"
+        },
+        {
+          "type": "Lapis Amulet"
+        },
+        {
+          "type": "Lunar Amulet"
+        },
+        {
+          "type": "Pearlescent Amulet"
+        },
+        {
+          "type": "Penumbra Amulet"
+        },
+        {
+          "type": "Portent Amulet"
+        },
+        {
+          "type": "Runemastered Veridical Chain",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Solar Amulet"
+        },
+        {
+          "type": "Stellar Amulet"
+        },
+        {
+          "type": "Tenebrous Amulet"
+        },
+        {
+          "type": "Twisted Amulet"
+        },
+        {
+          "type": "Veridical Chain"
+        }
+      ],
+      "belts": [
+        {
+          "type": "Double Belt"
+        },
+        {
+          "type": "Fine Belt"
+        },
+        {
+          "type": "Forking Belt"
+        },
+        {
+          "type": "Heavy Belt"
+        },
+        {
+          "type": "Invoking Belt"
+        },
+        {
+          "type": "Linen Belt"
+        },
+        {
+          "type": "Long Belt"
+        },
+        {
+          "type": "Mail Belt"
+        },
+        {
+          "type": "Ornate Belt"
+        },
+        {
+          "type": "Plate Belt"
+        },
+        {
+          "type": "Rawhide Belt"
+        },
+        {
+          "type": "Runemastered Heavy Belt",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Sinew Belt"
+        },
+        {
+          "type": "Stalking Belt"
+        },
+        {
+          "type": "Utility Belt"
+        },
+        {
+          "type": "Wide Belt"
+        }
+      ],
+      "item_categories": [
+        "amulets",
+        "belts",
+        "rings"
+      ],
+      "rings": [
+        {
+          "type": "Abyssal Signet"
+        },
+        {
+          "type": "Amethyst Ring"
+        },
+        {
+          "type": "Biostatic Ring"
+        },
+        {
+          "type": "Breach Ring"
+        },
+        {
+          "type": "Dusk Ring"
+        },
+        {
+          "type": "Emerald Ring"
+        },
+        {
+          "type": "Gloam Ring"
+        },
+        {
+          "type": "Gold Ring"
+        },
+        {
+          "type": "Grasping Ring"
+        },
+        {
+          "type": "Iron Ring"
+        },
+        {
+          "type": "Kinetic Ring"
+        },
+        {
+          "type": "Lazuli Ring"
+        },
+        {
+          "type": "Mnemonic Ring"
+        },
+        {
+          "type": "Oneiric Ring"
+        },
+        {
+          "type": "Pearl Ring"
+        },
+        {
+          "type": "Penumbra Ring"
+        },
+        {
+          "type": "Prismatic Ring"
+        },
+        {
+          "type": "Refined Breach Ring"
+        },
+        {
+          "type": "Ring"
+        },
+        {
+          "type": "Ruby Ring"
+        },
+        {
+          "type": "Sapphire Ring"
+        },
+        {
+          "type": "Tenebrous Ring"
+        },
+        {
+          "type": "Topaz Ring"
+        },
+        {
+          "type": "Two-Stone Ring"
+        },
+        {
+          "type": "Unset Ring"
+        },
+        {
+          "type": "Vitalic Ring"
+        }
+      ]
+    },
+    "armour": {
+      "body_armour": [
+        {
+          "type": "Adherent's Raiment"
+        },
+        {
+          "type": "Adorned Coat",
+          "min_ilvl": 74
+        },
+        {
+          "type": "Altar Robe"
+        },
+        {
+          "type": "Ancestral Mail"
+        },
+        {
+          "type": "Anchorite Garb"
+        },
+        {
+          "type": "Ancient Mail"
+        },
+        {
+          "type": "Arcane Raiment",
+          "min_ilvl": 67
+        },
+        {
+          "type": "Ascetic Garb"
+        },
+        {
+          "type": "Assassin Garb"
+        },
+        {
+          "type": "Austere Garb"
+        },
+        {
+          "type": "Avian Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Barbarian Plate",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Bearskin Mantle",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Bone Raiment"
+        },
+        {
+          "type": "Ceremonial Robe"
+        },
+        {
+          "type": "Chain Mail"
+        },
+        {
+          "type": "Chain Vestments",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Champion Cuirass"
+        },
+        {
+          "type": "Chieftain Cuirass"
+        },
+        {
+          "type": "Cleric Vestments"
+        },
+        {
+          "type": "Cloaked Mail"
+        },
+        {
+          "type": "Colosseum Plate",
+          "min_ilvl": 54
+        },
+        {
+          "type": "Conjurer Mantle"
+        },
+        {
+          "type": "Conqueror Plate"
+        },
+        {
+          "type": "Corsair Coat"
+        },
+        {
+          "type": "Corsair Vest"
+        },
+        {
+          "type": "Corvus Mantle"
+        },
+        {
+          "type": "Cursespeaker's Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Dastard Armour"
+        },
+        {
+          "type": "Death Mail"
+        },
+        {
+          "type": "Death Mantle"
+        },
+        {
+          "type": "Elegant Plate"
+        },
+        {
+          "type": "Elementalist Robe"
+        },
+        {
+          "type": "Evangelist Garb",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Explorer Armour"
+        },
+        {
+          "type": "Exquisite Vest"
+        },
+        {
+          "type": "Falconer's Jacket"
+        },
+        {
+          "type": "Feathered Raiment"
+        },
+        {
+          "type": "Feathered Robe"
+        },
+        {
+          "type": "Flowing Raiment"
+        },
+        {
+          "type": "Full Plate"
+        },
+        {
+          "type": "Fur Plate"
+        },
+        {
+          "type": "Garment"
+        },
+        {
+          "type": "Gilded Vestments"
+        },
+        {
+          "type": "Golden Mail"
+        },
+        {
+          "type": "Grand Regalia"
+        },
+        {
+          "type": "Grasping Mail"
+        },
+        {
+          "type": "Hatungo Garb"
+        },
+        {
+          "type": "Havoc Raiment"
+        },
+        {
+          "type": "Hawker's Jacket"
+        },
+        {
+          "type": "Heartcarver Mantle"
+        },
+        {
+          "type": "Heavy Plate"
+        },
+        {
+          "type": "Hermit Garb"
+        },
+        {
+          "type": "Heroic Armour"
+        },
+        {
+          "type": "Hexer's Robe"
+        },
+        {
+          "type": "Hunting Coat",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Iron Cuirass"
+        },
+        {
+          "type": "Ironclad Vestments"
+        },
+        {
+          "type": "Itinerant Jacket"
+        },
+        {
+          "type": "Juggernaut Plate"
+        },
+        {
+          "type": "Keth Raiment"
+        },
+        {
+          "type": "Knight Armour"
+        },
+        {
+          "type": "Lamellar Mail",
+          "min_ilvl": 54
+        },
+        {
+          "type": "Layered Vest"
+        },
+        {
+          "type": "Leather Vest"
+        },
+        {
+          "type": "Lizardscale Coat"
+        },
+        {
+          "type": "Luxurious Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Mail Vestments"
+        },
+        {
+          "type": "Mantled Mail"
+        },
+        {
+          "type": "Marabout Garb"
+        },
+        {
+          "type": "Maraketh Cuirass"
+        },
+        {
+          "type": "Mystic Raiment"
+        },
+        {
+          "type": "Occultist Mantle"
+        },
+        {
+          "type": "Oiled Jacket",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Ornate Plate"
+        },
+        {
+          "type": "Ornate Ringmail"
+        },
+        {
+          "type": "Patchwork Vest",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Pathfinder Coat"
+        },
+        {
+          "type": "Pelt Mantle"
+        },
+        {
+          "type": "Pilgrim Vestments"
+        },
+        {
+          "type": "Plated Vestments"
+        },
+        {
+          "type": "Primal Markings"
+        },
+        {
+          "type": "Quilted Vest"
+        },
+        {
+          "type": "Raider Plate"
+        },
+        {
+          "type": "Rambler Jacket"
+        },
+        {
+          "type": "Revered Vestments"
+        },
+        {
+          "type": "Rhoahide Coat"
+        },
+        {
+          "type": "Riding Coat",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Ring Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "River Raiment"
+        },
+        {
+          "type": "Rogue Armour"
+        },
+        {
+          "type": "Rugged Cuirass",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runefather's Grasping Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Adherent's Raiment",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Altar Robe",
+          "min_ilvl": 40
+        },
+        {
+          "type": "Runeforged Ancestral Mail",
+          "min_ilvl": 50
+        },
+        {
+          "type": "Runeforged Anchorite Garb",
+          "min_ilvl": 35
+        },
+        {
+          "type": "Runeforged Ascetic Garb",
+          "min_ilvl": 51
+        },
+        {
+          "type": "Runeforged Austere Garb",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Bone Raiment",
+          "min_ilvl": 20
+        },
+        {
+          "type": "Runeforged Ceremonial Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Chain Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Champion Cuirass",
+          "min_ilvl": 73
+        },
+        {
+          "type": "Runeforged Chieftain Cuirass",
+          "min_ilvl": 51
+        },
+        {
+          "type": "Runeforged Cleric Vestments",
+          "min_ilvl": 46
+        },
+        {
+          "type": "Runeforged Cloaked Mail",
+          "min_ilvl": 27
+        },
+        {
+          "type": "Runeforged Conjurer Mantle",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Conqueror Plate",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Corsair Coat",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Corsair Vest",
+          "min_ilvl": 47
+        },
+        {
+          "type": "Runeforged Dastard Armour",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Death Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Death Mantle",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Elegant Plate",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Elementalist Robe",
+          "min_ilvl": 45
+        },
+        {
+          "type": "Runeforged Explorer Armour",
+          "min_ilvl": 34
+        },
+        {
+          "type": "Runeforged Falconer's Jacket",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Feathered Raiment",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Feathered Robe",
+          "min_ilvl": 8
+        },
+        {
+          "type": "Runeforged Flowing Raiment",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Full Plate",
+          "min_ilvl": 33
+        },
+        {
+          "type": "Runeforged Fur Plate",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Garment",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Golden Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Grasping Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Hatungo Garb",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Hawker's Jacket",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Heartcarver Mantle",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Heavy Plate",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Hermit Garb",
+          "min_ilvl": 14
+        },
+        {
+          "type": "Runeforged Hexer's Robe",
+          "min_ilvl": 50
+        },
+        {
+          "type": "Runeforged Iron Cuirass",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Ironclad Vestments",
+          "min_ilvl": 35
+        },
+        {
+          "type": "Runeforged Itinerant Jacket",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Juggernaut Plate",
+          "min_ilvl": 47
+        },
+        {
+          "type": "Runeforged Keth Raiment",
+          "min_ilvl": 30
+        },
+        {
+          "type": "Runeforged Knight Armour",
+          "min_ilvl": 47
+        },
+        {
+          "type": "Runeforged Layered Vest",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Leather Vest",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Lizardscale Coat",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Mail Vestments",
+          "min_ilvl": 24
+        },
+        {
+          "type": "Runeforged Mantled Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Marabout Garb",
+          "min_ilvl": 18
+        },
+        {
+          "type": "Runeforged Maraketh Cuirass",
+          "min_ilvl": 22
+        },
+        {
+          "type": "Runeforged Mystic Raiment",
+          "min_ilvl": 49
+        },
+        {
+          "type": "Runeforged Occultist Mantle",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Ornate Plate",
+          "min_ilvl": 73
+        },
+        {
+          "type": "Runeforged Pathfinder Coat",
+          "min_ilvl": 18
+        },
+        {
+          "type": "Runeforged Pelt Mantle",
+          "min_ilvl": 15
+        },
+        {
+          "type": "Runeforged Pilgrim Vestments",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Plated Vestments",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Quilted Vest",
+          "min_ilvl": 8
+        },
+        {
+          "type": "Runeforged Raider Plate",
+          "min_ilvl": 36
+        },
+        {
+          "type": "Runeforged Rambler Jacket",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Rhoahide Coat",
+          "min_ilvl": 38
+        },
+        {
+          "type": "Runeforged River Raiment",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Rogue Armour",
+          "min_ilvl": 15
+        },
+        {
+          "type": "Runeforged Runner Vest",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Rusted Cuirass",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Sacramental Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Sacrificial Mantle",
+          "min_ilvl": 38
+        },
+        {
+          "type": "Runeforged Sacrificial Regalia",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Scale Mail",
+          "min_ilvl": 39
+        },
+        {
+          "type": "Runeforged Scalper's Jacket",
+          "min_ilvl": 43
+        },
+        {
+          "type": "Runeforged Scoundrel Jacket",
+          "min_ilvl": 48
+        },
+        {
+          "type": "Runeforged Scout's Vest",
+          "min_ilvl": 33
+        },
+        {
+          "type": "Runeforged Seastorm Mantle",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Serpentscale Coat",
+          "min_ilvl": 40
+        },
+        {
+          "type": "Runeforged Shaman Mantle",
+          "min_ilvl": 36
+        },
+        {
+          "type": "Runeforged Shrouded Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Shrouded Vest",
+          "min_ilvl": 29
+        },
+        {
+          "type": "Runeforged Silk Robe",
+          "min_ilvl": 22
+        },
+        {
+          "type": "Runeforged Sleek Jacket",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Slipstrike Vest",
+          "min_ilvl": 70
+        },
+        {
+          "type": "Runeforged Smuggler Coat",
+          "min_ilvl": 51
+        },
+        {
+          "type": "Runeforged Soldier Cuirass",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Steel Plate",
+          "min_ilvl": 28
+        },
+        {
+          "type": "Runeforged Stone Cuirass",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Studded Vest",
+          "min_ilvl": 29
+        },
+        {
+          "type": "Runeforged Swiftstalker Coat",
+          "min_ilvl": 67
+        },
+        {
+          "type": "Runeforged Tattered Robe",
+          "min_ilvl": 30
+        },
+        {
+          "type": "Runeforged Thane Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Tideseer Mantle",
+          "min_ilvl": 51
+        },
+        {
+          "type": "Runeforged Trailblazer Armour",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Utzaal Cuirass",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Vaal Cuirass",
+          "min_ilvl": 37
+        },
+        {
+          "type": "Runeforged Vagabond Armour",
+          "min_ilvl": 22
+        },
+        {
+          "type": "Runeforged Vile Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Votive Raiment",
+          "min_ilvl": 34
+        },
+        {
+          "type": "Runeforged Warlord Cuirass",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Waxed Jacket",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Wayfarer Jacket",
+          "min_ilvl": 32
+        },
+        {
+          "type": "Runeforged Wolfskin Mantle",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Wyrmscale Coat",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Adorned Coat",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Altar Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Ancestral Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Anchorite Garb",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Ancient Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Arcane Raiment",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Assassin Garb",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Bone Raiment",
+          "min_ilvl": 53
+        },
+        {
+          "type": "Runemastered Chain Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Cleric Vestments",
+          "min_ilvl": 81
+        },
+        {
+          "type": "Runemastered Cloaked Mail",
+          "min_ilvl": 35
+        },
+        {
+          "type": "Runemastered Corvus Mantle",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Elementalist Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Explorer Armour",
+          "min_ilvl": 79
+        },
+        {
+          "type": "Runemastered Exquisite Vest",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Feathered Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Full Plate",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Gilded Vestments",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Grand Regalia",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Grasping Mail",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Havoc Raiment",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Hermit Garb",
+          "min_ilvl": 37
+        },
+        {
+          "type": "Runemastered Heroic Armour",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Hexer's Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Iron Cuirass",
+          "min_ilvl": 11
+        },
+        {
+          "type": "Runemastered Ironclad Vestments",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Keth Raiment",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Knight Armour",
+          "min_ilvl": 51
+        },
+        {
+          "type": "Runemastered Leather Vest",
+          "min_ilvl": 58
+        },
+        {
+          "type": "Runemastered Mail Vestments",
+          "min_ilvl": 79
+        },
+        {
+          "type": "Runemastered Marabout Garb",
+          "min_ilvl": 53
+        },
+        {
+          "type": "Runemastered Maraketh Cuirass",
+          "min_ilvl": 21
+        },
+        {
+          "type": "Runemastered Ornate Ringmail",
+          "min_ilvl": 26
+        },
+        {
+          "type": "Runemastered Pathfinder Coat",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Pilgrim Vestments",
+          "min_ilvl": 8
+        },
+        {
+          "type": "Runemastered Primal Markings",
+          "min_ilvl": 84
+        },
+        {
+          "type": "Runemastered Quilted Vest",
+          "min_ilvl": 8
+        },
+        {
+          "type": "Runemastered Revered Vestments",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Rhoahide Coat",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Rogue Armour",
+          "min_ilvl": 26
+        },
+        {
+          "type": "Runemastered Rusted Cuirass",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Sacrificial Mantle",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Sacrificial Regalia",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Scale Mail",
+          "min_ilvl": 70
+        },
+        {
+          "type": "Runemastered Scalper's Jacket",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Scholar's Raiment",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Scout's Vest",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Serpentscale Coat",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Shaman Mantle",
+          "min_ilvl": 60
+        },
+        {
+          "type": "Runemastered Shrouded Vest",
+          "min_ilvl": 24
+        },
+        {
+          "type": "Runemastered Silk Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Smuggler Coat",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Steel Plate",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Strider Vest",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Studded Vest",
+          "min_ilvl": 26
+        },
+        {
+          "type": "Runemastered Tattered Robe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Tideseer Mantle",
+          "min_ilvl": 53
+        },
+        {
+          "type": "Runemastered Vaal Cuirass",
+          "min_ilvl": 49
+        },
+        {
+          "type": "Runemastered Vagabond Armour",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Votive Raiment",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Waxed Jacket",
+          "min_ilvl": 11
+        },
+        {
+          "type": "Runemastered Wayfarer Jacket",
+          "min_ilvl": 43
+        },
+        {
+          "type": "Runner Vest"
+        },
+        {
+          "type": "Rusted Cuirass"
+        },
+        {
+          "type": "Sacramental Robe"
+        },
+        {
+          "type": "Sacrificial Mantle"
+        },
+        {
+          "type": "Sacrificial Regalia"
+        },
+        {
+          "type": "Sandsworn Cuirass",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Scale Mail"
+        },
+        {
+          "type": "Scalper's Jacket"
+        },
+        {
+          "type": "Scholar's Raiment",
+          "min_ilvl": 58
+        },
+        {
+          "type": "Scoundrel Armour",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Scoundrel Jacket"
+        },
+        {
+          "type": "Scout's Vest"
+        },
+        {
+          "type": "Seastorm Mantle"
+        },
+        {
+          "type": "Serpentscale Coat"
+        },
+        {
+          "type": "Shaman Mantle"
+        },
+        {
+          "type": "Shrouded Mail"
+        },
+        {
+          "type": "Shrouded Vest"
+        },
+        {
+          "type": "Silk Robe"
+        },
+        {
+          "type": "Sleek Jacket"
+        },
+        {
+          "type": "Slipstrike Vest"
+        },
+        {
+          "type": "Smuggler Coat"
+        },
+        {
+          "type": "Soldier Cuirass"
+        },
+        {
+          "type": "Steel Plate"
+        },
+        {
+          "type": "Stone Cuirass"
+        },
+        {
+          "type": "Strider Vest"
+        },
+        {
+          "type": "Studded Vest"
+        },
+        {
+          "type": "Swiftstalker Coat"
+        },
+        {
+          "type": "Tattered Robe"
+        },
+        {
+          "type": "Templar Vestments",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Thane Mail"
+        },
+        {
+          "type": "Tideseer Mantle"
+        },
+        {
+          "type": "Trailblazer Armour"
+        },
+        {
+          "type": "Utzaal Cuirass"
+        },
+        {
+          "type": "Vaal Cuirass"
+        },
+        {
+          "type": "Vagabond Armour"
+        },
+        {
+          "type": "Vile Robe"
+        },
+        {
+          "type": "Votive Raiment"
+        },
+        {
+          "type": "Wanderer Armour",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Warlord Cuirass"
+        },
+        {
+          "type": "Waxed Jacket"
+        },
+        {
+          "type": "Wayfarer Jacket"
+        },
+        {
+          "type": "Wolfskin Mantle"
+        },
+        {
+          "type": "Wyrmscale Coat"
+        }
+      ],
+      "boots": [
+        {
+          "type": "Adherent Leggings",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Ancient Leggings"
+        },
+        {
+          "type": "Apostle Leggings"
+        },
+        {
+          "type": "Bangled Sandals",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Bastion Sabatons"
+        },
+        {
+          "type": "Blacksteel Sabatons"
+        },
+        {
+          "type": "Bound Boots",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Bound Leggings",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Bound Sandals"
+        },
+        {
+          "type": "Braced Sabatons"
+        },
+        {
+          "type": "Bronze Greaves"
+        },
+        {
+          "type": "Bulwark Greaves"
+        },
+        {
+          "type": "Carved Greaves"
+        },
+        {
+          "type": "Cavalry Boots"
+        },
+        {
+          "type": "Charmed Shoes"
+        },
+        {
+          "type": "Cinched Boots"
+        },
+        {
+          "type": "Covered Sabatons"
+        },
+        {
+          "type": "Cryptic Leggings"
+        },
+        {
+          "type": "Daggerfoot Shoes"
+        },
+        {
+          "type": "Dragonscale Boots"
+        },
+        {
+          "type": "Drakeskin Boots"
+        },
+        {
+          "type": "Dunerunner Sandals"
+        },
+        {
+          "type": "Elegant Greaves"
+        },
+        {
+          "type": "Elegant Slippers"
+        },
+        {
+          "type": "Embossed Boots"
+        },
+        {
+          "type": "Embroidered Boots",
+          "min_ilvl": 61
+        },
+        {
+          "type": "Faithful Leggings"
+        },
+        {
+          "type": "Feathered Sandals"
+        },
+        {
+          "type": "Flared Boots"
+        },
+        {
+          "type": "Flax Sandals"
+        },
+        {
+          "type": "Fortress Sabatons"
+        },
+        {
+          "type": "Frayed Shoes"
+        },
+        {
+          "type": "Goldwork Sabatons",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Grand Cuisses"
+        },
+        {
+          "type": "Hunting Shoes"
+        },
+        {
+          "type": "Iron Greaves"
+        },
+        {
+          "type": "Laced Boots"
+        },
+        {
+          "type": "Laced Sandals",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Lattice Sandals"
+        },
+        {
+          "type": "Lionheart Greaves",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Lizardscale Boots"
+        },
+        {
+          "type": "Luxurious Slippers"
+        },
+        {
+          "type": "Mail Sabatons"
+        },
+        {
+          "type": "Noble Sabatons"
+        },
+        {
+          "type": "Ornate Greaves"
+        },
+        {
+          "type": "Padded Leggings"
+        },
+        {
+          "type": "Pelt Leggings"
+        },
+        {
+          "type": "Plated Greaves",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Quickslip Shoes"
+        },
+        {
+          "type": "Rawhide Boots"
+        },
+        {
+          "type": "Reefsteel Greaves"
+        },
+        {
+          "type": "Rough Greaves"
+        },
+        {
+          "type": "Runeforged Apostle Leggings"
+        },
+        {
+          "type": "Runeforged Bastion Sabatons"
+        },
+        {
+          "type": "Runeforged Blacksteel Sabatons"
+        },
+        {
+          "type": "Runeforged Bound Sandals"
+        },
+        {
+          "type": "Runeforged Braced Sabatons"
+        },
+        {
+          "type": "Runeforged Bronze Greaves"
+        },
+        {
+          "type": "Runeforged Bulwark Greaves"
+        },
+        {
+          "type": "Runeforged Carved Greaves"
+        },
+        {
+          "type": "Runeforged Cavalry Boots"
+        },
+        {
+          "type": "Runeforged Charmed Shoes"
+        },
+        {
+          "type": "Runeforged Cinched Boots"
+        },
+        {
+          "type": "Runeforged Covered Sabatons"
+        },
+        {
+          "type": "Runeforged Cryptic Leggings"
+        },
+        {
+          "type": "Runeforged Daggerfoot Shoes"
+        },
+        {
+          "type": "Runeforged Dragonscale Boots"
+        },
+        {
+          "type": "Runeforged Drakeskin Boots"
+        },
+        {
+          "type": "Runeforged Dunerunner Sandals"
+        },
+        {
+          "type": "Runeforged Elegant Greaves"
+        },
+        {
+          "type": "Runeforged Elegant Slippers"
+        },
+        {
+          "type": "Runeforged Embossed Boots"
+        },
+        {
+          "type": "Runeforged Faithful Leggings"
+        },
+        {
+          "type": "Runeforged Feathered Sandals"
+        },
+        {
+          "type": "Runeforged Flared Boots"
+        },
+        {
+          "type": "Runeforged Flax Sandals"
+        },
+        {
+          "type": "Runeforged Fortress Sabatons"
+        },
+        {
+          "type": "Runeforged Frayed Shoes"
+        },
+        {
+          "type": "Runeforged Hunting Shoes"
+        },
+        {
+          "type": "Runeforged Iron Greaves"
+        },
+        {
+          "type": "Runeforged Laced Boots"
+        },
+        {
+          "type": "Runeforged Lattice Sandals"
+        },
+        {
+          "type": "Runeforged Lizardscale Boots"
+        },
+        {
+          "type": "Runeforged Luxurious Slippers"
+        },
+        {
+          "type": "Runeforged Mail Sabatons"
+        },
+        {
+          "type": "Runeforged Noble Sabatons"
+        },
+        {
+          "type": "Runeforged Ornate Greaves"
+        },
+        {
+          "type": "Runeforged Padded Leggings"
+        },
+        {
+          "type": "Runeforged Pelt Leggings"
+        },
+        {
+          "type": "Runeforged Quickslip Shoes"
+        },
+        {
+          "type": "Runeforged Rawhide Boots"
+        },
+        {
+          "type": "Runeforged Reefsteel Greaves"
+        },
+        {
+          "type": "Runeforged Rough Greaves"
+        },
+        {
+          "type": "Runeforged Sandsworn Sandals"
+        },
+        {
+          "type": "Runeforged Secured Leggings"
+        },
+        {
+          "type": "Runeforged Sekhema Sandals"
+        },
+        {
+          "type": "Runeforged Serpentscale Boots"
+        },
+        {
+          "type": "Runeforged Shamanistic Leggings"
+        },
+        {
+          "type": "Runeforged Silk Slippers"
+        },
+        {
+          "type": "Runeforged Stacked Sabatons"
+        },
+        {
+          "type": "Runeforged Steelpoint Shoes"
+        },
+        {
+          "type": "Runeforged Stone Greaves"
+        },
+        {
+          "type": "Runeforged Straw Sandals"
+        },
+        {
+          "type": "Runeforged Studded Boots"
+        },
+        {
+          "type": "Runeforged Tasalian Greaves"
+        },
+        {
+          "type": "Runeforged Threaded Shoes"
+        },
+        {
+          "type": "Runeforged Treerunner Shoes"
+        },
+        {
+          "type": "Runeforged Trimmed Greaves"
+        },
+        {
+          "type": "Runeforged Vaal Greaves"
+        },
+        {
+          "type": "Runeforged Veteran Sabatons"
+        },
+        {
+          "type": "Runeforged Wanderer Shoes"
+        },
+        {
+          "type": "Runeforged Warlock Leggings"
+        },
+        {
+          "type": "Runeforged Weaver Leggings"
+        },
+        {
+          "type": "Runeforged Wrapped Sandals"
+        },
+        {
+          "type": "Runemastered Ancient Leggings",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Braced Sabatons",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Bronze Greaves",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Cinched Boots",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Covered Sabatons",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Embossed Boots",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Feathered Sandals",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Grand Cuisses",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Hunting Shoes",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Iron Greaves",
+          "min_ilvl": 41
+        },
+        {
+          "type": "Runemastered Laced Boots"
+        },
+        {
+          "type": "Runemastered Lattice Sandals"
+        },
+        {
+          "type": "Runemastered Lizardscale Boots"
+        },
+        {
+          "type": "Runemastered Mail Sabatons"
+        },
+        {
+          "type": "Runemastered Rough Greaves"
+        },
+        {
+          "type": "Runemastered Secured Leggings"
+        },
+        {
+          "type": "Runemastered Silk Slippers"
+        },
+        {
+          "type": "Runemastered Stacked Sabatons"
+        },
+        {
+          "type": "Runemastered Stone Greaves"
+        },
+        {
+          "type": "Runemastered Straw Sandals"
+        },
+        {
+          "type": "Runemastered Threaded Shoes"
+        },
+        {
+          "type": "Runemastered Trimmed Greaves"
+        },
+        {
+          "type": "Runemastered Velour Shoes"
+        },
+        {
+          "type": "Runemastered Wrapped Sandals"
+        },
+        {
+          "type": "Sandsworn Sandals"
+        },
+        {
+          "type": "Secured Leggings"
+        },
+        {
+          "type": "Sekhema Sandals"
+        },
+        {
+          "type": "Serpentscale Boots"
+        },
+        {
+          "type": "Shamanistic Leggings"
+        },
+        {
+          "type": "Silk Slippers"
+        },
+        {
+          "type": "Silverbuckled Shoes",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Sleek Boots",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Soldiering Sabatons",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Stacked Sabatons"
+        },
+        {
+          "type": "Steelpoint Shoes"
+        },
+        {
+          "type": "Stone Greaves"
+        },
+        {
+          "type": "Straw Sandals"
+        },
+        {
+          "type": "Studded Boots"
+        },
+        {
+          "type": "Tasalian Greaves"
+        },
+        {
+          "type": "Threaded Shoes"
+        },
+        {
+          "type": "Treerunner Shoes"
+        },
+        {
+          "type": "Trimmed Greaves"
+        },
+        {
+          "type": "Vaal Greaves"
+        },
+        {
+          "type": "Velour Shoes"
+        },
+        {
+          "type": "Veteran Sabatons"
+        },
+        {
+          "type": "Wanderer Shoes"
+        },
+        {
+          "type": "Warlock Leggings"
+        },
+        {
+          "type": "Wayfarer Shoes",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Weaver Leggings"
+        },
+        {
+          "type": "Wrapped Sandals"
+        }
+      ],
+      "foci": [
+        {
+          "type": "Antler Focus"
+        },
+        {
+          "type": "Arrayed Focus"
+        },
+        {
+          "type": "Crystal Focus"
+        },
+        {
+          "type": "Cultist Focus"
+        },
+        {
+          "type": "Druidic Focus"
+        },
+        {
+          "type": "Engraved Focus"
+        },
+        {
+          "type": "Hallowed Focus"
+        },
+        {
+          "type": "Jingling Focus",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Leyline Focus"
+        },
+        {
+          "type": "Plumed Focus"
+        },
+        {
+          "type": "Runed Focus"
+        },
+        {
+          "type": "Runeforged Antler Focus"
+        },
+        {
+          "type": "Runeforged Arrayed Focus"
+        },
+        {
+          "type": "Runeforged Crystal Focus"
+        },
+        {
+          "type": "Runeforged Cultist Focus"
+        },
+        {
+          "type": "Runeforged Druidic Focus"
+        },
+        {
+          "type": "Runeforged Engraved Focus"
+        },
+        {
+          "type": "Runeforged Hallowed Focus"
+        },
+        {
+          "type": "Runeforged Leyline Focus"
+        },
+        {
+          "type": "Runeforged Plumed Focus"
+        },
+        {
+          "type": "Runeforged Runed Focus"
+        },
+        {
+          "type": "Runeforged Sacred Focus"
+        },
+        {
+          "type": "Runeforged Tasalian Focus"
+        },
+        {
+          "type": "Runeforged Tonal Focus"
+        },
+        {
+          "type": "Runeforged Twig Focus"
+        },
+        {
+          "type": "Runeforged Voodoo Focus"
+        },
+        {
+          "type": "Runeforged Whorl Focus"
+        },
+        {
+          "type": "Runeforged Woven Focus"
+        },
+        {
+          "type": "Runemastered Antler Focus",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Crystal Focus"
+        },
+        {
+          "type": "Runemastered Engraved Focus"
+        },
+        {
+          "type": "Runemastered Plumed Focus"
+        },
+        {
+          "type": "Runemastered Tonal Focus",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Twig Focus"
+        },
+        {
+          "type": "Runemastered Voodoo Focus",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Woven Focus"
+        },
+        {
+          "type": "Sacred Focus"
+        },
+        {
+          "type": "Staghorn Focus",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Tasalian Focus"
+        },
+        {
+          "type": "Tonal Focus"
+        },
+        {
+          "type": "Twig Focus"
+        },
+        {
+          "type": "Voodoo Focus"
+        },
+        {
+          "type": "Whorl Focus"
+        },
+        {
+          "type": "Woven Focus"
+        },
+        {
+          "type": "Wreath Focus",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        }
+      ],
+      "gloves": [
+        {
+          "type": "Adherent Cuffs"
+        },
+        {
+          "type": "Adorned Wraps"
+        },
+        {
+          "type": "Aged Cuffs"
+        },
+        {
+          "type": "Ancient Cuffs"
+        },
+        {
+          "type": "Ancient Mitts"
+        },
+        {
+          "type": "Bandage Wraps",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Barbed Bracers"
+        },
+        {
+          "type": "Baroque Gloves"
+        },
+        {
+          "type": "Blacksteel Gauntlets"
+        },
+        {
+          "type": "Bolstered Mitts"
+        },
+        {
+          "type": "Bound Bracers"
+        },
+        {
+          "type": "Bound Cuffs"
+        },
+        {
+          "type": "Braided Cuffs",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Buckled Wraps"
+        },
+        {
+          "type": "Burnished Gauntlets"
+        },
+        {
+          "type": "Cambric Wraps",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Captain Gauntlets",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Commander Gauntlets"
+        },
+        {
+          "type": "Cultist Gauntlets"
+        },
+        {
+          "type": "Detailed Mitts"
+        },
+        {
+          "type": "Doubled Gauntlets"
+        },
+        {
+          "type": "Elegant Mitts",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Elegant Wraps"
+        },
+        {
+          "type": "Embellished Gloves",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Embroidered Gloves"
+        },
+        {
+          "type": "Engraved Bracers"
+        },
+        {
+          "type": "Feathered Mitts"
+        },
+        {
+          "type": "Fine Bracers"
+        },
+        {
+          "type": "Firm Bracers"
+        },
+        {
+          "type": "Furtive Wraps"
+        },
+        {
+          "type": "Gauze Wraps"
+        },
+        {
+          "type": "Gleaming Cuffs"
+        },
+        {
+          "type": "Gold Gloves"
+        },
+        {
+          "type": "Goldcast Cuffs"
+        },
+        {
+          "type": "Grand Bracers"
+        },
+        {
+          "type": "Grand Manchettes"
+        },
+        {
+          "type": "Grim Gloves"
+        },
+        {
+          "type": "Heirloom Cuffs",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Hunting Bracers",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Intricate Gloves"
+        },
+        {
+          "type": "Ironmail Gauntlets",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Jewelled Gloves"
+        },
+        {
+          "type": "Kalguuran Cuffs"
+        },
+        {
+          "type": "Knightly Mitts"
+        },
+        {
+          "type": "Layered Gauntlets"
+        },
+        {
+          "type": "Linen Wraps"
+        },
+        {
+          "type": "Massive Mitts"
+        },
+        {
+          "type": "Moulded Mitts"
+        },
+        {
+          "type": "Ominous Gloves",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Opulent Gloves"
+        },
+        {
+          "type": "Ornate Cuffs"
+        },
+        {
+          "type": "Ornate Gauntlets"
+        },
+        {
+          "type": "Ornate Mitts"
+        },
+        {
+          "type": "Pauascale Gloves"
+        },
+        {
+          "type": "Plate Gauntlets"
+        },
+        {
+          "type": "Plated Mitts",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Polished Bracers"
+        },
+        {
+          "type": "Refined Bracers"
+        },
+        {
+          "type": "Ringmail Gauntlets"
+        },
+        {
+          "type": "Riveted Mitts"
+        },
+        {
+          "type": "Rope Cuffs"
+        },
+        {
+          "type": "Runeforged Adherent Cuffs"
+        },
+        {
+          "type": "Runeforged Adorned Wraps"
+        },
+        {
+          "type": "Runeforged Aged Cuffs"
+        },
+        {
+          "type": "Runeforged Ancient Cuffs"
+        },
+        {
+          "type": "Runeforged Ancient Mitts"
+        },
+        {
+          "type": "Runeforged Barbed Bracers"
+        },
+        {
+          "type": "Runeforged Baroque Gloves"
+        },
+        {
+          "type": "Runeforged Blacksteel Gauntlets"
+        },
+        {
+          "type": "Runeforged Bolstered Mitts"
+        },
+        {
+          "type": "Runeforged Bound Bracers"
+        },
+        {
+          "type": "Runeforged Bound Cuffs"
+        },
+        {
+          "type": "Runeforged Buckled Wraps"
+        },
+        {
+          "type": "Runeforged Commander Gauntlets"
+        },
+        {
+          "type": "Runeforged Cultist Gauntlets"
+        },
+        {
+          "type": "Runeforged Detailed Mitts"
+        },
+        {
+          "type": "Runeforged Doubled Gauntlets"
+        },
+        {
+          "type": "Runeforged Elegant Wraps"
+        },
+        {
+          "type": "Runeforged Feathered Mitts"
+        },
+        {
+          "type": "Runeforged Fine Bracers"
+        },
+        {
+          "type": "Runeforged Firm Bracers"
+        },
+        {
+          "type": "Runeforged Gauze Wraps"
+        },
+        {
+          "type": "Runeforged Gleaming Cuffs"
+        },
+        {
+          "type": "Runeforged Gold Gloves"
+        },
+        {
+          "type": "Runeforged Goldcast Cuffs"
+        },
+        {
+          "type": "Runeforged Grand Bracers"
+        },
+        {
+          "type": "Runeforged Grim Gloves"
+        },
+        {
+          "type": "Runeforged Intricate Gloves"
+        },
+        {
+          "type": "Runeforged Jewelled Gloves"
+        },
+        {
+          "type": "Runeforged Kalguuran Cuffs"
+        },
+        {
+          "type": "Runeforged Knightly Mitts"
+        },
+        {
+          "type": "Runeforged Layered Gauntlets"
+        },
+        {
+          "type": "Runeforged Linen Wraps"
+        },
+        {
+          "type": "Runeforged Massive Mitts"
+        },
+        {
+          "type": "Runeforged Moulded Mitts"
+        },
+        {
+          "type": "Runeforged Opulent Gloves"
+        },
+        {
+          "type": "Runeforged Ornate Cuffs"
+        },
+        {
+          "type": "Runeforged Ornate Mitts"
+        },
+        {
+          "type": "Runeforged Pauascale Gloves"
+        },
+        {
+          "type": "Runeforged Plate Gauntlets"
+        },
+        {
+          "type": "Runeforged Polished Bracers"
+        },
+        {
+          "type": "Runeforged Refined Bracers"
+        },
+        {
+          "type": "Runeforged Ringmail Gauntlets"
+        },
+        {
+          "type": "Runeforged Riveted Mitts"
+        },
+        {
+          "type": "Runeforged Rope Cuffs"
+        },
+        {
+          "type": "Runeforged Sectioned Bracers"
+        },
+        {
+          "type": "Runeforged Secured Wraps"
+        },
+        {
+          "type": "Runeforged Sirenscale Gloves"
+        },
+        {
+          "type": "Runeforged Sombre Gloves"
+        },
+        {
+          "type": "Runeforged Spiked Bracers"
+        },
+        {
+          "type": "Runeforged Spined Bracers"
+        },
+        {
+          "type": "Runeforged Spiral Wraps"
+        },
+        {
+          "type": "Runeforged Stalking Bracers"
+        },
+        {
+          "type": "Runeforged Steelmail Gauntlets"
+        },
+        {
+          "type": "Runeforged Stitched Gloves"
+        },
+        {
+          "type": "Runeforged Stocky Mitts"
+        },
+        {
+          "type": "Runeforged Suede Bracers"
+        },
+        {
+          "type": "Runeforged Tempered Mitts"
+        },
+        {
+          "type": "Runeforged Torn Gloves"
+        },
+        {
+          "type": "Runeforged Vaal Gloves"
+        },
+        {
+          "type": "Runeforged Vaal Mitts"
+        },
+        {
+          "type": "Runeforged Vaal Wraps"
+        },
+        {
+          "type": "Runeforged War Wraps"
+        },
+        {
+          "type": "Runeforged Zealot Gauntlets"
+        },
+        {
+          "type": "Runemastered Aged Cuffs"
+        },
+        {
+          "type": "Runemastered Bolstered Mitts"
+        },
+        {
+          "type": "Runemastered Burnished Gauntlets"
+        },
+        {
+          "type": "Runemastered Doubled Gauntlets"
+        },
+        {
+          "type": "Runemastered Embroidered Gloves"
+        },
+        {
+          "type": "Runemastered Fine Bracers"
+        },
+        {
+          "type": "Runemastered Firm Bracers"
+        },
+        {
+          "type": "Runemastered Furtive Wraps"
+        },
+        {
+          "type": "Runemastered Gauze Wraps"
+        },
+        {
+          "type": "Runemastered Goldcast Cuffs"
+        },
+        {
+          "type": "Runemastered Grand Manchettes"
+        },
+        {
+          "type": "Runemastered Intricate Gloves"
+        },
+        {
+          "type": "Runemastered Jewelled Gloves"
+        },
+        {
+          "type": "Runemastered Layered Gauntlets"
+        },
+        {
+          "type": "Runemastered Linen Wraps"
+        },
+        {
+          "type": "Runemastered Moulded Mitts"
+        },
+        {
+          "type": "Runemastered Pauascale Gloves"
+        },
+        {
+          "type": "Runemastered Plate Gauntlets"
+        },
+        {
+          "type": "Runemastered Ringmail Gauntlets"
+        },
+        {
+          "type": "Runemastered Riveted Mitts"
+        },
+        {
+          "type": "Runemastered Rope Cuffs"
+        },
+        {
+          "type": "Runemastered Sectioned Bracers"
+        },
+        {
+          "type": "Runemastered Sombre Gloves"
+        },
+        {
+          "type": "Runemastered Spined Bracers"
+        },
+        {
+          "type": "Runemastered Spiral Wraps"
+        },
+        {
+          "type": "Runemastered Stitched Gloves"
+        },
+        {
+          "type": "Runemastered Stocky Mitts"
+        },
+        {
+          "type": "Runemastered Suede Bracers"
+        },
+        {
+          "type": "Runemastered Tempered Mitts"
+        },
+        {
+          "type": "Runemastered Titan Mitts"
+        },
+        {
+          "type": "Runemastered Torn Gloves"
+        },
+        {
+          "type": "Runemastered Utility Wraps"
+        },
+        {
+          "type": "Runemastered Verisium Cuffs"
+        },
+        {
+          "type": "Sectioned Bracers"
+        },
+        {
+          "type": "Secured Wraps"
+        },
+        {
+          "type": "Sirenscale Gloves"
+        },
+        {
+          "type": "Sombre Gloves"
+        },
+        {
+          "type": "Spiked Bracers"
+        },
+        {
+          "type": "Spined Bracers"
+        },
+        {
+          "type": "Spiral Wraps"
+        },
+        {
+          "type": "Stalking Bracers"
+        },
+        {
+          "type": "Steelmail Gauntlets"
+        },
+        {
+          "type": "Stitched Gloves"
+        },
+        {
+          "type": "Stocky Mitts"
+        },
+        {
+          "type": "Suede Bracers"
+        },
+        {
+          "type": "Swift Bracers",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Tempered Mitts"
+        },
+        {
+          "type": "Tethering Bands",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Titan Mitts"
+        },
+        {
+          "type": "Torn Gloves"
+        },
+        {
+          "type": "Utility Wraps"
+        },
+        {
+          "type": "Vaal Gloves"
+        },
+        {
+          "type": "Vaal Mitts"
+        },
+        {
+          "type": "Vaal Wraps"
+        },
+        {
+          "type": "War Wraps"
+        },
+        {
+          "type": "Zealot Gauntlets"
+        }
+      ],
+      "helmets": [
+        {
+          "type": "Ancestral Tiara"
+        },
+        {
+          "type": "Ancient Visor"
+        },
+        {
+          "type": "Avian Mask"
+        },
+        {
+          "type": "Avian Tiara",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Bandit Mask",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Beaded Circlet"
+        },
+        {
+          "type": "Brigand Mask"
+        },
+        {
+          "type": "Brimmed Helm"
+        },
+        {
+          "type": "Cabalist Helm"
+        },
+        {
+          "type": "Cassis Helm"
+        },
+        {
+          "type": "Chain Tiara"
+        },
+        {
+          "type": "Champion Helm"
+        },
+        {
+          "type": "Closed Helm"
+        },
+        {
+          "type": "Commander Greathelm"
+        },
+        {
+          "type": "Corroded Greathelm",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Corsair Cap"
+        },
+        {
+          "type": "Covert Hood"
+        },
+        {
+          "type": "Cowled Helm"
+        },
+        {
+          "type": "Cryptic Crown"
+        },
+        {
+          "type": "Cryptic Helm"
+        },
+        {
+          "type": "Cultist Crown"
+        },
+        {
+          "type": "Death Mask"
+        },
+        {
+          "type": "Decorated Helm"
+        },
+        {
+          "type": "Deerstalker Hood"
+        },
+        {
+          "type": "Desert Cap"
+        },
+        {
+          "type": "Desert Circlet",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Divine Crown"
+        },
+        {
+          "type": "Domed Helm",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Druidic Circlet",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Druidic Crown"
+        },
+        {
+          "type": "Elegant Greathelm"
+        },
+        {
+          "type": "Elite Greathelm"
+        },
+        {
+          "type": "Engraved Helm",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Face Mask"
+        },
+        {
+          "type": "Faridun Mask"
+        },
+        {
+          "type": "Feathered Tiara"
+        },
+        {
+          "type": "Felt Cap"
+        },
+        {
+          "type": "Fierce Greathelm"
+        },
+        {
+          "type": "Forest Crown",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Freebooter Cap"
+        },
+        {
+          "type": "Gladiatorial Helm"
+        },
+        {
+          "type": "Gold Circlet"
+        },
+        {
+          "type": "Golden Visage",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Grand Visage"
+        },
+        {
+          "type": "Grinning Mask"
+        },
+        {
+          "type": "Guarded Helm"
+        },
+        {
+          "type": "Hallowed Crown"
+        },
+        {
+          "type": "Heavy Crown"
+        },
+        {
+          "type": "Hewn Mask"
+        },
+        {
+          "type": "Homeguard Greathelm",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Hooded Mask"
+        },
+        {
+          "type": "Horned Crown"
+        },
+        {
+          "type": "Hunter Hood"
+        },
+        {
+          "type": "Imperial Greathelm"
+        },
+        {
+          "type": "Inquisitor Crown"
+        },
+        {
+          "type": "Iron Crown"
+        },
+        {
+          "type": "Jade Tiara"
+        },
+        {
+          "type": "Jungle Tiara"
+        },
+        {
+          "type": "Kamasan Tiara"
+        },
+        {
+          "type": "Lace Hood"
+        },
+        {
+          "type": "Leatherbound Hood"
+        },
+        {
+          "type": "Magus Tiara"
+        },
+        {
+          "type": "Mailed Crown",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Martyr Crown"
+        },
+        {
+          "type": "Masked Greathelm"
+        },
+        {
+          "type": "Mercenary Greathelm",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Narrow Hood",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Noble Greathelm"
+        },
+        {
+          "type": "Oak Mask",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Paragon Greathelm"
+        },
+        {
+          "type": "Pariah Mask"
+        },
+        {
+          "type": "Plumed Cap",
+          "min_ilvl": 61
+        },
+        {
+          "type": "Rotted Hood",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Ancestral Tiara"
+        },
+        {
+          "type": "Runeforged Avian Mask"
+        },
+        {
+          "type": "Runeforged Beaded Circlet"
+        },
+        {
+          "type": "Runeforged Brigand Mask"
+        },
+        {
+          "type": "Runeforged Brimmed Helm"
+        },
+        {
+          "type": "Runeforged Cabalist Helm"
+        },
+        {
+          "type": "Runeforged Chain Tiara"
+        },
+        {
+          "type": "Runeforged Champion Helm"
+        },
+        {
+          "type": "Runeforged Closed Helm"
+        },
+        {
+          "type": "Runeforged Commander Greathelm"
+        },
+        {
+          "type": "Runeforged Corsair Cap"
+        },
+        {
+          "type": "Runeforged Cowled Helm"
+        },
+        {
+          "type": "Runeforged Cryptic Crown"
+        },
+        {
+          "type": "Runeforged Cryptic Helm"
+        },
+        {
+          "type": "Runeforged Cultist Crown"
+        },
+        {
+          "type": "Runeforged Deerstalker Hood"
+        },
+        {
+          "type": "Runeforged Desert Cap"
+        },
+        {
+          "type": "Runeforged Divine Crown"
+        },
+        {
+          "type": "Runeforged Druidic Crown"
+        },
+        {
+          "type": "Runeforged Elegant Greathelm"
+        },
+        {
+          "type": "Runeforged Elite Greathelm"
+        },
+        {
+          "type": "Runeforged Face Mask"
+        },
+        {
+          "type": "Runeforged Faridun Mask"
+        },
+        {
+          "type": "Runeforged Feathered Tiara"
+        },
+        {
+          "type": "Runeforged Felt Cap"
+        },
+        {
+          "type": "Runeforged Fierce Greathelm"
+        },
+        {
+          "type": "Runeforged Freebooter Cap"
+        },
+        {
+          "type": "Runeforged Gladiatorial Helm"
+        },
+        {
+          "type": "Runeforged Gold Circlet"
+        },
+        {
+          "type": "Runeforged Grinning Mask"
+        },
+        {
+          "type": "Runeforged Guarded Helm"
+        },
+        {
+          "type": "Runeforged Hallowed Crown"
+        },
+        {
+          "type": "Runeforged Heavy Crown"
+        },
+        {
+          "type": "Runeforged Hewn Mask"
+        },
+        {
+          "type": "Runeforged Hooded Mask"
+        },
+        {
+          "type": "Runeforged Horned Crown"
+        },
+        {
+          "type": "Runeforged Hunter Hood"
+        },
+        {
+          "type": "Runeforged Imperial Greathelm"
+        },
+        {
+          "type": "Runeforged Inquisitor Crown"
+        },
+        {
+          "type": "Runeforged Iron Crown"
+        },
+        {
+          "type": "Runeforged Jade Tiara"
+        },
+        {
+          "type": "Runeforged Jungle Tiara"
+        },
+        {
+          "type": "Runeforged Kamasan Tiara"
+        },
+        {
+          "type": "Runeforged Lace Hood"
+        },
+        {
+          "type": "Runeforged Leatherbound Hood"
+        },
+        {
+          "type": "Runeforged Martyr Crown"
+        },
+        {
+          "type": "Runeforged Masked Greathelm"
+        },
+        {
+          "type": "Runeforged Noble Greathelm"
+        },
+        {
+          "type": "Runeforged Paragon Greathelm"
+        },
+        {
+          "type": "Runeforged Pariah Mask"
+        },
+        {
+          "type": "Runeforged Rusted Greathelm"
+        },
+        {
+          "type": "Runeforged Saintly Crown"
+        },
+        {
+          "type": "Runeforged Sandsworn Tiara"
+        },
+        {
+          "type": "Runeforged Shabby Hood"
+        },
+        {
+          "type": "Runeforged Shielded Helm"
+        },
+        {
+          "type": "Runeforged Skycrown Tiara"
+        },
+        {
+          "type": "Runeforged Soaring Mask"
+        },
+        {
+          "type": "Runeforged Soldier Greathelm"
+        },
+        {
+          "type": "Runeforged Solid Mask"
+        },
+        {
+          "type": "Runeforged Sorcerous Tiara"
+        },
+        {
+          "type": "Runeforged Spired Greathelm"
+        },
+        {
+          "type": "Runeforged Spiritbone Crown"
+        },
+        {
+          "type": "Runeforged Swathed Cap"
+        },
+        {
+          "type": "Runeforged Trapper Hood"
+        },
+        {
+          "type": "Runeforged Tribal Mask"
+        },
+        {
+          "type": "Runeforged Twig Circlet"
+        },
+        {
+          "type": "Runeforged Veiled Mask"
+        },
+        {
+          "type": "Runeforged Vermeil Circlet"
+        },
+        {
+          "type": "Runeforged Viper Cap"
+        },
+        {
+          "type": "Runeforged Visored Helm"
+        },
+        {
+          "type": "Runeforged Warded Helm"
+        },
+        {
+          "type": "Runeforged Warmonger Greathelm"
+        },
+        {
+          "type": "Runeforged Warrior Greathelm"
+        },
+        {
+          "type": "Runeforged Wicker Tiara"
+        },
+        {
+          "type": "Runeforged Woven Cap"
+        },
+        {
+          "type": "Runeforged Wrapped Cap"
+        },
+        {
+          "type": "Runeforged Wrapped Greathelm"
+        },
+        {
+          "type": "Runemastered Ancient Visor",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Beaded Circlet"
+        },
+        {
+          "type": "Runemastered Brimmed Helm"
+        },
+        {
+          "type": "Runemastered Chain Tiara",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Corsair Cap"
+        },
+        {
+          "type": "Runemastered Covert Hood"
+        },
+        {
+          "type": "Runemastered Cowled Helm"
+        },
+        {
+          "type": "Runemastered Cultist Crown"
+        },
+        {
+          "type": "Runemastered Death Mask"
+        },
+        {
+          "type": "Runemastered Decorated Helm"
+        },
+        {
+          "type": "Runemastered Elite Greathelm"
+        },
+        {
+          "type": "Runemastered Face Mask"
+        },
+        {
+          "type": "Runemastered Feathered Tiara",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Felt Cap"
+        },
+        {
+          "type": "Runemastered Fierce Greathelm"
+        },
+        {
+          "type": "Runemastered Gold Circlet"
+        },
+        {
+          "type": "Runemastered Grand Visage",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Guarded Helm"
+        },
+        {
+          "type": "Runemastered Heavy Crown",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Hewn Mask"
+        },
+        {
+          "type": "Runemastered Hooded Mask"
+        },
+        {
+          "type": "Runemastered Horned Crown"
+        },
+        {
+          "type": "Runemastered Hunter Hood"
+        },
+        {
+          "type": "Runemastered Iron Crown"
+        },
+        {
+          "type": "Runemastered Jade Tiara"
+        },
+        {
+          "type": "Runemastered Lace Hood",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Leatherbound Hood"
+        },
+        {
+          "type": "Runemastered Magus Tiara",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Martyr Crown"
+        },
+        {
+          "type": "Runemastered Plumed Cap",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Rusted Greathelm"
+        },
+        {
+          "type": "Runemastered Shabby Hood"
+        },
+        {
+          "type": "Runemastered Shielded Helm"
+        },
+        {
+          "type": "Runemastered Soldier Greathelm"
+        },
+        {
+          "type": "Runemastered Solid Mask"
+        },
+        {
+          "type": "Runemastered Spired Greathelm"
+        },
+        {
+          "type": "Runemastered Spiritbone Crown",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Tenebrous Crown"
+        },
+        {
+          "type": "Runemastered Tribal Mask"
+        },
+        {
+          "type": "Runemastered Twig Circlet"
+        },
+        {
+          "type": "Runemastered Veiled Mask"
+        },
+        {
+          "type": "Runemastered Velvet Cap"
+        },
+        {
+          "type": "Runemastered Vermeil Circlet"
+        },
+        {
+          "type": "Runemastered Viper Cap"
+        },
+        {
+          "type": "Runemastered Visored Helm"
+        },
+        {
+          "type": "Runemastered Warrior Greathelm"
+        },
+        {
+          "type": "Runemastered Wicker Tiara"
+        },
+        {
+          "type": "Runemastered Wrapped Greathelm"
+        },
+        {
+          "type": "Rusted Greathelm"
+        },
+        {
+          "type": "Saintly Crown"
+        },
+        {
+          "type": "Sandsworn Tiara"
+        },
+        {
+          "type": "Shabby Hood"
+        },
+        {
+          "type": "Shielded Helm"
+        },
+        {
+          "type": "Skulking Mask",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Skycrown Tiara"
+        },
+        {
+          "type": "Soaring Mask"
+        },
+        {
+          "type": "Soldier Greathelm"
+        },
+        {
+          "type": "Soldier Helm",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Solid Mask"
+        },
+        {
+          "type": "Sorcerous Tiara"
+        },
+        {
+          "type": "Spired Greathelm"
+        },
+        {
+          "type": "Spiritbone Crown"
+        },
+        {
+          "type": "Swathed Cap"
+        },
+        {
+          "type": "Tenebrous Crown"
+        },
+        {
+          "type": "Trapper Hood"
+        },
+        {
+          "type": "Tribal Mask"
+        },
+        {
+          "type": "Twig Circlet"
+        },
+        {
+          "type": "Veiled Mask"
+        },
+        {
+          "type": "Velvet Cap"
+        },
+        {
+          "type": "Vermeil Circlet"
+        },
+        {
+          "type": "Viper Cap"
+        },
+        {
+          "type": "Visored Helm"
+        },
+        {
+          "type": "Warded Helm"
+        },
+        {
+          "type": "Warmonger Greathelm"
+        },
+        {
+          "type": "Warrior Greathelm"
+        },
+        {
+          "type": "Wicker Tiara"
+        },
+        {
+          "type": "Wool Cap",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Woven Cap"
+        },
+        {
+          "type": "Wrapped Cap"
+        },
+        {
+          "type": "Wrapped Greathelm"
+        },
+        {
+          "type": "Zealot Crown",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        }
+      ],
+      "item_categories": [
+        "body_armour",
+        "boots",
+        "foci",
+        "gloves",
+        "helmets",
+        "quivers",
+        "shields"
+      ],
+      "quivers": [
+        {
+          "type": "Blunt Quiver"
+        },
+        {
+          "type": "Broadhead Quiver"
+        },
+        {
+          "type": "Fire Quiver"
+        },
+        {
+          "type": "Penetrating Quiver"
+        },
+        {
+          "type": "Primed Quiver"
+        },
+        {
+          "type": "Sacral Quiver"
+        },
+        {
+          "type": "Serrated Quiver"
+        },
+        {
+          "type": "Toxic Quiver"
+        },
+        {
+          "type": "Two-Point Quiver"
+        },
+        {
+          "type": "Visceral Quiver"
+        },
+        {
+          "type": "Volant Quiver"
+        }
+      ],
+      "shields": [
+        {
+          "type": "Aged Tower Shield",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Ancestor Tower Shield"
+        },
+        {
+          "type": "Ancient Buckler"
+        },
+        {
+          "type": "Array Buckler"
+        },
+        {
+          "type": "Avian Targe"
+        },
+        {
+          "type": "Baroque Targe"
+        },
+        {
+          "type": "Barricade Tower Shield"
+        },
+        {
+          "type": "Blacksteel Crest Shield"
+        },
+        {
+          "type": "Blacksteel Tower Shield"
+        },
+        {
+          "type": "Bladeguard Buckler"
+        },
+        {
+          "type": "Blazon Crest Shield"
+        },
+        {
+          "type": "Braced Tower Shield"
+        },
+        {
+          "type": "Bulwark Tower Shield"
+        },
+        {
+          "type": "Carved Targe"
+        },
+        {
+          "type": "Chiseled Targe"
+        },
+        {
+          "type": "Coiled Buckler",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Crescent Targe"
+        },
+        {
+          "type": "Crucible Tower Shield"
+        },
+        {
+          "type": "Cultist Tower Shield",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Dekharan Crest Shield"
+        },
+        {
+          "type": "Descry Crest Shield",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Desert Buckler"
+        },
+        {
+          "type": "Edged Buckler"
+        },
+        {
+          "type": "Effigial Tower Shield"
+        },
+        {
+          "type": "Emblem Crest Shield"
+        },
+        {
+          "type": "Engraved Crest Shield",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Feathered Targe"
+        },
+        {
+          "type": "Fortress Tower Shield"
+        },
+        {
+          "type": "Fur-lined Targe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Glacial Fortress"
+        },
+        {
+          "type": "Glowering Crest Shield"
+        },
+        {
+          "type": "Golden Targe"
+        },
+        {
+          "type": "Goldworked Tower Shield"
+        },
+        {
+          "type": "Gutspike Buckler"
+        },
+        {
+          "type": "Hardwood Targe"
+        },
+        {
+          "type": "Heraldric Tower Shield"
+        },
+        {
+          "type": "Intricate Crest Shield"
+        },
+        {
+          "type": "Iron Buckler"
+        },
+        {
+          "type": "Ironwood Targe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Jingling Buckler"
+        },
+        {
+          "type": "Jingling Crest Shield"
+        },
+        {
+          "type": "Laminate Buckler"
+        },
+        {
+          "type": "Leather Buckler"
+        },
+        {
+          "type": "Mammoth Targe"
+        },
+        {
+          "type": "Mercenary Targe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Metalworked Tower Shield",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Noble Tower Shield"
+        },
+        {
+          "type": "Oak Buckler",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Omen Crest Shield"
+        },
+        {
+          "type": "Ornate Buckler"
+        },
+        {
+          "type": "Painted Buckler",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Painted Crest Shield",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Painted Tower Shield"
+        },
+        {
+          "type": "Pearl Buckler"
+        },
+        {
+          "type": "Pelage Targe"
+        },
+        {
+          "type": "Plated Buckler"
+        },
+        {
+          "type": "Polished Targe"
+        },
+        {
+          "type": "Quartered Crest Shield"
+        },
+        {
+          "type": "Rampart Tower Shield"
+        },
+        {
+          "type": "Ridged Buckler"
+        },
+        {
+          "type": "Ringed Buckler"
+        },
+        {
+          "type": "Royal Tower Shield"
+        },
+        {
+          "type": "Runeforged Ancestor Tower Shield"
+        },
+        {
+          "type": "Runeforged Ancient Buckler"
+        },
+        {
+          "type": "Runeforged Avian Targe"
+        },
+        {
+          "type": "Runeforged Baroque Targe"
+        },
+        {
+          "type": "Runeforged Barricade Tower Shield"
+        },
+        {
+          "type": "Runeforged Blacksteel Crest Shield",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Bladeguard Buckler"
+        },
+        {
+          "type": "Runeforged Blazon Crest Shield"
+        },
+        {
+          "type": "Runeforged Braced Tower Shield"
+        },
+        {
+          "type": "Runeforged Bulwark Tower Shield"
+        },
+        {
+          "type": "Runeforged Carved Targe"
+        },
+        {
+          "type": "Runeforged Chiseled Targe"
+        },
+        {
+          "type": "Runeforged Crescent Targe"
+        },
+        {
+          "type": "Runeforged Crucible Tower Shield"
+        },
+        {
+          "type": "Runeforged Dekharan Crest Shield"
+        },
+        {
+          "type": "Runeforged Desert Buckler",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Edged Buckler"
+        },
+        {
+          "type": "Runeforged Effigial Tower Shield"
+        },
+        {
+          "type": "Runeforged Emblem Crest Shield"
+        },
+        {
+          "type": "Runeforged Feathered Targe"
+        },
+        {
+          "type": "Runeforged Fortress Tower Shield"
+        },
+        {
+          "type": "Runeforged Glowering Crest Shield"
+        },
+        {
+          "type": "Runeforged Golden Targe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Goldworked Tower Shield"
+        },
+        {
+          "type": "Runeforged Gutspike Buckler"
+        },
+        {
+          "type": "Runeforged Hardwood Targe"
+        },
+        {
+          "type": "Runeforged Heraldric Tower Shield"
+        },
+        {
+          "type": "Runeforged Intricate Crest Shield"
+        },
+        {
+          "type": "Runeforged Iron Buckler"
+        },
+        {
+          "type": "Runeforged Jingling Buckler"
+        },
+        {
+          "type": "Runeforged Jingling Crest Shield"
+        },
+        {
+          "type": "Runeforged Laminate Buckler"
+        },
+        {
+          "type": "Runeforged Leather Buckler"
+        },
+        {
+          "type": "Runeforged Mammoth Targe"
+        },
+        {
+          "type": "Runeforged Noble Tower Shield"
+        },
+        {
+          "type": "Runeforged Omen Crest Shield"
+        },
+        {
+          "type": "Runeforged Ornate Buckler"
+        },
+        {
+          "type": "Runeforged Painted Tower Shield"
+        },
+        {
+          "type": "Runeforged Pearl Buckler"
+        },
+        {
+          "type": "Runeforged Pelage Targe"
+        },
+        {
+          "type": "Runeforged Plated Buckler"
+        },
+        {
+          "type": "Runeforged Polished Targe"
+        },
+        {
+          "type": "Runeforged Quartered Crest Shield"
+        },
+        {
+          "type": "Runeforged Rampart Tower Shield"
+        },
+        {
+          "type": "Runeforged Ridged Buckler"
+        },
+        {
+          "type": "Runeforged Ringed Buckler"
+        },
+        {
+          "type": "Runeforged Royal Tower Shield"
+        },
+        {
+          "type": "Runeforged Sectarian Crest Shield"
+        },
+        {
+          "type": "Runeforged Seer Crest Shield"
+        },
+        {
+          "type": "Runeforged Sekheman Crest Shield"
+        },
+        {
+          "type": "Runeforged Sigil Crest Shield"
+        },
+        {
+          "type": "Runeforged Soaring Targe",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Spiked Buckler"
+        },
+        {
+          "type": "Runeforged Spikeward Buckler"
+        },
+        {
+          "type": "Runeforged Splintered Tower Shield"
+        },
+        {
+          "type": "Runeforged Stone Targe"
+        },
+        {
+          "type": "Runeforged Stone Tower Shield"
+        },
+        {
+          "type": "Runeforged Stratified Targe"
+        },
+        {
+          "type": "Runeforged Studded Targe"
+        },
+        {
+          "type": "Runeforged Tawhoan Tower Shield"
+        },
+        {
+          "type": "Runeforged Vaal Crest Shield"
+        },
+        {
+          "type": "Runeforged Vaal Tower Shield"
+        },
+        {
+          "type": "Runeforged Wayward Crest Shield"
+        },
+        {
+          "type": "Runeforged Wooden Buckler"
+        },
+        {
+          "type": "Runemastered Array Buckler"
+        },
+        {
+          "type": "Runemastered Barricade Tower Shield"
+        },
+        {
+          "type": "Runemastered Blacksteel Tower Shield"
+        },
+        {
+          "type": "Runemastered Blazon Crest Shield",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Braced Tower Shield"
+        },
+        {
+          "type": "Runemastered Crescent Targe"
+        },
+        {
+          "type": "Runemastered Crucible Tower Shield",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Emblem Crest Shield"
+        },
+        {
+          "type": "Runemastered Glacial Fortress",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Hardwood Targe"
+        },
+        {
+          "type": "Runemastered Heraldric Tower Shield"
+        },
+        {
+          "type": "Runemastered Intricate Crest Shield"
+        },
+        {
+          "type": "Runemastered Iron Buckler",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Jingling Crest Shield"
+        },
+        {
+          "type": "Runemastered Leather Buckler"
+        },
+        {
+          "type": "Runemastered Omen Crest Shield"
+        },
+        {
+          "type": "Runemastered Ornate Buckler"
+        },
+        {
+          "type": "Runemastered Painted Tower Shield"
+        },
+        {
+          "type": "Runemastered Plated Buckler"
+        },
+        {
+          "type": "Runemastered Rampart Tower Shield"
+        },
+        {
+          "type": "Runemastered Ridged Buckler"
+        },
+        {
+          "type": "Runemastered Sigil Crest Shield"
+        },
+        {
+          "type": "Runemastered Spiked Buckler"
+        },
+        {
+          "type": "Runemastered Splintered Tower Shield",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Vaal Tower Shield",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Venerable Defender"
+        },
+        {
+          "type": "Runemastered Wooden Buckler"
+        },
+        {
+          "type": "Sectarian Crest Shield"
+        },
+        {
+          "type": "Seer Crest Shield"
+        },
+        {
+          "type": "Sekheman Crest Shield"
+        },
+        {
+          "type": "Sigil Crest Shield"
+        },
+        {
+          "type": "Soaring Targe"
+        },
+        {
+          "type": "Spiked Buckler"
+        },
+        {
+          "type": "Spikeward Buckler"
+        },
+        {
+          "type": "Splintered Tower Shield"
+        },
+        {
+          "type": "Stone Targe"
+        },
+        {
+          "type": "Stone Tower Shield"
+        },
+        {
+          "type": "Stratified Targe"
+        },
+        {
+          "type": "Studded Targe"
+        },
+        {
+          "type": "Tawhoan Tower Shield"
+        },
+        {
+          "type": "Vaal Crest Shield"
+        },
+        {
+          "type": "Vaal Tower Shield"
+        },
+        {
+          "type": "Venerable Defender"
+        },
+        {
+          "type": "Wayward Crest Shield"
+        },
+        {
+          "type": "Wooden Buckler"
+        }
+      ]
+    },
+    "jewels": {
+      "item_categories": [
+        "jewels"
+      ],
+      "jewels": [
+        {
+          "type": "Diamond"
+        },
+        {
+          "type": "Emerald"
+        },
+        {
+          "type": "Ruby"
+        },
+        {
+          "type": "Sapphire"
+        },
+        {
+          "type": "Time-Lost Diamond"
+        },
+        {
+          "type": "Time-Lost Emerald"
+        },
+        {
+          "type": "Time-Lost Ruby"
+        },
+        {
+          "type": "Time-Lost Sapphire"
+        },
+        {
+          "type": "Timeless Jewel",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        }
+      ]
+    },
+    "weapons": {
+      "bows": [
+        {
+          "type": "Adherent Bow"
+        },
+        {
+          "type": "Artillery Bow"
+        },
+        {
+          "type": "Cavalry Bow"
+        },
+        {
+          "type": "Composite Bow"
+        },
+        {
+          "type": "Crude Bow"
+        },
+        {
+          "type": "Cultist Bow"
+        },
+        {
+          "type": "Dualstring Bow"
+        },
+        {
+          "type": "Fanatic Bow"
+        },
+        {
+          "type": "Gemini Bow"
+        },
+        {
+          "type": "Guardian Bow"
+        },
+        {
+          "type": "Heartwood Shortbow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Heavy Bow",
+          "min_ilvl": 61
+        },
+        {
+          "type": "Ironwood Shortbow"
+        },
+        {
+          "type": "Militant Bow"
+        },
+        {
+          "type": "Obliterator Bow"
+        },
+        {
+          "type": "Protector Bow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Recurve Bow"
+        },
+        {
+          "type": "Rider Bow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Composite Bow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Crude Bow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Dualstring Bow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Recurve Bow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Shortbow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Warden Bow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Zealot Bow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Shortbow"
+        },
+        {
+          "type": "Snakewood Shortbow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Tribal Bow"
+        },
+        {
+          "type": "Twin Bow"
+        },
+        {
+          "type": "Warden Bow"
+        },
+        {
+          "type": "Warmonger Bow"
+        },
+        {
+          "type": "Zealot Bow"
+        }
+      ],
+      "crossbows": [
+        {
+          "type": "Alloy Crossbow"
+        },
+        {
+          "type": "Blackfire Crossbow"
+        },
+        {
+          "type": "Bleak Crossbow"
+        },
+        {
+          "type": "Bombard Crossbow"
+        },
+        {
+          "type": "Cannonade Crossbow"
+        },
+        {
+          "type": "Construct Crossbow"
+        },
+        {
+          "type": "Desolate Crossbow"
+        },
+        {
+          "type": "Dyad Crossbow"
+        },
+        {
+          "type": "Elegant Crossbow"
+        },
+        {
+          "type": "Engraved Crossbow"
+        },
+        {
+          "type": "Flexed Crossbow"
+        },
+        {
+          "type": "Gemini Crossbow"
+        },
+        {
+          "type": "Makeshift Crossbow"
+        },
+        {
+          "type": "Painted Crossbow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Piercing Crossbow"
+        },
+        {
+          "type": "Robust Crossbow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Dyad Crossbow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Makeshift Crossbow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Tense Crossbow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Dyad Crossbow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Tense Crossbow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Siege Crossbow"
+        },
+        {
+          "type": "Stout Crossbow"
+        },
+        {
+          "type": "Sturdy Crossbow"
+        },
+        {
+          "type": "Taut Crossbow",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Tense Crossbow"
+        },
+        {
+          "type": "Trarthan Cannon"
+        },
+        {
+          "type": "Twin Crossbow"
+        },
+        {
+          "type": "Varnished Crossbow"
+        }
+      ],
+      "daggers": [
+        {
+          "type": "Arcane Dirk"
+        },
+        {
+          "type": "Bloodletting Dagger"
+        },
+        {
+          "type": "Cinquedea"
+        },
+        {
+          "type": "Crone Knife"
+        },
+        {
+          "type": "Engraved Knife"
+        },
+        {
+          "type": "Glass Shank"
+        },
+        {
+          "type": "Kris Knife"
+        },
+        {
+          "type": "Mail Breaker"
+        },
+        {
+          "type": "Moon Dagger"
+        },
+        {
+          "type": "Obsidian Dagger"
+        },
+        {
+          "type": "Parrying Dagger"
+        },
+        {
+          "type": "Simple Dagger"
+        },
+        {
+          "type": "Skinning Knife"
+        }
+      ],
+      "item_categories": [
+        "bows",
+        "crossbows",
+        "daggers",
+        "maces",
+        "quarterstaves",
+        "sceptres",
+        "spears",
+        "staves",
+        "swords",
+        "talismans",
+        "traps",
+        "wands"
+      ],
+      "maces": [
+        {
+          "type": "Aberrant Sledge",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Akoyan Club"
+        },
+        {
+          "type": "Anvil Maul"
+        },
+        {
+          "type": "Bandit Mace"
+        },
+        {
+          "type": "Blacksmith Maul",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Brigand Mace"
+        },
+        {
+          "type": "Calescent Hammer",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Construct Hammer"
+        },
+        {
+          "type": "Crown Mace"
+        },
+        {
+          "type": "Crumbling Maul"
+        },
+        {
+          "type": "Cultist Greathammer"
+        },
+        {
+          "type": "Disintegrating Maul"
+        },
+        {
+          "type": "Execratus Hammer",
+          "min_ilvl": 55
+        },
+        {
+          "type": "Fanatic Greathammer"
+        },
+        {
+          "type": "Felled Greatclub"
+        },
+        {
+          "type": "Flanged Mace"
+        },
+        {
+          "type": "Flared Mace",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Forge Maul"
+        },
+        {
+          "type": "Fortified Hammer"
+        },
+        {
+          "type": "Giant Maul",
+          "min_ilvl": 61
+        },
+        {
+          "type": "Greatmace",
+          "min_ilvl": 54
+        },
+        {
+          "type": "Heavy Greathammer"
+        },
+        {
+          "type": "Ironwood Greathammer"
+        },
+        {
+          "type": "Jade Club"
+        },
+        {
+          "type": "Kalguuran Forgehammer",
+          "min_ilvl": 47
+        },
+        {
+          "type": "Leaden Greathammer"
+        },
+        {
+          "type": "Marauding Mace"
+        },
+        {
+          "type": "Marching Mace"
+        },
+        {
+          "type": "Massive Greathammer"
+        },
+        {
+          "type": "Molten Hammer"
+        },
+        {
+          "type": "Morning Star"
+        },
+        {
+          "type": "Oak Greathammer"
+        },
+        {
+          "type": "Plated Mace"
+        },
+        {
+          "type": "Pointed Maul"
+        },
+        {
+          "type": "Ruination Maul"
+        },
+        {
+          "type": "Runeforged Crumbling Maul",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Cultist Greathammer",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Felled Greatclub",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Forge Maul",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Kalguuran Forgehammer",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Leaden Greathammer",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Marching Mace",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Morning Star",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Oak Greathammer",
+          "min_ilvl": 4
+        },
+        {
+          "type": "Runeforged Pointed Maul",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Slim Mace",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Spiked Club",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Studded Greatclub",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Temple Maul",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Wooden Club",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Aberrant Sledge",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Felled Greatclub",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Oak Greathammer",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Studded Greatclub",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Torment Club",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Wooden Club",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Sacred Maul"
+        },
+        {
+          "type": "Slim Mace"
+        },
+        {
+          "type": "Smithing Hammer"
+        },
+        {
+          "type": "Snakewood Greathammer",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Solemn Maul"
+        },
+        {
+          "type": "Spiked Club"
+        },
+        {
+          "type": "Structured Hammer"
+        },
+        {
+          "type": "Studded Greatclub"
+        },
+        {
+          "type": "Tawhoan Greatclub"
+        },
+        {
+          "type": "Temple Maul"
+        },
+        {
+          "type": "Torment Club",
+          "min_ilvl": 61
+        },
+        {
+          "type": "Totemic Greatclub"
+        },
+        {
+          "type": "Wooden Club"
+        },
+        {
+          "type": "Zealot Greathammer",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        }
+      ],
+      "quarterstaves": [
+        {
+          "type": "Aegis Quarterstaff"
+        },
+        {
+          "type": "Aeonic Quarterstaff",
+          "min_ilvl": 59
+        },
+        {
+          "type": "Arcing Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Barbarous Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Barrier Quarterstaff"
+        },
+        {
+          "type": "Bladed Quarterstaff"
+        },
+        {
+          "type": "Bolting Quarterstaff"
+        },
+        {
+          "type": "Crackling Quarterstaff"
+        },
+        {
+          "type": "Crescent Quarterstaff"
+        },
+        {
+          "type": "Dreaming Quarterstaff"
+        },
+        {
+          "type": "Gothic Quarterstaff"
+        },
+        {
+          "type": "Guardian Quarterstaff"
+        },
+        {
+          "type": "Hefty Quarterstaff"
+        },
+        {
+          "type": "Long Quarterstaff"
+        },
+        {
+          "type": "Lunar Quarterstaff"
+        },
+        {
+          "type": "Razor Quarterstaff"
+        },
+        {
+          "type": "Reaching Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Crescent Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Gothic Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Long Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Steelpoint Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Wrapped Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Gothic Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Long Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Warding Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Sinister Quarterstaff"
+        },
+        {
+          "type": "Skullcrusher Quarterstaff"
+        },
+        {
+          "type": "Slicing Quarterstaff"
+        },
+        {
+          "type": "Smooth Quarterstaff"
+        },
+        {
+          "type": "Steelpoint Quarterstaff"
+        },
+        {
+          "type": "Striking Quarterstaff"
+        },
+        {
+          "type": "Warding Quarterstaff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Waxing Quarterstaff"
+        },
+        {
+          "type": "Wrapped Quarterstaff"
+        }
+      ],
+      "sceptres": [
+        {
+          "type": "Clasped Sceptre",
+          "min_ilvl": 35
+        },
+        {
+          "type": "Omen Sceptre"
+        },
+        {
+          "type": "Rattling Sceptre"
+        },
+        {
+          "type": "Shrine Sceptre"
+        },
+        {
+          "type": "Stoic Sceptre"
+        },
+        {
+          "type": "Wrath Sceptre"
+        }
+      ],
+      "spears": [
+        {
+          "type": "Akoyan Spear"
+        },
+        {
+          "type": "Barbed Spear"
+        },
+        {
+          "type": "Bladed Spear",
+          "min_ilvl": 54
+        },
+        {
+          "type": "Branched Spear"
+        },
+        {
+          "type": "Broad Spear"
+        },
+        {
+          "type": "Ceremonial Halberd",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Coursing Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Crossblade Spear"
+        },
+        {
+          "type": "Elegant Glaive",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Flying Spear"
+        },
+        {
+          "type": "Forked Spear"
+        },
+        {
+          "type": "Grand Spear"
+        },
+        {
+          "type": "Guardian Spear"
+        },
+        {
+          "type": "Hardwood Spear"
+        },
+        {
+          "type": "Helix Spear"
+        },
+        {
+          "type": "Hunting Spear"
+        },
+        {
+          "type": "Ironhead Spear"
+        },
+        {
+          "type": "Jagged Spear"
+        },
+        {
+          "type": "Light Halberd",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Massive Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Orichalcum Spear"
+        },
+        {
+          "type": "Pronged Spear"
+        },
+        {
+          "type": "Reaver Glaive",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Rending Halberd",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Barbed Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Forked Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Hardwood Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Hunting Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Ironhead Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged War Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Winged Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Ironhead Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Runic Fork",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runic Fork",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Seaglass Spear"
+        },
+        {
+          "type": "Soaring Spear"
+        },
+        {
+          "type": "Spiked Spear"
+        },
+        {
+          "type": "Stalking Spear"
+        },
+        {
+          "type": "Steelhead Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Striking Spear",
+          "min_ilvl": 55
+        },
+        {
+          "type": "Swift Spear",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "War Spear"
+        },
+        {
+          "type": "Winged Spear"
+        }
+      ],
+      "staves": [
+        {
+          "type": "Ashen Staff"
+        },
+        {
+          "type": "Chiming Staff"
+        },
+        {
+          "type": "Druidic Staff",
+          "min_ilvl": 8
+        },
+        {
+          "type": "Gelid Staff"
+        },
+        {
+          "type": "Paralysing Staff"
+        },
+        {
+          "type": "Perching Staff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Permafrost Staff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Pyrophyte Staff"
+        },
+        {
+          "type": "Ravenous Staff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Reaping Staff"
+        },
+        {
+          "type": "Reflecting Staff",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Roaring Staff"
+        },
+        {
+          "type": "Sanctified Staff"
+        },
+        {
+          "type": "Voltaic Staff"
+        }
+      ],
+      "swords": [
+        {
+          "type": "Ancient Greatblade"
+        },
+        {
+          "type": "Arced Longsword"
+        },
+        {
+          "type": "Blessed Claymore"
+        },
+        {
+          "type": "Broad Greatsword"
+        },
+        {
+          "type": "Broadsword"
+        },
+        {
+          "type": "Charred Shortsword"
+        },
+        {
+          "type": "Commander Sword"
+        },
+        {
+          "type": "Corroded Longsword"
+        },
+        {
+          "type": "Cutlass"
+        },
+        {
+          "type": "Dark Blade"
+        },
+        {
+          "type": "Falchion"
+        },
+        {
+          "type": "Flanged Greatblade"
+        },
+        {
+          "type": "Iron Greatsword"
+        },
+        {
+          "type": "Keen Greatsword"
+        },
+        {
+          "type": "Messer"
+        },
+        {
+          "type": "Obsidian Greatsword"
+        },
+        {
+          "type": "Regalia Longsword"
+        },
+        {
+          "type": "Rippled Greatsword"
+        },
+        {
+          "type": "Runic Shortsword"
+        },
+        {
+          "type": "Scimitar"
+        },
+        {
+          "type": "Shortsword"
+        },
+        {
+          "type": "Sickle Sword"
+        },
+        {
+          "type": "Stone Greatsword"
+        },
+        {
+          "type": "Treasured Blade"
+        },
+        {
+          "type": "Ultra Greatsword"
+        },
+        {
+          "type": "Vampiric Blade"
+        }
+      ],
+      "talismans": [
+        {
+          "type": "Alpha Talisman"
+        },
+        {
+          "type": "Ashbark Talisman"
+        },
+        {
+          "type": "Changeling Talisman"
+        },
+        {
+          "type": "Cinderbark Talisman"
+        },
+        {
+          "type": "Cruel Talisman"
+        },
+        {
+          "type": "Familial Talisman"
+        },
+        {
+          "type": "Fang Talisman"
+        },
+        {
+          "type": "Frenzied Talisman"
+        },
+        {
+          "type": "Fungal Talisman"
+        },
+        {
+          "type": "Fury Talisman"
+        },
+        {
+          "type": "Howling Talisman"
+        },
+        {
+          "type": "Jade Talisman"
+        },
+        {
+          "type": "Lumbering Talisman"
+        },
+        {
+          "type": "Maji Talisman"
+        },
+        {
+          "type": "Nettle Talisman"
+        },
+        {
+          "type": "Primal Talisman"
+        },
+        {
+          "type": "Rabid Talisman"
+        },
+        {
+          "type": "Runeforged Changeling Talisman",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Familial Talisman",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Nettle Talisman",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runeforged Vicious Talisman",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Familial Talisman",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Runemastered Nettle Talisman",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Spiny Talisman"
+        },
+        {
+          "type": "Thunder Talisman"
+        },
+        {
+          "type": "Vicious Talisman"
+        },
+        {
+          "type": "Voltfang Talisman"
+        },
+        {
+          "type": "Wildwood Talisman"
+        }
+      ],
+      "wands": [
+        {
+          "type": "Acrid Wand"
+        },
+        {
+          "type": "Attuned Wand"
+        },
+        {
+          "type": "Bone Wand"
+        },
+        {
+          "type": "Dueling Wand"
+        },
+        {
+          "type": "Galvanic Wand"
+        },
+        {
+          "type": "Siphoning Wand"
+        },
+        {
+          "type": "Twisted Wand",
+          "min_ilvl": null,
+          "ilvl_status": "no_listings_yet"
+        },
+        {
+          "type": "Volatile Wand"
+        },
+        {
+          "type": "Withered Wand"
+        }
+      ],
+      "daggers": [
+        {
+          "type": "Bloodletting Dagger",
+          "min_ilvl": 36
+        },
+        {
+          "type": "Charged Dirk",
+          "min_ilvl": 58
+        },
+        {
+          "type": "Cinquedea",
+          "min_ilvl": 61
+        },
+        {
+          "type": "Crone Knife",
+          "min_ilvl": 2
+        },
+        {
+          "type": "Engraved Knife",
+          "min_ilvl": 24
+        },
+        {
+          "type": "Glass Shank",
+          "min_ilvl": 1
+        },
+        {
+          "type": "Mail Breaker",
+          "min_ilvl": 45
+        },
+        {
+          "type": "Moon Dagger",
+          "min_ilvl": 17
+        },
+        {
+          "type": "Obsidian Dagger",
+          "min_ilvl": 33
+        },
+        {
+          "type": "Parrying Dagger",
+          "min_ilvl": 54
+        },
+        {
+          "type": "Phantom Kris",
+          "min_ilvl": 46
+        },
+        {
+          "type": "Simple Dagger",
+          "min_ilvl": 7
+        },
+        {
+          "type": "Skinning Knife",
+          "min_ilvl": 16
+        }
+      ],
+      "swords": [
+        {
+          "type": "Arced Blade",
+          "min_ilvl": 24
+        },
+        {
+          "type": "Arming Longsword",
+          "min_ilvl": 45
+        },
+        {
+          "type": "Bastard Sword",
+          "min_ilvl": 2
+        },
+        {
+          "type": "Broadsword",
+          "min_ilvl": 2
+        },
+        {
+          "type": "Charred Shortsword",
+          "min_ilvl": 19
+        },
+        {
+          "type": "Chieftain Sword",
+          "min_ilvl": 45
+        },
+        {
+          "type": "Claymore",
+          "min_ilvl": 48
+        },
+        {
+          "type": "Commander Sword",
+          "min_ilvl": 54
+        },
+        {
+          "type": "Corroded Longsword",
+          "min_ilvl": 2
+        },
+        {
+          "type": "Cutlass",
+          "min_ilvl": 45
+        },
+        {
+          "type": "Falchion",
+          "min_ilvl": 55
+        },
+        {
+          "type": "Flamberge",
+          "min_ilvl": 71
+        },
+        {
+          "type": "Flourished Longsword",
+          "min_ilvl": 33
+        },
+        {
+          "type": "Gothic Sword",
+          "min_ilvl": 61
+        },
+        {
+          "type": "Kopis",
+          "min_ilvl": 48
+        },
+        {
+          "type": "Montante",
+          "min_ilvl": 54
+        },
+        {
+          "type": "Ornate Longsword",
+          "min_ilvl": 74
+        },
+        {
+          "type": "Rippled Longsword",
+          "min_ilvl": 16
+        },
+        {
+          "type": "Ritual Sword",
+          "min_ilvl": 20
+        },
+        {
+          "type": "Runic Shortsword",
+          "min_ilvl": 45
+        },
+        {
+          "type": "Sabre",
+          "min_ilvl": 71
+        },
+        {
+          "type": "Sanctuary Sword",
+          "min_ilvl": 7
+        },
+        {
+          "type": "Saw Blade",
+          "min_ilvl": 34
+        },
+        {
+          "type": "Scimitar",
+          "min_ilvl": 16
+        },
+        {
+          "type": "Shortsword",
+          "min_ilvl": 1
+        },
+        {
+          "type": "Sickle Sword",
+          "min_ilvl": 24
+        },
+        {
+          "type": "Slaughter Blade",
+          "min_ilvl": 33
+        },
+        {
+          "type": "Treasured Blade",
+          "min_ilvl": 34
+        },
+        {
+          "type": "Twilight Longsword",
+          "min_ilvl": 54
+        },
+        {
+          "type": "Vampiric Longsword",
+          "min_ilvl": 6
+        }
+      ],
+      "traps": [
+        {
+          "type": "Basket Trap",
+          "min_ilvl": 1
+        },
+        {
+          "type": "Bladed Trap",
+          "min_ilvl": 23
+        },
+        {
+          "type": "Brazier Trap",
+          "min_ilvl": 18
+        },
+        {
+          "type": "Clamping Trap",
+          "min_ilvl": 8
+        },
+        {
+          "type": "Clay Trap",
+          "min_ilvl": 2
+        },
+        {
+          "type": "Hook Trap",
+          "min_ilvl": 76
+        },
+        {
+          "type": "Urn Trap",
+          "min_ilvl": 16
+        }
+      ]
+    },
+    "special": {
+      "waystones": [
+        {
+          "type": "Waystone (Tier 1)"
+        },
+        {
+          "type": "Waystone (Tier 2)"
+        },
+        {
+          "type": "Waystone (Tier 3)"
+        },
+        {
+          "type": "Waystone (Tier 4)"
+        },
+        {
+          "type": "Waystone (Tier 5)"
+        },
+        {
+          "type": "Waystone (Tier 6)"
+        },
+        {
+          "type": "Waystone (Tier 7)"
+        },
+        {
+          "type": "Waystone (Tier 8)"
+        },
+        {
+          "type": "Waystone (Tier 9)"
+        },
+        {
+          "type": "Waystone (Tier 10)"
+        },
+        {
+          "type": "Waystone (Tier 11)"
+        },
+        {
+          "type": "Waystone (Tier 12)"
+        },
+        {
+          "type": "Waystone (Tier 13)"
+        },
+        {
+          "type": "Waystone (Tier 14)"
+        },
+        {
+          "type": "Waystone (Tier 15)"
+        },
+        {
+          "type": "Waystone (Tier 16)"
+        }
+      ],
+      "tablets": [
+        {
+          "type": "Abyss Tablet"
+        },
+        {
+          "type": "Breach Tablet"
+        },
+        {
+          "type": "Delirium Tablet"
+        },
+        {
+          "type": "Expedition Tablet"
+        },
+        {
+          "type": "Irradiated Tablet"
+        },
+        {
+          "type": "Overseer Tablet"
+        },
+        {
+          "type": "Ritual Tablet"
+        },
+        {
+          "type": "Temple Tablet"
+        }
+      ],
+      "item_categories": [
+        "tablets",
+        "waystones"
+      ]
+    }
+  },
+  "price_lists": {
+    "default": {
+      "chaos": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "divine": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "exalted": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          25,
+          29
+        ],
+        [
+          30,
+          34
+        ],
+        [
+          35,
+          39
+        ],
+        [
+          40,
+          44
+        ],
+        [
+          45,
+          49
+        ],
+        [
+          50,
+          59
+        ],
+        [
+          60,
+          69
+        ],
+        [
+          70,
+          79
+        ],
+        [
+          80,
+          89
+        ],
+        [
+          90,
+          99
+        ],
+        [
+          100,
+          119
+        ],
+        [
+          120,
+          139
+        ],
+        [
+          140,
+          159
+        ],
+        [
+          160,
+          179
+        ],
+        [
+          180,
+          199
+        ],
+        [
+          200,
+          224
+        ],
+        [
+          225,
+          249
+        ],
+        [
+          250,
+          274
+        ],
+        [
+          275,
+          299
+        ],
+        [
+          300,
+          324
+        ],
+        [
+          325,
+          349
+        ],
+        [
+          350,
+          374
+        ],
+        [
+          375,
+          399
+        ],
+        [
+          400,
+          424
+        ],
+        [
+          425,
+          449
+        ],
+        [
+          450,
+          474
+        ],
+        [
+          475,
+          499
+        ]
+      ]
+    },
+    "id": "price_list",
+    "label": "Price List",
+    "late": {
+      "chaos": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "divine": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          21,
+          25
+        ]
+      ],
+      "exalted": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          19,
+          23
+        ],
+        [
+          24,
+          28
+        ],
+        [
+          29,
+          33
+        ],
+        [
+          34,
+          38
+        ],
+        [
+          39,
+          43
+        ],
+        [
+          44,
+          48
+        ],
+        [
+          49,
+          58
+        ],
+        [
+          59,
+          68
+        ],
+        [
+          69,
+          78
+        ],
+        [
+          79,
+          88
+        ],
+        [
+          89,
+          98
+        ],
+        [
+          99,
+          118
+        ],
+        [
+          119,
+          138
+        ],
+        [
+          139,
+          158
+        ],
+        [
+          159,
+          178
+        ],
+        [
+          179,
+          198
+        ],
+        [
+          199,
+          223
+        ],
+        [
+          224,
+          248
+        ],
+        [
+          249,
+          273
+        ],
+        [
+          274,
+          298
+        ],
+        [
+          299,
+          323
+        ],
+        [
+          324,
+          348
+        ],
+        [
+          349,
+          373
+        ],
+        [
+          374,
+          398
+        ],
+        [
+          399,
+          423
+        ],
+        [
+          424,
+          448
+        ],
+        [
+          449,
+          473
+        ],
+        [
+          474,
+          498
+        ]
+      ]
+    },
+    "market_adjusted": {
+      "chaos": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "divine": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          20,
+          34
+        ],
+        [
+          35,
+          59
+        ],
+        [
+          60,
+          100
+        ],
+        [
+          101,
+          200
+        ]
+      ],
+      "exalted": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          24
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          35,
+          49
+        ],
+        [
+          50,
+          59
+        ],
+        [
+          60,
+          99
+        ],
+        [
+          100,
+          149
+        ],
+        [
+          150,
+          199
+        ],
+        [
+          200,
+          299
+        ],
+        [
+          300,
+          499
+        ]
+      ]
+    }
+  },
+  "source": {
+    "league": "Conquerors of Wraeclast",
+    "method": "catalog_diff",
+    "catalog": "https://www.pathofexile.com/api/trade2/data/items",
+    "audited_at": "2026-12-11T21:19:48.157636+00:00"
+  }
+}

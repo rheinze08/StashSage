@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "sceptres",
+  "run_id": "20261216T151511Z-sceptres-ad1a80",
+  "captured_at": "2026-12-16T16:06:34.702611+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797434111.452611,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.3576947455410515,
+    "divine": 214.60712620973604
+  }
+}

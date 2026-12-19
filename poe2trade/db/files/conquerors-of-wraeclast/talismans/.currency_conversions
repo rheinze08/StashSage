@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "talismans",
+  "run_id": "20261216T201027Z-talismans-8c2be8",
+  "captured_at": "2026-12-16T21:40:24.142350+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797451827.7590935,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.624547310752788,
+    "divine": 236.20558464699008
+  }
+}

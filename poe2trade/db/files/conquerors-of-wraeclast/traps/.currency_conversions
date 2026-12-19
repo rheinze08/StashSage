@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "traps",
+  "run_id": "20261218T184409Z-traps-827bca",
+  "captured_at": "2026-12-18T19:04:13.434886+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797619449.6455388,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 15.301730180396207,
+    "divine": 310.4530512619547
+  }
+}

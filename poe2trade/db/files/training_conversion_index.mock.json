@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "is_mock": true,
+  "generated_at": "2026-07-22T00:00:00+00:00",
+  "models": {
+    "default": {
+      "schema_version": 1,
+      "captured_at": "2026-07-22T00:00:00+00:00",
+      "model_artifact": "demo model",
+      "conversions": {
+        "exalted": 1.0,
+        "chaos": 61.0,
+        "divine": 449.0,
+        "annul": 361.0,
+        "league": "Demo training snapshot",
+        "source": "mock",
+        "fetched_at": null
+      },
+      "context": {
+        "training_stage": "supervised",
+        "category": "demo",
+        "model_type": "xgb"
+      }
+    }
+  }
+}

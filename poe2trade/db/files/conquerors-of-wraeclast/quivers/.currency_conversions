@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "league": "Conquerors of Wraeclast",
+  "category": "quivers",
+  "run_id": "20261216T165804Z-quivers-126416",
+  "captured_at": "2026-12-16T18:26:34.869842+00:00",
+  "source": "poe2scout",
+  "fetched_at": 1797440284.5483344,
+  "rates": {
+    "exalted": 1.0,
+    "chaos": 7.58923628679425,
+    "divine": 231.66281607585944
+  }
+}
