@@ -96,7 +96,7 @@
           "description": "Free Path of Exile 2 item price checker and trade overlay with ML estimates, comparable listings, valuable modifier insights, and stash pricing tools.",
           "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "Windows, Linux",
-          "softwareVersion": "1.0.3",
+          "softwareVersion": "1.0.2",
           "url": "https://rheinze08.github.io/StashSage/",
           "isAccessibleForFree": true,
           "softwareRequirements": "Windows or Linux; Path of Exile 2",
@@ -110,9 +110,9 @@
             "Private phone and agent access"
           ],
           "dateModified": "2026-12-19",
-          "releaseNotes": "https://github.com/rheinze08/StashSage/releases/tag/v1.0.3",
+          "releaseNotes": "https://github.com/rheinze08/StashSage/releases/tag/v1.0.2",
           "sameAs": "https://github.com/rheinze08/StashSage",
-          "downloadUrl": ["https://github.com/rheinze08/StashSage/releases/download/v1.0.3/StashSageWindows.zip", "https://github.com/rheinze08/StashSage/releases/download/v1.0.3/StashSageLinux.zip"],
+          "downloadUrl": ["https://github.com/rheinze08/StashSage/releases/download/v1.0.2/StashSageWindows.zip", "https://github.com/rheinze08/StashSage/releases/download/v1.0.2/StashSageLinux.zip"],
           "author": {
             "@type": "Person",
             "name": "Budodude"
@@ -308,16 +308,16 @@
       <img src="stashsage_logo.png" alt="Logo" class="logo">
     </h1>
 
-    <p><strong>v1.0.3 (<span id="build-date">12/19/2026</span>)</strong></p>
+    <p><strong>v1.0.2 (<span id="build-date">12/19/2026</span>)</strong></p>
     <p class="muted">Machine Learning by Budodude</p>
     <p class="muted">Web Scraping by NocKtuRn4L</p>
 
     <p>Free Path of Exile 2 price-check overlay. Machine-learning valuations for rare items, from live trade data.</p>
 
-    <p><a href="https://discord.gg/k58TnRgFPb" target="_blank" rel="noopener">Price items in Discord</a> &middot; <a href="#api-access">Request API access for your own tool</a></p>
+    <p><a href="https://discord.gg/k58TnRgFPb" target="_blank" rel="noopener">Price items in Discord</a> &middot; <a href="#api-access">Request API access for your own tool</a> &middot; <a href="release-notes/1.0.3.md">What's new in 1.0.3</a></p>
     <div class="header-actions">
-      <a id="download-windows" class="btn" href="https://github.com/rheinze08/StashSage/releases/download/v1.0.3/StashSageWindows.zip">Download for Windows (.zip)</a>
-      <a id="download-linux" class="btn secondary" href="https://github.com/rheinze08/StashSage/releases/download/v1.0.3/StashSageLinux.zip">Download for Linux (.zip)</a>
+      <a id="download-windows" class="btn" href="https://github.com/rheinze08/StashSage/releases/download/v1.0.2/StashSageWindows.zip">Download for Windows (.zip)</a>
+      <a id="download-linux" class="btn secondary" href="https://github.com/rheinze08/StashSage/releases/download/v1.0.2/StashSageLinux.zip">Download for Linux (.zip)</a>
       
       <a class="btn secondary" href="https://discord.gg/k58TnRgFPb" target="_blank" rel="noopener">Join Discord</a>
     </div>
@@ -648,7 +648,7 @@
           <summary>Set up the desktop app</summary>
           <div class="content">
             <ol>
-              <li>Download StashSage for <a href="https://github.com/rheinze08/StashSage/releases/download/v1.0.3/StashSageWindows.zip">Windows</a> or <a href="https://github.com/rheinze08/StashSage/releases/download/v1.0.3/StashSageLinux.zip">Linux</a> using the links at the top of this page.</li>
+              <li>Download StashSage for <a href="https://github.com/rheinze08/StashSage/releases/download/v1.0.2/StashSageWindows.zip">Windows</a> or <a href="https://github.com/rheinze08/StashSage/releases/download/v1.0.2/StashSageLinux.zip">Linux</a> using the links at the top of this page.</li>
               <li>Extract the complete archive. On Windows, keep <code>StashSage.exe</code> beside its <code>_internal</code> directory and launch it.</li>
               <li>Use the overlay hotkeys for single-item predictions, and the sidebar for History, StashScrape and StashWatch.</li>
             </ol>
@@ -1053,7 +1053,7 @@
 
   <footer>
     <p>
-      Version 1.0.3 &bull; &copy; Data WiseGuys, LLC. &bull;
+      Version 1.0.2 &bull; &copy; Data WiseGuys, LLC. &bull;
       <a href="https://github.com/rheinze08/StashSage" target="_blank" rel="noopener">GitHub Source Code</a>
       &bull; <a href="#terms">Terms</a> &bull; <a href="#privacy">Privacy</a>
     </p>
@@ -1291,6 +1291,26 @@
         segSel.addEventListener('change', refresh);
         showLeague(sets);
       });
+    })();
+  </script>
+  <script>
+    // Privacy-friendly visit beacon: no cookies, and nothing leaves the
+    // browser beyond the page path -- the server stores only a daily-rotating
+    // salted hash of the visit (see POST /visit in StashSage_Serve). Wrapped
+    // so it can never break the page.
+    (function () {
+      try {
+        var url = 'https://stashsage-serve.fly.dev/visit';
+        var body = JSON.stringify({ path: location.pathname });
+        var sent = false;
+        if (navigator.sendBeacon) {
+          sent = navigator.sendBeacon(url, new Blob([body], { type: 'text/plain' }));
+        }
+        if (!sent) {
+          fetch(url, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' })
+            .catch(function () {});
+        }
+      } catch (e) { /* a visit beacon must never break the page */ }
     })();
   </script>
 </body>

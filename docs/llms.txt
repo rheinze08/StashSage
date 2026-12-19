@@ -3,7 +3,7 @@
 > StashSage is a free Path of Exile 2 item price checker and trade overlay for Windows and Linux.
 
 Canonical website: https://rheinze08.github.io/StashSage/
-Current version: 1.0.3
+Current version: 1.0.2
 Source and releases: https://github.com/rheinze08/StashSage
 
 ## Main capabilities

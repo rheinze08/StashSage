@@ -1,10 +1,10 @@
 ﻿StashSage build size report
-Generated: 2026-12-19 01:06:06
+Generated: 2026-12-17 18:48:59
 Target: dist\StashSage
-Total: 2.01 GB
+Total: 1.91 GB
 
 Top-level directories
-     1.98 GB  _internal
+     1.88 GB  _internal
 
 Largest files
    201.37 MB  _internal\xgboost\lib\xgboost.dll
@@ -17,7 +17,6 @@ Largest files
     29.44 MB  StashSage.exe
     28.73 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\gloves_ev_es_only_knn_model.pkl
     27.94 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\gloves_ar_ev_only_knn_model.pkl
-    27.78 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\sword_two_hand_sword_knn_model.pkl
     27.68 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\gloves_ev_only_knn_model.pkl
     27.53 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\bow_knn_model.pkl
     27.39 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\gloves_es_only_knn_model.pkl
@@ -33,7 +32,8 @@ Largest files
     23.57 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\talisman_knn_model.pkl
     23.54 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\quarterstaff_knn_model.pkl
     23.25 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\body_armour_ar_ev_only_knn_model.pkl
-    22.18 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\dagger_knn_model.pkl
     21.10 MB  _internal\pyarrow\arrow.dll
     20.23 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\helmet_ar_only_knn_model.pkl
     19.36 MB  _internal\numpy.libs\libscipy_openblas64_-43e11ff0749b8cbe0a615c9cf6737e0e.dll
+    19.22 MB  _internal\scipy.libs\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll
+    19.02 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\gloves_ar_es_only_knn_model.pkl
