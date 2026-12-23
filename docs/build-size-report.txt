@@ -1,0 +1,39 @@
+﻿StashSage build size report
+Generated: 2026-12-19 01:06:06
+Target: dist\StashSage
+Total: 2.01 GB
+
+Top-level directories
+     1.98 GB  _internal
+
+Largest files
+   201.37 MB  _internal\xgboost\lib\xgboost.dll
+    77.94 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\amulet_knn_model.pkl
+    53.49 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\ring_knn_model.pkl
+    44.01 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\belt_knn_model.pkl
+    33.57 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\body_armour_ar_only_knn_model.pkl
+    32.47 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\body_armour_es_only_knn_model.pkl
+    31.64 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\body_armour_ev_only_knn_model.pkl
+    29.44 MB  StashSage.exe
+    28.73 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\gloves_ev_es_only_knn_model.pkl
+    27.94 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\gloves_ar_ev_only_knn_model.pkl
+    27.78 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\sword_two_hand_sword_knn_model.pkl
+    27.68 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\gloves_ev_only_knn_model.pkl
+    27.53 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\bow_knn_model.pkl
+    27.39 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\gloves_es_only_knn_model.pkl
+    27.27 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\body_armour_ar_es_only_knn_model.pkl
+    26.10 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\crossbow_knn_model.pkl
+    26.07 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\gloves_ar_only_knn_model.pkl
+    25.62 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\staff_knn_model.pkl
+    25.58 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\body_armour_ev_es_only_knn_model.pkl
+    25.13 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\helmet_ev_only_knn_model.pkl
+    24.63 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\spear_knn_model.pkl
+    23.92 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\helmet_es_only_knn_model.pkl
+    23.66 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\mace_two_hand_mace_knn_model.pkl
+    23.57 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\talisman_knn_model.pkl
+    23.54 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\quarterstaff_knn_model.pkl
+    23.25 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\body_armour_ar_ev_only_knn_model.pkl
+    22.18 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\dagger_knn_model.pkl
+    21.10 MB  _internal\pyarrow\arrow.dll
+    20.23 MB  _internal\poe2trade\db\model_sets\conquerors-of-wraeclast\unsuper_models\helmet_ar_only_knn_model.pkl
+    19.36 MB  _internal\numpy.libs\libscipy_openblas64_-43e11ff0749b8cbe0a615c9cf6737e0e.dll

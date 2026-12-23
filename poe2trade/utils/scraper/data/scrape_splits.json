@@ -1,0 +1,286 @@
+{
+  "generated_at": "2026-08-29T19:51:00.958922+00:00",
+  "source": {
+    "types_file": "trade_api_active_live_types.json",
+    "history_file": "C:\\Users\\Dylan\\Documents\\Projects\\poe2trade\\poe2trade\\utils\\scraper\\output\\.scrape_history.json",
+    "range": "market_adjusted",
+    "rarity": "rare",
+    "default_guess": 40.0,
+    "parts": 3
+  },
+  "summary": {
+    "total_weight": 1620591.0,
+    "max_min_diff": 7161.5,
+    "max_min_diff_pct": 0.4419
+  },
+  "splits": {
+    "part_1": {
+      "categories": [
+        "body_armour",
+        "amulets",
+        "rings",
+        "crossbows",
+        "belts",
+        "quivers",
+        "jewels",
+        "sceptres"
+      ],
+      "weight": 542442.5,
+      "planned_tasks": 12920,
+      "base_types": 323,
+      "command": "python main.py split:part_1 --ranges market_adjusted"
+    },
+    "part_2": {
+      "categories": [
+        "helmets",
+        "shields",
+        "maces",
+        "quarterstaves",
+        "talismans",
+        "foci",
+        "staves",
+        "wands"
+      ],
+      "weight": 542655.0,
+      "planned_tasks": 16960,
+      "base_types": 424,
+      "command": "python main.py split:part_2 --ranges market_adjusted"
+    },
+    "part_3": {
+      "categories": [
+        "gloves",
+        "boots",
+        "spears",
+        "bows",
+        "waystones",
+        "tablets"
+      ],
+      "weight": 535493.5,
+      "planned_tasks": 13160,
+      "base_types": 329,
+      "command": "python main.py split:part_3 --ranges market_adjusted"
+    }
+  },
+  "categories": [
+    {
+      "slot": "body_armour",
+      "bases": 215,
+      "planned_tasks": 8600,
+      "weight": 232811.0,
+      "capped_bands": 2049,
+      "empty_bands": 3328,
+      "missing_history": 215,
+      "found_total": 129966
+    },
+    {
+      "slot": "helmets",
+      "bases": 164,
+      "planned_tasks": 6560,
+      "weight": 202793.0,
+      "capped_bands": 1799,
+      "empty_bands": 2156,
+      "missing_history": 164,
+      "found_total": 119726
+    },
+    {
+      "slot": "gloves",
+      "bases": 134,
+      "planned_tasks": 5360,
+      "weight": 196352.0,
+      "capped_bands": 1778,
+      "empty_bands": 1609,
+      "missing_history": 134,
+      "found_total": 124542
+    },
+    {
+      "slot": "boots",
+      "bases": 129,
+      "planned_tasks": 5160,
+      "weight": 188113.0,
+      "capped_bands": 1693,
+      "empty_bands": 1333,
+      "missing_history": 129,
+      "found_total": 115314
+    },
+    {
+      "slot": "shields",
+      "bases": 128,
+      "planned_tasks": 5120,
+      "weight": 77289.0,
+      "capped_bands": 626,
+      "empty_bands": 3090,
+      "missing_history": 128,
+      "found_total": 27108
+    },
+    {
+      "slot": "amulets",
+      "bases": 22,
+      "planned_tasks": 880,
+      "weight": 67988.0,
+      "capped_bands": 651,
+      "empty_bands": 92,
+      "missing_history": 22,
+      "found_total": 53044
+    },
+    {
+      "slot": "maces",
+      "bases": 38,
+      "planned_tasks": 1520,
+      "weight": 67859.0,
+      "capped_bands": 618,
+      "empty_bands": 290,
+      "missing_history": 38,
+      "found_total": 33538
+    },
+    {
+      "slot": "rings",
+      "bases": 26,
+      "planned_tasks": 1040,
+      "weight": 66584.0,
+      "capped_bands": 636,
+      "empty_bands": 263,
+      "missing_history": 26,
+      "found_total": 52123
+    },
+    {
+      "slot": "quarterstaves",
+      "bases": 21,
+      "planned_tasks": 840,
+      "weight": 51201.0,
+      "capped_bands": 476,
+      "empty_bands": 62,
+      "missing_history": 21,
+      "found_total": 35866
+    },
+    {
+      "slot": "crossbows",
+      "bases": 21,
+      "planned_tasks": 840,
+      "weight": 48776.0,
+      "capped_bands": 456,
+      "empty_bands": 110,
+      "missing_history": 21,
+      "found_total": 32733
+    },
+    {
+      "slot": "spears",
+      "bases": 22,
+      "planned_tasks": 880,
+      "weight": 47809.0,
+      "capped_bands": 443,
+      "empty_bands": 122,
+      "missing_history": 22,
+      "found_total": 28257
+    },
+    {
+      "slot": "talismans",
+      "bases": 22,
+      "planned_tasks": 880,
+      "weight": 47660.5,
+      "capped_bands": 439,
+      "empty_bands": 114,
+      "missing_history": 22,
+      "found_total": 34890
+    },
+    {
+      "slot": "belts",
+      "bases": 15,
+      "planned_tasks": 600,
+      "weight": 45706.0,
+      "capped_bands": 435,
+      "empty_bands": 28,
+      "missing_history": 15,
+      "found_total": 37902
+    },
+    {
+      "slot": "bows",
+      "bases": 20,
+      "planned_tasks": 800,
+      "weight": 44250.0,
+      "capped_bands": 408,
+      "empty_bands": 89,
+      "missing_history": 20,
+      "found_total": 29200
+    },
+    {
+      "slot": "foci",
+      "bases": 34,
+      "planned_tasks": 1360,
+      "weight": 39982.5,
+      "capped_bands": 353,
+      "empty_bands": 429,
+      "missing_history": 34,
+      "found_total": 24372
+    },
+    {
+      "slot": "quivers",
+      "bases": 11,
+      "planned_tasks": 440,
+      "weight": 35351.5,
+      "capped_bands": 333,
+      "empty_bands": 7,
+      "missing_history": 11,
+      "found_total": 26374
+    },
+    {
+      "slot": "waystones",
+      "bases": 16,
+      "planned_tasks": 640,
+      "weight": 31668.5,
+      "capped_bands": 289,
+      "empty_bands": 196,
+      "missing_history": 16,
+      "found_total": 14216
+    },
+    {
+      "slot": "staves",
+      "bases": 9,
+      "planned_tasks": 360,
+      "weight": 31267.5,
+      "capped_bands": 301,
+      "empty_bands": 0,
+      "missing_history": 9,
+      "found_total": 29570
+    },
+    {
+      "slot": "jewels",
+      "bases": 8,
+      "planned_tasks": 320,
+      "weight": 27425.0,
+      "capped_bands": 267,
+      "empty_bands": 29,
+      "missing_history": 8,
+      "found_total": 24398
+    },
+    {
+      "slot": "tablets",
+      "bases": 8,
+      "planned_tasks": 320,
+      "weight": 27301.0,
+      "capped_bands": 268,
+      "empty_bands": 84,
+      "missing_history": 8,
+      "found_total": 20153
+    },
+    {
+      "slot": "wands",
+      "bases": 8,
+      "planned_tasks": 320,
+      "weight": 24602.5,
+      "capped_bands": 237,
+      "empty_bands": 40,
+      "missing_history": 8,
+      "found_total": 22904
+    },
+    {
+      "slot": "sceptres",
+      "bases": 5,
+      "planned_tasks": 200,
+      "weight": 17801.0,
+      "capped_bands": 171,
+      "empty_bands": 0,
+      "missing_history": 5,
+      "found_total": 16725
+    }
+  ]
+}

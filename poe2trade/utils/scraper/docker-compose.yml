@@ -1,0 +1,166 @@
+# Run one isolated worker per Compose *project*:
+#   SCRAPER_WORKER_ID=a EXPRESSVPN_REGION=nl docker compose -p poe-a up -d expressvpn
+# Each project gets its own VPN container, its own network namespace and so its
+# own exit IP. Scale by starting or stopping projects; nothing here hardcodes a
+# worker count. Services deliberately carry NO container_name: those are global
+# to the Docker daemon and would collide between projects.
+volumes:
+  # Retained so an existing Docker-managed scrape stays reachable for migration
+  # into the bind mount below. Nothing mounts it any more.
+  output:
+
+services:
+  expressvpn:
+    # Keep the build verified by the cold-container preflight; upgrades need that probe.
+    image: polkaned/expressvpn:14.2.0.13656.6a6dccae@sha256:488949e3ed04563c254928f4800a0fa83765fb98b4f63728e856799d950738b3
+    environment:
+      ACTIVATION_CODE: ${EXPRESSVPN_ACTIVATION_CODE:?Set EXPRESSVPN_ACTIVATION_CODE in poe2trade/utils/scraper/.env}
+      REGION: ${EXPRESSVPN_REGION:-smart}
+      SERVER: ${EXPRESSVPN_REGION:-smart}
+      PROTOCOL: ${EXPRESSVPN_PROTOCOL:-auto}
+      LIGHTWAY_CIPHER: ${EXPRESSVPN_LIGHTWAY_CIPHER:-auto}
+      EXPRESSVPN_REGIONS: ${EXPRESSVPN_REGIONS:-}
+      # Must track the scraper's SCRAPER_VPN_FLAG_FILE, which config.py derives
+      # from SCRAPER_WORKER_ID. If these two ever disagree the scraper writes a
+      # rotation request nobody reads, and rotation silently stops working.
+      ROTATE_FLAG_FILE: /vpnshare${SCRAPER_WORKER_ID:+/.state/${SCRAPER_WORKER_ID}}/.rotate_vpn
+    cap_add:
+      - NET_ADMIN
+    devices:
+      - /dev/net/tun
+    volumes:
+      # Must resolve to the same host directory the scraper mounts at
+      # /app/output, or the rotation flag handshake writes and watches two
+      # different files. run-scrape.sh sets SCRAPER_HOST_OUTPUT_DIR for both.
+      - type: bind
+        source: ${SCRAPER_HOST_OUTPUT_DIR:?Set SCRAPER_HOST_OUTPUT_DIR to the host directory for this scrape; run-scrape.sh and run-gui.sh set it automatically}
+        target: /vpnshare
+      - type: bind
+        source: ./vpn-rotator.sh
+        target: /vpn-rotator.sh
+        read_only: true
+    ports:
+      # The GUI is available only on this computer through the VPN container's
+      # shared network namespace.
+      - "127.0.0.1:${SCRAPER_GUI_PORT:-6080}:6080"
+    stdin_open: true
+    tty: true
+    privileged: true
+    restart: unless-stopped
+    command: ["tail", "-f", "/dev/null"]
+    healthcheck:
+      test: ["CMD-SHELL", "expressvpnctl status | grep -q '^Connected'"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+      start_period: 90s
+
+  poe_scraper:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: cli
+    network_mode: "service:expressvpn"
+    depends_on:
+      expressvpn:
+        condition: service_healthy
+    environment:
+      PYTHONUNBUFFERED: "1"
+      SCRAPER_OUTPUT_DIR: ${SCRAPER_OUTPUT_DIR:-/app/output}
+      SCRAPER_SEASON: ${SCRAPER_SEASON:-}
+      SCRAPER_STARTUP_DELAY_SECONDS: ${SCRAPER_STARTUP_DELAY_SECONDS:-0}
+      # Empty means "use the types_file from data/season.json".
+      SCRAPER_TYPES_FILE: ${SCRAPER_TYPES_FILE:-}
+      SCRAPER_FETCH_WORKERS: ${SCRAPER_FETCH_WORKERS:-4}
+      SCRAPER_PIPELINE_DEPTH: ${SCRAPER_PIPELINE_DEPTH:-4}
+      SCRAPER_OUTPUT_FORMAT: ${SCRAPER_OUTPUT_FORMAT:-json}
+      SCRAPER_VPN_ROTATE: ${SCRAPER_VPN_ROTATE:-0}
+      # Per-worker state namespace. Concurrent workers share the output root
+      # (disjoint categories write disjoint listing files) but must not share
+      # progress/history/log/rates -- those are whole-file rewrites.
+      SCRAPER_WORKER_ID: ${SCRAPER_WORKER_ID:-}
+      # One sweep's dataset folder. Unset means the legacy flat layout, where
+      # every sweep accumulates into the same files.
+      SCRAPER_DATASET_ID: ${SCRAPER_DATASET_ID:-}
+      # Without these the container silently runs the v1 backend: no category
+      # lock, no completion artifact, no progress journal.
+      SCRAPER_STATE_BACKEND: ${SCRAPER_STATE_BACKEND:-v1}
+      SCRAPER_STATE_DIR: ${SCRAPER_STATE_DIR:-}
+      SCRAPER_RANGE: ${SCRAPER_RANGE:-}
+      SCRAPER_ANALYSIS_HISTORY_FILE: ${SCRAPER_ANALYSIS_HISTORY_FILE:-}
+      # Aborts the run if traffic ever egresses from this address.
+      SCRAPER_FORBIDDEN_EGRESS_IP: ${SCRAPER_FORBIDDEN_EGRESS_IP:-}
+      # With rotation ON this is the cadence control: the scraper rotates when
+      # the predicted pacing wait crosses it. 600 lands on the six-hour window
+      # (~100 min apart, ~590 fetch/h). Lower values rotate off the 5-minute
+      # window instead -- far more throughput, an order of magnitude more VPN
+      # churn. See README.
+      SCRAPER_VPN_ROTATE_PACING_THRESHOLD: ${SCRAPER_VPN_ROTATE_PACING_THRESHOLD:-600}
+      SCRAPER_RATE_SAFETY_MARGIN: ${SCRAPER_RATE_SAFETY_MARGIN:-1}
+      SCRAPER_ROTATE_RETRY_AFTER: ${SCRAPER_ROTATE_RETRY_AFTER:-120}
+      SCRAPER_ROTATE_429_COUNT: ${SCRAPER_ROTATE_429_COUNT:-5}
+      SCRAPER_ROTATE_429_WINDOW: ${SCRAPER_ROTATE_429_WINDOW:-300}
+    volumes:
+      - type: bind
+        source: ${SCRAPER_HOST_OUTPUT_DIR:?Set SCRAPER_HOST_OUTPUT_DIR to the host directory for this scrape; run-scrape.sh and run-gui.sh set it automatically}
+        target: /app/output
+    restart: "no"
+
+  poe_scraper_gui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: gui
+    network_mode: "service:expressvpn"
+    depends_on:
+      expressvpn:
+        condition: service_healthy
+    environment:
+      PYTHONUNBUFFERED: "1"
+      SCRAPER_GUI_FULLSCREEN: "1"
+      SCRAPER_OUTPUT_DIR: ${SCRAPER_OUTPUT_DIR:-/app/output}
+      SCRAPER_SEASON: ${SCRAPER_SEASON:-}
+      SCRAPER_STARTUP_DELAY_SECONDS: ${SCRAPER_STARTUP_DELAY_SECONDS:-0}
+      SCRAPER_TYPES_FILE: ${SCRAPER_TYPES_FILE:-}
+      SCRAPER_FETCH_WORKERS: ${SCRAPER_FETCH_WORKERS:-4}
+      SCRAPER_PIPELINE_DEPTH: ${SCRAPER_PIPELINE_DEPTH:-4}
+      SCRAPER_OUTPUT_FORMAT: ${SCRAPER_OUTPUT_FORMAT:-json}
+      SCRAPER_VPN_ROTATE: ${SCRAPER_VPN_ROTATE:-0}
+      # Per-worker state namespace. Concurrent workers share the output root
+      # (disjoint categories write disjoint listing files) but must not share
+      # progress/history/log/rates -- those are whole-file rewrites.
+      SCRAPER_WORKER_ID: ${SCRAPER_WORKER_ID:-}
+      # One sweep's dataset folder. Unset means the legacy flat layout, where
+      # every sweep accumulates into the same files.
+      SCRAPER_DATASET_ID: ${SCRAPER_DATASET_ID:-}
+      # Without these the container silently runs the v1 backend: no category
+      # lock, no completion artifact, no progress journal.
+      SCRAPER_STATE_BACKEND: ${SCRAPER_STATE_BACKEND:-v1}
+      SCRAPER_STATE_DIR: ${SCRAPER_STATE_DIR:-}
+      SCRAPER_RANGE: ${SCRAPER_RANGE:-}
+      SCRAPER_ANALYSIS_HISTORY_FILE: ${SCRAPER_ANALYSIS_HISTORY_FILE:-}
+      # Aborts the run if traffic ever egresses from this address.
+      SCRAPER_FORBIDDEN_EGRESS_IP: ${SCRAPER_FORBIDDEN_EGRESS_IP:-}
+      # With rotation ON this is the cadence control: the scraper rotates when
+      # the predicted pacing wait crosses it. 600 lands on the six-hour window
+      # (~100 min apart, ~590 fetch/h). Lower values rotate off the 5-minute
+      # window instead -- far more throughput, an order of magnitude more VPN
+      # churn. See README.
+      SCRAPER_VPN_ROTATE_PACING_THRESHOLD: ${SCRAPER_VPN_ROTATE_PACING_THRESHOLD:-600}
+      SCRAPER_RATE_SAFETY_MARGIN: ${SCRAPER_RATE_SAFETY_MARGIN:-1}
+      SCRAPER_ROTATE_RETRY_AFTER: ${SCRAPER_ROTATE_RETRY_AFTER:-120}
+      SCRAPER_ROTATE_429_COUNT: ${SCRAPER_ROTATE_429_COUNT:-5}
+      SCRAPER_ROTATE_429_WINDOW: ${SCRAPER_ROTATE_429_WINDOW:-300}
+    volumes:
+      - type: bind
+        source: ${SCRAPER_HOST_OUTPUT_DIR:?Set SCRAPER_HOST_OUTPUT_DIR to the host directory for this scrape; run-scrape.sh and run-gui.sh set it automatically}
+        target: /app/output
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - python -c "import urllib.request; urllib.request.urlopen('http://localhost:6080/vnc.html', timeout=2)"
+      interval: 2s
+      timeout: 3s
+      retries: 15
+      start_period: 5s
+    restart: "no"
