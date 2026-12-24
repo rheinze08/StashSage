@@ -458,7 +458,7 @@
             aria-controls="using-stashsage-guide"
             data-tab-target="using-stashsage-guide"
           >
-            Prediction Overlay
+            Overlay
           </button>
           <button
             type="button"
@@ -469,7 +469,7 @@
             aria-controls="feature-prediction-history"
             data-tab-target="feature-prediction-history"
           >
-            Prediction History
+            History
           </button>
           <button
             type="button"
@@ -524,7 +524,7 @@
         </section>
 
         <section class="tab-panel" id="using-stashsage-guide" role="tabpanel" aria-labelledby="tab-using-stashsage" hidden>
-          <h3>Prediction Overlay &mdash; price single items in game</h3>
+          <h3>Overlay &mdash; price single items in game</h3>
           <p>Check an item while playing, compare it with similar listings, and filter modifiers to see how they influence its estimated value. Pricing runs locally on your desktop.</p>
           <ol>
             <li>Select or hover over the item in game for which you'd like to see price predictions.</li>
@@ -542,7 +542,7 @@
         </section>
 
         <section class="tab-panel" id="feature-prediction-history" role="tabpanel" aria-labelledby="tab-prediction-history" hidden>
-          <h3>Prediction History &mdash; review your previous single-item predictions</h3>
+          <h3>History &mdash; review your previous single-item predictions</h3>
           <p>Return to saved item descriptions, estimates and comparable listings from your earlier desktop price checks.</p>
           <ol>
             <li>Open <strong>History</strong> in the desktop sidebar.</li>
@@ -622,31 +622,19 @@
     <details class="section" id="setups" open>
       <summary><h2>StashSage Setups</h2></summary>
       <div class="section-body">
-        <p class="feature-intro">Four ways to run StashSage. Pick the one that matches your devices; each card says where the work runs and where your data stays.</p>
+        <p class="feature-intro">Two ways to run StashSage LOCALLY. Pick the one that matches your devices; each card says where the work runs and where your data stays.</p>
         <div class="setup-grid">
           <article class="setup-card" id="setup-desktop">
-            <h3>Desktop</h3>
+            <h3>Desktop only</h3>
             <p>Everything in one place: the prediction overlay, prediction history, StashScrape and StashWatch.</p>
             <dl><dt>Runs on</dt><dd>Your Windows or Linux PC.</dd><dt>Data stays</dt><dd>On your PC.</dd><dt>Needs</dt><dd>The desktop app only.</dd></dl>
             <p class="setup-action"><a href="#setup-desktop-guide">Desktop setup</a> &middot; <a href="#using-stashsage-guide">Explore the overlay</a></p>
           </article>
-          <article class="setup-card" id="setup-android">
-            <h3>Android alone</h3>
-            <p>Price your stash with StashScrape on your phone, no PC involved.</p>
-            <dl><dt>Runs on</dt><dd>Your Android phone.</dd><dt>Data stays</dt><dd>On your phone, separate from desktop data.</dd><dt>Needs</dt><dd>Android 8+ and the APK. No APK is offered for this release.</dd></dl>
-            <p class="setup-action"><a href="#setup-android-guide">Android setup and sharing</a></p>
-          </article>
-          <article class="setup-card" id="setup-phone">
-            <h3>Phone + desktop via Tailscale</h3>
-            <p>Check and control your desktop's StashWatch from a phone browser or the Android app while the PC does the work.</p>
-            <dl><dt>Runs on</dt><dd>Your awake PC with StashSage open.</dd><dt>Data stays</dt><dd>Desktop watch history; Android can cache it offline.</dd><dt>Needs</dt><dd>Tailscale on both devices and desktop access enabled.</dd></dl>
-            <p class="setup-action"><a href="#setup-phone-guide">Connect your phone</a></p>
-          </article>
-          <article class="setup-card" id="setup-agent">
-            <h3>Agent + desktop via Tailscale</h3>
-            <p>Let an agent, such as Muse, check listings, control watches and read watch activity from your desktop.</p>
-            <dl><dt>Runs on</dt><dd>Your awake PC with StashSage open.</dd><dt>Data stays</dt><dd>On your PC; only requested records go to the agent.</dd><dt>Needs</dt><dd>An HTTP-capable agent runner on your Tailscale network.</dd></dl>
-            <p class="setup-action"><a href="#setup-agent-guide">Connect your agent</a></p>
+          <article class="setup-card" id="setup-companion">
+            <h3>Desktop + Mobile Companion / External Agent</h3>
+            <p>Your PC does the work while a phone or an agent connects to it. A phone &mdash; the Android app, the iPhone app, or a phone browser &mdash; can start a Stash Scrape, turn StashWatch on or off, and check status and activity; an external agent (such as Muse) reaches the same controls through the desktop's local API.</p>
+            <dl><dt>Runs on</dt><dd>Your awake PC with StashSage open.</dd><dt>Data stays</dt><dd>On your PC; only the records a phone or agent asks for leave it.</dd><dt>Needs</dt><dd>Tailscale on both devices and desktop access enabled in the app's API section.</dd></dl>
+            <p class="setup-action"><a href="#setup-phone-guide">Connect your phone</a> &middot; <a href="#setup-agent-guide">Connect your agent</a></p>
           </article>
         </div>
         <p><strong>What syncs and what does not.</strong> A connected phone or agent uses the desktop's watches and history. Phone-run StashScrapes and independent phone watches stay on the phone; Tailscale does not automatically sync them. Export a phone StashScrape run to open it in the desktop viewer.</p>
