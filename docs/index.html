@@ -173,6 +173,10 @@
     .btn:focus-visible{outline:3px solid rgba(0,120,212,.45);outline-offset:2px}
     .btn.secondary{background:linear-gradient(180deg,#27496a,#1f3c55);box-shadow:0 6px 16px rgba(31,60,85,.25),inset 0 1px 0 rgba(255,255,255,.12)}
     .btn.secondary:hover{background:linear-gradient(180deg,#20405e,#17324d)}
+    .app-pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+    .pill{display:inline-block;padding:7px 18px;font-size:.92rem;font-weight:600;color:var(--blue-dark);background:rgba(0,120,212,.08);border:1px solid rgba(0,120,212,.35);border-radius:999px;text-decoration:none;transition:background .2s,border-color .2s}
+    .pill:hover{background:rgba(0,120,212,.16);border-color:rgba(0,120,212,.55)}
+    .pill:focus-visible{outline:3px solid rgba(0,120,212,.45);outline-offset:2px}
     .install-note{max-width:760px;margin:16px auto 8px;color:var(--ink-muted);font-size:.95rem;line-height:1.55}
     .install-note strong{color:#38516b}
     .hero-shot{max-width:980px;margin:30px auto 0;padding:0 12px}
@@ -309,8 +313,6 @@
     </h1>
 
     <p><strong>v1.0.4 (<span id="build-date">12/23/2026</span>)</strong></p>
-    <p class="muted">Machine Learning by Budodude</p>
-    <p class="muted">Web Scraping by NocKtuRn4L</p>
 
     <p>Free Path of Exile 2 price-check overlay. Machine-learning valuations for rare items, from live trade data.</p>
 
@@ -320,6 +322,10 @@
       <a id="download-linux" class="btn secondary" href="https://github.com/rheinze08/StashSage/releases/download/v1.0.4/StashSageLinux.zip">Download for Linux (.zip)</a>
       
       <a class="btn secondary" href="https://discord.gg/k58TnRgFPb" target="_blank" rel="noopener">Join Discord</a>
+    </div>
+    <div class="app-pills">
+      <a class="pill" href="#setup-android-guide">Android app</a>
+      <a class="pill" href="#setup-phone-guide">iPhone app</a>
     </div>
     <p class="install-note"><strong>How to use ZIP:</strong> extract the whole ZIP to a folder, then run <code>StashSage.exe</code> from there. Keep <code>StashSage.exe</code> and the <code>_internal</code> folder together; create a shortcut if you want it on your desktop.</p>
     <p class="muted" style="margin-top: 10px; margin-bottom: 8px;"><em>Requires approximately 2.4 GB of disk space on Windows.</em></p>
