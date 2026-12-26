@@ -115,7 +115,7 @@
           "dateModified": "2026-12-25",
           "releaseNotes": "https://github.com/rheinze08/StashSage/releases/tag/v1.0.5",
           "sameAs": "https://github.com/rheinze08/StashSage",
-          "downloadUrl": ["https://github.com/rheinze08/StashSage/releases/download/v1.0.5/StashSageWindows.zip", "https://github.com/rheinze08/StashSage/releases/download/v1.0.5/StashSageLinux.zip", "https://github.com/rheinze08/StashSage/releases/download/v1.0.5/StashSageAndroid.apk"],
+          "downloadUrl": ["https://github.com/rheinze08/StashSage/releases/download/v1.0.5/StashSageWindows.zip", "https://github.com/rheinze08/StashSage/releases/download/v1.0.5/StashSageLinux.zip"],
           "author": {
             "@type": "Person",
             "name": "Budodude"
@@ -314,17 +314,15 @@
     <div class="header-actions">
       <a id="download-windows" class="btn" href="https://github.com/rheinze08/StashSage/releases/download/v1.0.5/StashSageWindows.zip">Download for Windows (.zip)</a>
       <a id="download-linux" class="btn secondary" href="https://github.com/rheinze08/StashSage/releases/download/v1.0.5/StashSageLinux.zip">Download for Linux (.zip)</a>
-      <a id="download-android" class="btn secondary" href="https://github.com/rheinze08/StashSage/releases/download/v1.0.5/StashSageAndroid.apk">Download for Android (.apk)</a>
       <a class="btn secondary" href="https://discord.gg/k58TnRgFPb" target="_blank" rel="noopener">Join Discord</a>
     </div>
     <div class="app-pills">
-      <a class="pill" href="#setup-android-guide">Android app</a>
+      <a class="pill" href="#setup-phone-guide">Android app</a>
       <a class="pill" href="#setup-phone-guide">iPhone app</a>
     </div>
     <p class="install-note"><strong>How to use ZIP:</strong> extract the whole ZIP to a folder, then run <code>StashSage.exe</code> from there. Keep <code>StashSage.exe</code> and the <code>_internal</code> folder together; create a shortcut if you want it on your desktop.</p>
     <p class="muted" style="margin-top: 10px; margin-bottom: 8px;"><em>Requires approximately 1.8 GB of disk space on Windows.</em></p>
-    <p class="install-note"><strong>Android (StashScrape and StashWatch on your phone):</strong> open the APK on an Android 8+ phone and allow your browser to install apps when asked. StashScrape prices locally with bundled models. <a href="#setup-android-guide">Android setup</a>.</p>
-    <p class="trust"><strong><em>The desktop and Android apps price items locally; no item or account data is sent to StashSage for pricing.</em></strong></p>
+    <p class="trust"><strong><em>The desktop app prices items locally; no item or account data is sent to StashSage for pricing.</em></strong></p>
     <div class="hero-shot">
       <a href="stashsage_prediction_gui.png" target="_blank" rel="noopener"><img src="stashsage_prediction_gui.png" alt="StashSage prediction overlay showing price estimates and comparable Path of Exile 2 items"></a>
     </div>
@@ -566,7 +564,7 @@
             <a href="stashsage_stash_scrape_results.png" target="_blank" rel="noopener"><img src="stashsage_stash_scrape_results.png" alt="StashSage View StashScrapes showing saved model estimates and asking prices" loading="lazy"></a>
           </div>
           <p class="muted">Setup and results screenshots use example data.</p>
-          <p class="feature-setup-link">Available on desktop and Android. <a href="#setup-desktop-guide">Desktop setup</a> &middot; <a href="#setup-android-guide">Android setup</a>.</p>
+          <p class="feature-setup-link">Available on desktop. <a href="#setup-desktop-guide">Desktop setup</a>.</p>
         </section>
 
         <section class="tab-panel" id="using-stashwatch" role="tabpanel" aria-labelledby="tab-stashwatch" hidden>
@@ -625,7 +623,7 @@
               Tailscale prints the desktop&rsquo;s private HTTPS address, ending in <code>:10000</code>. If Tailscale asks you to enable HTTPS, follow the link it prints and run the command again. Apps and agents on the same PC can skip this step and use <code>http://127.0.0.1:5006</code> directly.</li>
             <li><strong>Connect the client.</strong> Open that HTTPS address on the phone, or put the address and token into your agent&rsquo;s secure connection settings. The client now drives the desktop app &mdash; and only while StashSage is running and the PC is awake. Minimizing the app to the tray keeps it reachable.</li>
           </ol>
-          <p><strong>Phone companion:</strong> two controls &mdash; start a Stash Scrape, and arm or disarm a watch (an item that disappears while a watch is armed sends the &ldquo;Sold!&rdquo; alert) &mdash; plus status at a glance. Works in any phone browser; the Android app has the same connection built in. <a href="#setup-phone-guide">Phone guide</a></p>
+          <p><strong>Phone companion:</strong> two controls &mdash; start a Stash Scrape, and arm or disarm a watch (an item that disappears while a watch is armed sends the &ldquo;Sold!&rdquo; alert) &mdash; plus status at a glance. Works in any phone browser. <a href="#setup-phone-guide">Phone guide</a></p>
           <p><strong>Your own agent:</strong> an agent such as Muse opens the same doors through the desktop&rsquo;s HTTP API, and can price items with the desktop&rsquo;s own models too. <a href="#setup-agent-guide">Agent guide</a> &middot; <a href="agents.txt">agents.txt</a> (the same instructions, written for agents)</p>
           <p>To stop access, switch it off in the API section or exit StashSage. Remove the Tailscale address with <code>tailscale serve --https=10000 off</code>.</p>
         </div>
@@ -645,20 +643,6 @@
           </div>
         </details>
 
-        <details class="accordion setup-guide" id="setup-android-guide">
-          <summary>Use Android independently and share saved runs</summary>
-          <div class="content">
-            <p>Install the <a href="https://github.com/rheinze08/StashSage/releases/download/v1.0.5/StashSageAndroid.apk">Android APK for v1.0.5</a> on Android 8 or later. Allow installation from your browser when Android asks. No desktop, Tailscale or API key is needed; StashScrape prices locally with bundled models.</p>
-            <ol>
-              <li>In <strong>Run</strong>, enter your trade account, choose an installed league, and set <strong>Wait Between Searches</strong> (120&ndash;300 seconds).</li>
-              <li>Choose <strong>All Listings</strong> or <strong>Merchant Only</strong> and the categories to price, then tap <strong>Run StashScrape</strong>.</li>
-              <li>Follow the background progress notification. In <strong>View StashScrapes</strong>, sort and filter results, switch currencies, copy stash searches, or re-price saved listings with the installed models.</li>
-              <li>Use <strong>Share run</strong> or save copies to a chosen folder. Transfer the run folder into your desktop's StashScrape save folder to open it in the desktop viewer. Sharing a CSV exports the table; sharing a run includes the saved listings.</li>
-            </ol>
-            <p>For independent monitoring, open <strong>StashWatch</strong> and choose <strong>This phone</strong>. Checks and history stay on Android; no model pack or desktop connection is needed for monitoring. Android can delay background checks, and force-stopping the app suspends them until you reopen it.</p>
-            <p>Independent phone watches do not merge with desktop watches. A listing that disappeared since an earlier scrape is no longer observed, rather than a confirmed sale. Install a newer APK to update the phone's bundled pricing models.</p>
-          </div>
-        </details>
 
         <details class="accordion setup-guide" id="setup-phone-guide">
           <summary>Use a phone with your desktop</summary>
@@ -951,17 +935,7 @@
         not sent to our servers.
       </p>
       <p>
-        The StashSage Android app (StashScrape) searches the Path of Exile trade site for the public
-        listings of the account you enter using your phone's connection. It prices those listings locally
-        using models bundled with the APK; no listings are sent to StashSage for pricing and no API key
-        is required. Your account name and saved runs stay on your phone. The app fetches live currency
-        rates from poe2scout and poe.ninja and checks the StashSage server for app updates.
-      </p>
-      <p>
-        StashWatch stores watch settings, listing observations and activity history on the device
-        performing checks: your desktop, or Android in This phone mode. Android desktop mode caches
-        watch records on your phone for offline viewing. Independent phone records remain separate
-        from desktop records; saved StashScrape runs can be exported and transferred explicitly.
+        StashWatch stores watch settings, listing observations and activity history on your desktop.
         Its optional HTTP service is disabled by default and requires your private access token.
         If you enable phone or agent access, those clients can read and control your watches through
         your own connection. An agent provider's handling of information you share is governed by
