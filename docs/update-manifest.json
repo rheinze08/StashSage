@@ -2451,14 +2451,6 @@
     "size": 39701777
   },
   "platforms": {
-    "android": {
-      "kind": "browser-download",
-      "min_sdk": 26,
-      "sha256": "3fdeff2052c960d38e206b555d351e7314460fb5c872403afc22206c93648dad",
-      "size": 49765157,
-      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.5/StashSageAndroid.apk",
-      "version_code": 1000005
-    },
     "linux": {
       "kind": "browser-download",
       "sha256": "09ddbc2e65617bef0038ff2b8e510e534974d0d87de362e9a461c80320ab140d",
