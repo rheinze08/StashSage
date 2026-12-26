@@ -706,9 +706,10 @@ def parse_item_json(
         try:
             itm = e.get("item", e)
             listing = (e.get("listing") or {}) if isinstance(e, Mapping) else {}
+            price = listing.get("price") or {}
             rec: Dict[str, object] = {
-                "price":    listing.get("price", {}).get("amount"),
-                "currency": listing.get("price", {}).get("currency"),
+                "price":    price.get("amount"),
+                "currency": price.get("currency"),
                 "name":     itm.get("name"),
                 "base":     itm.get("baseType") or itm.get("base"),
             }
@@ -735,7 +736,7 @@ def parse_item_json(
                 rec["stash_y"] = None
 
             if buyout_only:
-                ltype = listing.get("price", {}).get("type")
+                ltype = price.get("type")
                 if not (isinstance(ltype, str) and ltype.startswith("~b/o")):
                     exclusions.append({"record": source_record, "reason": "buyout_filter"})
                     continue
