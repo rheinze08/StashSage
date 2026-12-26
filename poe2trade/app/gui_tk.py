@@ -5471,8 +5471,8 @@ _STASH_NUMERIC_COLUMNS = {"price", "pred_xgb", "knn_median", "knn_mean", "stash_
 _STASH_PREDICTION_COLUMNS = ("pred_xgb", "knn_median", "knn_mean")
 
 
-def _convert_stash_predictions(df: pd.DataFrame, currency: str) -> pd.DataFrame:
-    """Return a view-ready copy with prediction values in the selected currency.
+def _convert_stash_predictions(df: pd.DataFrame, currency: str) -> tuple[pd.DataFrame, str]:
+    """Return the display copy and the currency used for its predictions.
 
     Stash scrape prediction columns are persisted as exalt equivalents.  Keep the
     saved dataframe unchanged and convert only the XGB/KNN prediction columns for
@@ -5496,23 +5496,23 @@ def _convert_stash_predictions(df: pd.DataFrame, currency: str) -> pd.DataFrame:
                     peak = max(peak, top if np.isfinite(top) else 0.0)
         mode = "divine" if peak >= AUTO_DIVINE_THRESHOLD_EXALTS else "exalted"
     if mode not in {"divine", "chaos"}:
-        return out
+        return out, "exalted"
     snapshot = _live_display_conversion()
     if snapshot is None:
         for column in _STASH_PREDICTION_COLUMNS:
             if column in out.columns:
                 out[column] = float("nan")
-        return out
+        return out, mode
     try:
         factor = float(snapshot["conversions"][mode])
-    except (TypeError, ValueError, OverflowError):
-        return out
+    except (KeyError, TypeError, ValueError, OverflowError):
+        return out, "exalted"
     if not np.isfinite(factor) or factor <= 0:
-        return out
+        return out, "exalted"
     for column in _STASH_PREDICTION_COLUMNS:
         if column in out.columns:
             out[column] = pd.to_numeric(out[column], errors="coerce") / factor
-    return out
+    return out, mode
 
 
 def _discover_stash_scrape_runs(save_dir: "str | os.PathLike[str] | None") -> list[dict]:
@@ -5932,13 +5932,21 @@ def _show_stash_scrape_viewer(preselect: "str | os.PathLike[str] | None" = None)
 
     def _populate_tree() -> None:
         tree.delete(*tree.get_children())
-        df = _convert_stash_predictions(filtered_df["df"], prediction_currency["value"])
+        choice = prediction_currency["value"]
+        df, unit = _convert_stash_predictions(filtered_df["df"], choice)
+        suffix = {"divine": " Div", "exalted": " Ex"}.get(unit, "") if choice == "Auto" else ""
+
+        def display_cell(col: str, row: pd.Series) -> str:
+            if col in {"item_copy", "regex_copy"}:
+                return "\u29c9"
+            value = _fmt_cell(col, row.get(col, ""))
+            if value and col in _STASH_PREDICTION_COLUMNS:
+                return value + suffix
+            return value
+
         for idx, (_, row) in enumerate(df.iterrows()):
             tag = "evenrow" if idx % 2 == 0 else "oddrow"
-            values = tuple(
-                "\u29c9" if col in {"item_copy", "regex_copy"} else _fmt_cell(col, row.get(col, ""))
-                for col in columns
-            )
+            values = tuple(display_cell(col, row) for col in columns)
             tree.insert("", "end", tags=(tag,), values=values)
         _queue_bucket_redraw()
 
