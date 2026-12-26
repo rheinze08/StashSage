@@ -266,19 +266,11 @@
     .table-wrap{overflow-x:auto}
     .feature-intro{margin:16px 0;color:var(--ink-soft)}
     .feature-setup-link{margin-top:18px;color:var(--ink-muted)}
-    .setup-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 24px}
-    .setup-card{padding:20px;border:1px solid var(--line-strong);border-radius:12px;background:#f8fbff;display:flex;flex-direction:column;gap:10px}
-    .setup-card h3{font-size:1.12rem;color:var(--blue-deep);line-height:1.4}
-    .setup-card p{color:var(--ink-soft)}
-    .setup-card dl{display:grid;grid-template-columns:80px minmax(0,1fr);gap:5px 10px;font-size:.92rem}
-    .setup-card dt{font-weight:600;color:var(--blue-deep)}
-    .setup-card dd{color:var(--ink-soft)}
-    .setup-card .setup-action{margin-top:auto;padding-top:8px;font-weight:600}
     .setup-guide{margin-top:14px}
     .setup-guide .content > p + p,.setup-guide ol,.setup-guide ul{margin-top:12px}
     .setup-guide ul{margin-left:20px}
     .setup-guide li{margin-bottom:8px}
-    .setup-guide p,.setup-guide li,.setup-card{overflow-wrap:anywhere}
+    .setup-guide p,.setup-guide li{overflow-wrap:anywhere}
     .setup-guide .callout{margin-top:12px}
     .workflow-note{margin:16px 0;color:var(--ink-soft)}
     :target{scroll-margin-top:20px}
@@ -287,8 +279,6 @@
     .section.legal h3{font-size:1.1rem;margin-top:16px;color:#1f3c55}
     .section.legal p, .section.legal li{color:var(--ink-soft)}
     @media (max-width:560px){
-      .setup-grid{grid-template-columns:minmax(0,1fr)}
-      .setup-card{padding:18px}
       .tabs-nav{gap:6px}
       .tab-button{padding:9px 12px;font-size:.92rem}
       header{padding:36px 16px 24px}
@@ -624,23 +614,24 @@
     <details class="section" id="setups" open>
       <summary><h2>StashSage Setups</h2></summary>
       <div class="section-body">
-        <p class="feature-intro">Two ways to run StashSage LOCALLY. Pick the one that matches your devices; each card says where the work runs and where your data stays.</p>
-        <div class="setup-grid">
-          <article class="setup-card" id="setup-desktop">
-            <h3>Desktop only</h3>
-            <p>Everything in one place: the prediction overlay, prediction history, StashScrape and StashWatch.</p>
-            <dl><dt>Runs on</dt><dd>Your Windows or Linux PC.</dd><dt>Data stays</dt><dd>On your PC.</dd><dt>Needs</dt><dd>The desktop app only.</dd></dl>
-            <p class="setup-action"><a href="#setup-desktop-guide">Desktop setup</a> &middot; <a href="#using-stashsage-guide">Explore the overlay</a></p>
-          </article>
-          <article class="setup-card" id="setup-companion">
-            <h3>Desktop + Mobile Companion / External Agent</h3>
-            <p>Your PC does the work while a phone or an agent connects to it. A phone &mdash; the Android app, the iPhone app, or a phone browser &mdash; can start a Stash Scrape, turn StashWatch on or off, and check status and activity; an external agent (such as Muse) reaches the same controls through the desktop's local API.</p>
-            <dl><dt>Runs on</dt><dd>Your awake PC with StashSage open.</dd><dt>Data stays</dt><dd>On your PC; only the records a phone or agent asks for leave it.</dd><dt>Needs</dt><dd>Tailscale on both devices and desktop access enabled in the app's API section.</dd></dl>
-            <p class="setup-action"><a href="#setup-phone-guide">Connect your phone</a> &middot; <a href="#setup-agent-guide">Connect your agent</a></p>
-          </article>
+        <p class="feature-intro">The desktop app is the controller. It holds your data and does the work &mdash; the overlay, StashScrape and StashWatch. Run it on its own, or connect a phone or your own agent to it. Clients don&rsquo;t keep their own copy of your watches; they drive the desktop app, and nothing connects unless you turn access on.</p>
+
+        <div id="setup-connect-desktop">
+          <h3>Connect a phone or an agent &mdash; the same 3 steps for both</h3>
+          <ol>
+            <li><strong>Turn on access, in the app.</strong> Open the <strong>API</strong> section, switch access on, and copy the access token. You choose which doors are open &mdash; item pricing, StashWatch control, or both. The token is the password to your desktop app: keep it private, and out of URLs and public messages.</li>
+            <li><strong>Give the desktop a private address, once.</strong> Install <a href="https://tailscale.com/download" target="_blank" rel="noopener">Tailscale</a> on the PC and on the phone (or where your agent runs), signed in to the same account, then run this once on the PC:
+              <pre><code>tailscale serve --bg --https=10000 http://127.0.0.1:5006</code></pre>
+              Tailscale prints the desktop&rsquo;s private HTTPS address, ending in <code>:10000</code>. If Tailscale asks you to enable HTTPS, follow the link it prints and run the command again. Apps and agents on the same PC can skip this step and use <code>http://127.0.0.1:5006</code> directly.</li>
+            <li><strong>Connect the client.</strong> Open that HTTPS address on the phone, or put the address and token into your agent&rsquo;s secure connection settings. The client now drives the desktop app &mdash; and only while StashSage is running and the PC is awake. Minimizing the app to the tray keeps it reachable.</li>
+          </ol>
+          <p><strong>Phone companion:</strong> two controls &mdash; start a Stash Scrape, and arm or disarm a watch (an item that disappears while a watch is armed sends the &ldquo;Sold!&rdquo; alert) &mdash; plus status at a glance. Works in any phone browser; the Android app has the same connection built in. <a href="#setup-phone-guide">Phone guide</a></p>
+          <p><strong>Your own agent:</strong> an agent such as Muse opens the same doors through the desktop&rsquo;s HTTP API, and can price items with the desktop&rsquo;s own models too. <a href="#setup-agent-guide">Agent guide</a> &middot; <a href="agents.txt">agents.txt</a> (the same instructions, written for agents)</p>
+          <p>To stop access, switch it off in the API section or exit StashSage. Remove the Tailscale address with <code>tailscale serve --https=10000 off</code>.</p>
         </div>
-        <p><strong>What syncs and what does not.</strong> A connected phone or agent uses the desktop's watches and history. Phone-run StashScrapes and independent phone watches stay on the phone; Tailscale does not automatically sync them. Export a phone StashScrape run to open it in the desktop viewer.</p>
-        <p class="workflow-note">The <a href="#feature-discord-api">Discord bot</a> and the <a href="#api-docs">public API</a> are separate hosted services. Neither needs the desktop app. The step-by-step guides below cover each setup.</p>
+
+        <p><strong>What syncs and what does not.</strong> A connected phone or agent uses the desktop&rsquo;s watches and history; Tailscale does not automatically sync anything by itself. Watches and scrapes started on a phone alone stay on the phone &mdash; export a phone StashScrape run to open it in the desktop viewer.</p>
+        <p class="workflow-note">The <a href="#feature-discord-api">Discord bot</a> and the <a href="#api-docs">public API</a> are separate hosted services. They price items without the desktop app and use their own key. The step-by-step guides below cover each setup.</p>
 
         <details class="accordion setup-guide" id="setup-desktop-guide">
           <summary>Set up the desktop app</summary>
@@ -669,75 +660,44 @@
           </div>
         </details>
 
-        <details class="accordion setup-guide" id="setup-connect-desktop">
-          <summary>Connect to your desktop: shared Tailscale setup</summary>
-          <div class="content">
-
-          <p>Use this connection for a phone browser, Android desktop mode, or an agent. Keep StashSage running and the PC awake; minimizing to the tray keeps desktop checks active while clients disconnect.</p>
-          <ol>
-            <li><strong>On the PC:</strong> in the redesigned desktop build, open <strong>Help → Setups</strong> and enable <strong>Allow phones and agents to connect</strong>. Desktop <strong>v0.5.25</strong> downloads keep these controls in <strong>StashWatch</strong>; v0.5.24 calls the switch <strong>Enable HTTP access for phones and agents</strong>. Leave the service port at <strong>5006 (recommended)</strong>. You do not need to choose a port.</li>
-            <li><strong>On both devices:</strong> <a href="https://tailscale.com/download" target="_blank" rel="noopener">install Tailscale</a>, sign in with the same Tailscale account, and connect.</li>
-            <li><strong>On the PC:</strong> open PowerShell (Windows) or Terminal (Linux) and paste the command below. If asked to enable HTTPS, follow the link Tailscale prints, then run the command again. See the <a href="https://tailscale.com/docs/features/tailscale-serve" target="_blank" rel="noopener">official Tailscale Serve instructions</a> for help.</li>
-          </ol>
-          <pre><code>tailscale serve --bg --https=10000 http://127.0.0.1:5006</code></pre>
-          <ol start="4">
-            <li><strong>Get the phone link:</strong> copy the HTTPS address Tailscale prints, including <code>:10000</code>, for example <code>https://your-pc.your-tailnet.ts.net:10000/</code>. Desktop v0.5.25 and later also offer <strong>Copy phone link</strong> after setup. Transfer that link to your phone.</li>
-            <li><strong>Get the password:</strong> on the PC, press <strong>Copy access token</strong> (<strong>Copy API token</strong> in v0.5.24). Transfer the copied token privately to your phone.</li>
-          </ol>
-          <p>Continue with the <a href="#setup-phone-guide">phone instructions</a> or <a href="#setup-agent-guide">agent instructions</a>.</p>
-
-          <div class="gallery"><a href="stashsage_setups.png" target="_blank" rel="noopener"><img src="stashsage_setups.png" alt="Help Setups with desktop, Android, phone and agent choices" loading="lazy"></a></div>
-
-          <h4>Connection help</h4>
-          <p><strong>Open web page on this PC</strong> previews the page locally at <code>http://127.0.0.1:5006/</code>. Your phone uses the HTTPS Tailscale link, including <code>:10000</code>. Only change the local service port in Advanced settings if 5006 is unavailable, and use the new local port in the setup command.</p>
-          <p>The <strong>desktop access token</strong> is your private StashSage access password. It is separate from a Tailscale login key and a hosted pricing API key. Paste it into the connection's token field or secure settings; keep it out of URLs and public messages.</p>
-          <p>To stop monitoring, press <strong>Pause</strong>. To stop HTTP access, disable its option or exit StashSage. Remove this Tailscale proxy with <code>tailscale serve --https=10000 off</code>.</p>
-          </div>
-        </details>
-
         <details class="accordion setup-guide" id="setup-phone-guide">
           <summary>Use a phone with your desktop</summary>
           <div class="content">
-            <p>First complete the <a href="#setup-connect-desktop">shared desktop connection setup</a>. These clients control your desktop's StashWatch; the desktop owns its check schedule and history.</p>
+            <p>Do the <a href="#setup-connect-desktop">3 connection steps</a> first. Your phone then drives the desktop app; the desktop keeps the check schedule and the history.</p>
             <h4>Phone browser: iPhone, iPad or Android</h4>
-            <p>Connect Tailscale on your phone, open the HTTPS desktop link, paste the copied token into <strong>Desktop access token</strong>, and press <strong>Connect</strong>. The page lets you save and control watches, browse listings and activity, and download CSV. It keeps the token only in the open page's memory and forgets it when closed.</p>
-            <h4>Native Android app</h4>
+            <p>With Tailscale connected on the phone, open the desktop&rsquo;s HTTPS address, paste the access token into <strong>Desktop access token</strong>, and press <strong>Connect</strong>. You get the companion controls: start a Stash Scrape, arm or disarm a watch, and check status and activity. The page keeps the token only in its own memory and forgets it when closed.</p>
+            <h4>Android app, desktop mode</h4>
 
-            <p>In <strong>StashWatch</strong>, choose <strong>Desktop via Tailscale</strong>, then <strong>Add desktop connection</strong>. Paste the HTTPS link into <strong>HTTPS desktop URL</strong> and the token into <strong>Desktop access token</strong>, then press <strong>Test and save</strong>. Import a desktop watch or save one with the native controls.</p>
-            <p>Android caches desktop watch history for offline viewing. When the phone disconnects, the awake desktop keeps monitoring. Independent <strong>This phone</strong> watches and phone-run StashScrapes stay separate; use <a href="#setup-android-guide">run sharing</a> to transfer saved StashScrape results.</p>
-            <p>The remote service returns observed listings and asking prices. Run StashScrape on desktop or Android for model valuations; the phone connection does not expose the desktop overlay or prediction history.</p>
+            <p>In <strong>StashWatch</strong>, choose <strong>Desktop via Tailscale</strong>, then <strong>Add desktop connection</strong>. Paste the HTTPS address into <strong>HTTPS desktop URL</strong> and the token into <strong>Desktop access token</strong>, then press <strong>Test and save</strong>.</p>
+            <p>The phone shows observed listings and asking prices. Model valuations run on the desktop (or in the standalone Android app); the phone connection does not expose the desktop overlay or prediction history.</p>
           </div>
         </details>
 
         <details class="accordion setup-guide" id="setup-agent-guide">
           <summary>Use an agent with your desktop</summary>
           <div class="content">
-            <p>An agent such as Muse can use the desktop HTTP API if its <strong>tool runner</strong> can make authenticated requests from your Tailscale network. This is a general HTTP connection; StashSage does not supply a dedicated Muse integration.</p>
+            <p>An agent such as Muse reaches the desktop app over the same connection as a phone. Its <strong>tool runner</strong> must be able to make authenticated requests from your Tailscale network &mdash; connecting only your phone does not give a cloud agent access. This is a general HTTP connection; StashSage does not supply a dedicated Muse integration.</p>
             <ol>
-              <li>Complete the <a href="#setup-connect-desktop">shared desktop connection setup</a> with Tailscale connected on the desktop and the agent runner. Connecting only your phone does not give a cloud agent access.</li>
-              <li>Put the HTTPS desktop link and desktop access token into the agent's secure connection settings.</li>
-              <li>Ask the agent to create or select a watch for your account, league, listing type and categories. For a one-off listing snapshot, leave it paused and request <strong>Check now</strong>. For repeated checks, start the watch.</li>
-              <li>The agent can follow the job status, retrieve observed listings as JSON or CSV, and read watch activity. See the <a href="#desktop-api">desktop API reference</a> for supported calls.</li>
+              <li>Do the <a href="#setup-connect-desktop">3 connection steps</a>, with Tailscale connected on the desktop and on the agent runner.</li>
+              <li>Put the desktop&rsquo;s HTTPS address and access token into the agent&rsquo;s secure connection settings &mdash; or point the agent at <a href="agents.txt">agents.txt</a>, which carries these instructions in agent-ready form.</li>
+              <li>Ask the agent to price items, or to create or select a watch for your account, league, listing type and categories. For a one-off listing snapshot, leave the watch paused and request <strong>Check now</strong>; for repeated checks, start the watch.</li>
             </ol>
-            <p>Start StashSage on your desktop before connecting. The current API exposes listing snapshots and watch activity; full model-valued StashScrape runs and prediction history are not exposed to agents. Your agent provider handles any records you ask it to retrieve.</p>
-          </div>
-        </details>
-
-        <details class="accordion setup-guide" id="desktop-api">
-          <summary>Desktop API for agents and integrations</summary>
-          <div class="content">
-            <p>These calls go to your own desktop's HTTPS connection. Send <code>Authorization: Bearer &lt;token&gt;</code> or <code>X-API-Key: &lt;token&gt;</code> using its desktop access token.</p>
-            <ul>
-              <li><code>GET /stash/catalog</code> &mdash; list categories and known leagues.</li>
-              <li><code>GET /stash/watches</code> and <code>POST /stash/watches</code> &mdash; read or save watches.</li>
-              <li><code>PATCH /stash/watches/{id}</code> &mdash; edit settings while no check is running.</li>
-              <li><code>POST /stash/watches/{id}/start</code>, <code>/pause</code> or <code>/check</code> &mdash; control a watch. A manual check returns a job ID.</li>
-              <li><code>GET /stash/runs/{id}</code> &mdash; read a job's status.</li>
-              <li><code>GET /stash/watches/{id}/listings</code> &mdash; read last-known listings; append <code>?format=csv</code> to download CSV.</li>
-              <li><code>GET /stash/watches/{id}/events?after=0</code> &mdash; read chronological activity. Save the returned <code>next_cursor</code> and use it as the next <code>after</code> value to avoid logging events twice.</li>
-            </ul>
-            <p>For reliable integrations, send a stable <code>X-Request-ID</code> when requesting a check and reconcile its returned job ID. Use the watch's <code>settings_version</code> as <code>If-Match</code> when editing. Track event <code>generation</code> and <code>head_cursor</code> alongside <code>next_cursor</code> when caching desktop history.</p>
-            <p>Watches are created paused; start one or request a manual check after saving its settings. This local monitoring API is separate from the <a href="#api-docs">hosted item-pricing API</a>, whose credentials and base URL are issued separately.</p>
+            <div id="desktop-api">
+              <h4>Desktop API reference</h4>
+              <p>Send <code>Authorization: Bearer &lt;token&gt;</code> or <code>X-API-Key: &lt;token&gt;</code> with the desktop access token. Each door follows its toggle in the app&rsquo;s API section; a door that is off answers with a clear disabled error.</p>
+              <ul>
+                <li><code>POST /predict</code> and <code>POST /predict-gui</code> &mdash; price an item with the desktop&rsquo;s models, in the same shape as the <a href="#api-docs">hosted pricing API</a>.</li>
+                <li><code>GET /stash/catalog</code> &mdash; list categories and known leagues.</li>
+                <li><code>GET /stash/watches</code> and <code>POST /stash/watches</code> &mdash; read or save watches.</li>
+                <li><code>PATCH /stash/watches/{id}</code> &mdash; edit settings while no check is running.</li>
+                <li><code>POST /stash/watches/{id}/start</code>, <code>/pause</code> or <code>/check</code> &mdash; control a watch. A manual check returns a job ID.</li>
+                <li><code>GET /stash/runs/{id}</code> &mdash; read a job&rsquo;s status.</li>
+                <li><code>GET /stash/watches/{id}/listings</code> &mdash; read last-known listings; append <code>?format=csv</code> to download CSV.</li>
+                <li><code>GET /stash/watches/{id}/events?after=0</code> &mdash; read chronological activity. Save the returned <code>next_cursor</code> and use it as the next <code>after</code> value to avoid logging events twice.</li>
+              </ul>
+              <p>For reliable integrations, send a stable <code>X-Request-ID</code> when requesting a check and reconcile its returned job ID. Use the watch&rsquo;s <code>settings_version</code> as <code>If-Match</code> when editing. Track event <code>generation</code> and <code>head_cursor</code> alongside <code>next_cursor</code> when caching desktop history.</p>
+              <p>Watches are created paused; start one or request a manual check after saving its settings. Full StashScrape runs and prediction history are not exposed to agents. This desktop API is separate from the <a href="#api-docs">hosted item-pricing API</a>, whose credentials and base URL are issued separately. Your agent provider handles any records you ask it to retrieve.</p>
+            </div>
           </div>
         </details>
       </div>
@@ -768,7 +728,7 @@
         </div>
         <div class="faq-item">
           <h3>Can other apps use StashSage's pricing locally?</h3>
-          <p>Yes. While StashSage is running, other apps on your PC can price items without a StashSage account or hosted API key. The local API is off by default. In <strong>Help → Setups</strong>, turn on <strong>Allow phones and agents to connect</strong> and choose <strong>Copy access token</strong>. Your app needs that token. The default port is <strong>5006</strong>.</p>
+          <p>Yes. While StashSage is running, other apps on your PC can price items without a StashSage account or hosted API key. The local API is off by default. In the app&rsquo;s <strong>API</strong> section, switch access on and choose <strong>Copy access token</strong>. Your app needs that token. The default port is <strong>5006</strong>.</p>
           <p>For examples, see <strong>Help → Explore Features → Local API</strong> or the <a href="https://github.com/rheinze08/StashSage/blob/main/docs/LOCAL_PREDICTION.md">integration guide</a> linked in the README.</p>
         </div>
         <div class="faq-item">
