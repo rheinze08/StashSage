@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "default": "conquerors-of-wraeclast",
+  "sets": [
+    {
+      "id": "conquerors-of-wraeclast",
+      "label": "Conquerors of Wraeclast",
+      "league": "Conquerors of Wraeclast",
+      "manifest": "conquerors-of-wraeclast/feature_importances_index.json"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "conquerors-of-wraeclast",
+  "league": "Conquerors of Wraeclast",
+  "search_url": "https://www.pathofexile.com/api/trade2/search/poe2/Conquerors%20of%20Wraeclast",
+  "fetch_url": "https://www.pathofexile.com/api/trade2/fetch/",
+  "types_file": "trade_api_active_live_types.json"
+}
