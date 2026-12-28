@@ -316,7 +316,7 @@
       <a class="btn secondary" href="https://discord.gg/k58TnRgFPb" target="_blank" rel="noopener">Join Discord</a>
     </div>
     <div class="app-pills">
-      <a class="pill" href="#setup-android-guide">Android app</a>
+      <a class="pill" href="https://github.com/rheinze08/StashSage/releases/download/v1.0.6/StashSageCompanion.apk">Android app</a>
       <a class="pill" href="#setup-phone-guide">iPhone app</a>
     </div>
     <p class="install-note"><strong>How to use ZIP:</strong> extract the whole ZIP to a folder, then run <code>StashSage.exe</code> from there. Keep <code>StashSage.exe</code> and the <code>_internal</code> folder together; create a shortcut if you want it on your desktop.</p>
@@ -644,17 +644,16 @@
         </details>
 
         <details class="accordion setup-guide" id="setup-android-guide">
-          <summary>Use Android independently and share saved runs</summary>
+          <summary>Use the Android companion app with your desktop</summary>
           <div class="content">
-            <p>There is no Android download for this release. Choose a release that includes the signed Android APK to use the standalone phone app.</p>
+            <p>The Android app is a <strong>companion</strong> to the desktop app, not a standalone app. Your desktop does the pricing and keeps your data; the phone connects to it and drives it. There is no standalone Android app.</p>
+            <p><a href="https://github.com/rheinze08/StashSage/releases/download/v1.0.6/StashSageCompanion.apk">Download StashSageCompanion.apk</a> (signed, about 8.5 MB, Android 8.0 or later). Install it on your phone &mdash; Android may ask you to allow installs from your browser.</p>
             <ol>
-              <li>In <strong>Run</strong>, enter your trade account, choose an installed league, and set <strong>Wait Between Searches</strong> (120&ndash;300 seconds).</li>
-              <li>Choose <strong>All Listings</strong> or <strong>Merchant Only</strong> and the categories to price, then tap <strong>Run StashScrape</strong>.</li>
-              <li>Follow the background progress notification. In <strong>View StashScrapes</strong>, sort and filter results, switch currencies, copy stash searches, or re-price saved listings with the installed models.</li>
-              <li>Use <strong>Share run</strong> or save copies to a chosen folder. Transfer the run folder into your desktop's StashScrape save folder to open it in the desktop viewer. Sharing a CSV exports the table; sharing a run includes the saved listings.</li>
+              <li>Do the <a href="#setup-connect-desktop">3 connection steps</a> first: turn on access in the desktop app and copy the access token, put Tailscale on the PC and the phone, and run the one Tailscale command on the PC. The desktop&rsquo;s private HTTPS address and the access token are what the app asks for.</li>
+              <li>Open the companion app, paste the desktop&rsquo;s HTTPS address and the access token on the pairing screen, and connect.</li>
+              <li>You get the two companion controls &mdash; <strong>Start Stash Scrape</strong> (you pick the categories on the phone; everything else follows your desktop settings) and the <strong>Sold!</strong> on/off switch &mdash; plus status at a glance.</li>
             </ol>
-            <p><strong>Android Sold! requires v0.5.25 or later</strong> with a signed APK that includes the native watch tab.</p>
-            <p>Independent phone watches do not merge with desktop watches. A listing that disappeared since an earlier scrape is no longer observed, rather than a confirmed sale. Install a newer APK to update the phone's bundled pricing models.</p>
+            <p>The companion only works while the desktop app is running and the PC is awake: the phone is a tunnel to your desktop, and without the desktop there is nothing to connect to.</p>
           </div>
         </details>
 
@@ -665,9 +664,9 @@
             <h4>Phone browser: iPhone, iPad or Android</h4>
             <p>With Tailscale connected on the phone, open the desktop&rsquo;s HTTPS address, paste the access token into <strong>Desktop access token</strong>, and press <strong>Connect</strong>. You get the companion controls: start a Stash Scrape, arm or disarm a watch, and check status and activity. The page keeps the token only in its own memory and forgets it when closed.</p>
             <h4>Android app, desktop mode</h4>
-<p>Install a signed Android v0.5.25 or later APK with the native Sold! tab for this mode. This release offers no Android APK; the browser option still works.</p>
-            <p>In <strong>Sold!</strong>, choose <strong>Desktop via Tailscale</strong>, then <strong>Add desktop connection</strong>. Paste the HTTPS address into <strong>HTTPS desktop URL</strong> and the token into <strong>Desktop access token</strong>, then press <strong>Test and save</strong>.</p>
-            <p>The phone shows observed listings and asking prices. Model valuations run on the desktop (or in the standalone Android app); the phone connection does not expose the desktop overlay or prediction history.</p>
+<p>Install the signed <a href="https://github.com/rheinze08/StashSage/releases/download/v1.0.6/StashSageCompanion.apk">Android companion APK</a> for this mode, or use the browser option above &mdash; both connect the same way.</p>
+            <p>Open the companion app and, on the pairing screen, paste the desktop&rsquo;s HTTPS address and the access token, then connect. The app remembers the connection for next time.</p>
+            <p>The phone shows observed listings and asking prices. Model valuations run on the desktop; the phone connection does not expose the desktop overlay or prediction history.</p>
           </div>
         </details>
 
