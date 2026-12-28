@@ -85,6 +85,38 @@ Connection setup and desktop API reference
 https://rheinze08.github.io/StashSage/#setup-agent-guide
 https://rheinze08.github.io/StashSage/#desktop-api
 
+## Desktop MCP tools register
+
+When desktop API access is enabled on the owner's PC, StashSage exposes a Model
+Context Protocol (MCP) JSON-RPC 2.0 Streamable HTTP register on the same
+listener:
+
+- Tailscale Serve endpoint (from another device on the same tailnet, after the
+  owner runs `tailscale serve --bg --https=10000 http://127.0.0.1:5006`):
+  `POST https://<machine>.<tailnet>.ts.net:10000/mcp`
+- Local endpoint (on the same PC):
+  `POST http://127.0.0.1:5006/mcp`
+- Authentication: send `Authorization: Bearer <desktop-access-token>` (or
+  `X-API-Key: <desktop-access-token>`) on every request. Unauthenticated
+  requests return HTTP 401.
+- Protocol surface: JSON-RPC 2.0 methods `initialize`, `ping`, `tools/list`,
+  and `tools/call` (supported `protocolVersion` values: `2025-06-18`,
+  `2025-03-26`, `2024-11-05`). Per-door toggles in the desktop app's API
+  section gate tool execution (`Item pricing` gates `predict`; `Sold!` gates
+  the other eight tools; if both doors are off, `/mcp` returns HTTP 403).
+
+Tools returned by `tools/list` and callable via `tools/call`:
+
+- `start_scrape` — Start a StashScrape on the desktop using locked desktop settings (username, listing type, wait between searches, save folder) for the selected categories. Arguments: `{"categories": ["<category>", ...]}` (`categories` required, non-empty array; Sold! door).
+- `arm_watch` — Arm the Sold! watch session on the desktop and begin baseline/sale detection. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+- `disarm_watch` — Disarm the active Sold! watch session on the desktop. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+- `get_status` — Get current Sold! watch session status, StashScrape status, sales this session, last pull time, and available categories. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+- `get_session_sales` — Get Sold! session totals, session history, and confirmed `listing_sold` events. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+- `predict` — Price a copied rare Path of Exile 2 item using the desktop's active model set (same surface as local `POST /predict`). Arguments: `{"item_text": "<copied item text>", "league": "<optional active league>"}` (`item_text` required; Item pricing door).
+- `list_watches` — List saved StashWatch configurations on the desktop. Arguments: `{}` (Sold! door).
+- `check_watch` — Trigger an immediate StashWatch poll on the desktop. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+- `get_listings` — Get currently visible listings from the desktop StashWatch store. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+
 ## Companion apps
 
 A phone connects to the same desktop URL today through its browser, or
