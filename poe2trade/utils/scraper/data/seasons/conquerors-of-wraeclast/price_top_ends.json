@@ -1,0 +1,77 @@
+{
+  "season": "conquerors-of-wraeclast",
+  "league": "Conquerors of Wraeclast",
+  "updated_at": "2026-12-11T21:12:14+00:00",
+  "source": {
+    "kind": "seed",
+    "from": "data/season.json category_price_top_ends"
+  },
+  "category_price_top_ends": {
+    "amulets": {
+      "divine": "open"
+    },
+    "belts": {
+      "divine": 1500
+    },
+    "body_armour": {
+      "divine": 1000
+    },
+    "boots": {
+      "divine": 1000
+    },
+    "bows": {
+      "divine": 10000
+    },
+    "crossbows": {
+      "divine": 1500
+    },
+    "foci": {
+      "divine": 500
+    },
+    "gloves": {
+      "divine": 5000
+    },
+    "helmets": {
+      "divine": 10000
+    },
+    "jewels": {
+      "divine": "open"
+    },
+    "talismans": {
+      "divine": 1000
+    },
+    "waystones": {
+      "divine": 5000
+    },
+    "tablets": {
+      "divine": 1500
+    },
+    "maces": {
+      "divine": 1000
+    },
+    "quarterstaves": {
+      "divine": 10000
+    },
+    "quivers": {
+      "divine": 5000
+    },
+    "rings": {
+      "divine": 10000
+    },
+    "sceptres": {
+      "divine": 10000
+    },
+    "shields": {
+      "divine": 500
+    },
+    "spears": {
+      "divine": 10000
+    },
+    "staves": {
+      "divine": 5000
+    },
+    "wands": {
+      "divine": 10000
+    }
+  }
+}

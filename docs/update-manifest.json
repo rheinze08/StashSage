@@ -1,0 +1,2468 @@
+{
+  "app_package_sha256": "da5dc103fe06c342664fe8b8e694bc70a6996d2ff1a9c2f3e53bcff1a0fe1946",
+  "app_package_url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/StashSageWindows.zip",
+  "app_version": "1.0.7",
+  "assets": [
+    {
+      "name": "files",
+      "path": "base_images.json",
+      "sha256": "5a4ff8b836e9036fa279644addaa6fc0e9734c54295c32a250808254bfe7e788",
+      "size": 382066,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/base_images.json"
+    },
+    {
+      "name": "files",
+      "path": "ring_amulet_quality_lookup.json",
+      "sha256": "c8aee0bac9eed76eb7d62f3e42997cdbe96bab2b9cc4a7936476bedb0aa1ae8a",
+      "size": 2214,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/ring_amulet_quality_lookup.json"
+    },
+    {
+      "name": "files",
+      "path": "ring_amulet_quality_lookup.xlsx",
+      "sha256": "20eed4ee3effcf3360e320906b4b7901a7b31ef8f5fe99f2c2c47799b2671665",
+      "size": 15255,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/ring_amulet_quality_lookup.xlsx"
+    },
+    {
+      "name": "model_sets",
+      "path": "bundled_league.json",
+      "sha256": "5c0d613ac1a1ab40d158161b6ec242668a2e0ec94ffcce81d2dbf5f22dd2ce5b",
+      "size": 98,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/bundled_league.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/model_set.json",
+      "sha256": "8cc2e8a912f12e98369194723b96d8e552c86e87da086cb57f9dd2dcbc769dbc",
+      "size": 195,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__model_set.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/amulet_price_dists.png",
+      "sha256": "2324a628d45640682f6f27b2c983c3ce3cc2513e6831d5ad8a057e3f277a7602",
+      "size": 30090,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__amulet_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/amulet_scoring.json",
+      "sha256": "0648ee4683d63b00e530039198a7b329033eaaa9a5fe46f9939ba8e42c38b807",
+      "size": 4830186,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__amulet_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/amulet_xgb_model.pkl",
+      "sha256": "0e83abc5fd4723af4fe98d36ee19d9aed89e8e3bff6f9537829d322ca1dff898",
+      "size": 4407635,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__amulet_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/amulet_xgb_model.pricing.json",
+      "sha256": "f80fac5c15db63da91473afc7ef9bfa2e72c8cdebed9e78c2a6506cde5818a93",
+      "size": 717,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__amulet_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/belt_price_dists.png",
+      "sha256": "9bdd14162c334a8ac95aca73b74cb55f1d273d23b10aad0444a57d2a86734f19",
+      "size": 31493,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__belt_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/belt_scoring.json",
+      "sha256": "933bb6b5a981956e64fdd3d84938d95dca5e2e03597fe45d116747877a1ec1cc",
+      "size": 4217157,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__belt_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/belt_xgb_model.pkl",
+      "sha256": "e0ab6db710b30157362b85f6f2812f385207ffafe2fa89f833dc02b26f2c21ea",
+      "size": 1294708,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__belt_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/belt_xgb_model.pricing.json",
+      "sha256": "468806bbd96495e27f11af54db2af7d8d7c17f8394fc27449d6cd25c882880e9",
+      "size": 711,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__belt_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_all_three_price_dists.png",
+      "sha256": "56a1daedb2388f5d1926b4831bb84538e65c68644ef71d01aaaec4d31cce58bf",
+      "size": 38582,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_all_three_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_all_three_scoring.json",
+      "sha256": "021c07e71655434e4e9cb7eeaa05d526767adf66276f5c9c101faccd3f37b9cb",
+      "size": 304465,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_all_three_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_all_three_xgb_model.pkl",
+      "sha256": "8e6cab0cec52c84ab737b85ad6bfd61bf2a13498a464c6d06410e82f251f2873",
+      "size": 1236814,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_all_three_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_all_three_xgb_model.pricing.json",
+      "sha256": "6e469066045cee63a314f532f2ac4cbc1f3403e7b8b7c0c0a8cdfa8943fa2eef",
+      "size": 738,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_all_three_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_es_only_price_dists.png",
+      "sha256": "69b3c825a7f679070b6feefa3553125b4742b1da2a9d4fe3cf53771ae4f38b2e",
+      "size": 39755,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_es_only_scoring.json",
+      "sha256": "cc0b5e88baf94da56dbd15f2b8f6326b359bc1874bff3683ca7027b2a6fb9c35",
+      "size": 3007696,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_es_only_xgb_model.pkl",
+      "sha256": "567ac49308f41fa6147b3095c3b55c37d059e5813cd1d030a94b9e2b11145f2a",
+      "size": 3590804,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_es_only_xgb_model.pricing.json",
+      "sha256": "1ab05bd5bad36d747130e907d1990a7442fcc60f45e3dbc8ff1a18c57010ac59",
+      "size": 739,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_ev_only_price_dists.png",
+      "sha256": "c459bafcba92babc5e62623d2515cf9a43785665f9e996f8f20887deffaecf69",
+      "size": 35446,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_ev_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_ev_only_scoring.json",
+      "sha256": "bd5a494d4e0af3b6e682004eb2ec00ab4a070be8e563939ecd34ff91e77abb47",
+      "size": 2529423,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_ev_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_ev_only_xgb_model.pkl",
+      "sha256": "501f167f08e4b1f978e78264032db48cec7c26f5f046fdb68db82fe5d35b0913",
+      "size": 348392,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_ev_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_ev_only_xgb_model.pricing.json",
+      "sha256": "8813ad6df5ee2989a69a8335e51a8a3c7fb15d78e5f2816c96e78385b733250e",
+      "size": 739,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_ev_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_only_price_dists.png",
+      "sha256": "cb87529f4111255cccfe95bb2691bb9f8ffc82c2d9b8572308d903a71ba264e4",
+      "size": 33405,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_only_scoring.json",
+      "sha256": "29255d45ea245fee516a9209189536d3ea202448df9ae8915318b67f35053a89",
+      "size": 3437063,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_only_xgb_model.pkl",
+      "sha256": "28ff59531d68a5ade2e41deff16c0200f7b0ea3f6195241a479daba057384c77",
+      "size": 3755774,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ar_only_xgb_model.pricing.json",
+      "sha256": "684614a76c20325c77e2d20aa3453cc5c3632ff01c7cc66607723c7c8ee6b86a",
+      "size": 736,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ar_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_es_only_price_dists.png",
+      "sha256": "db8eca97bc604c419a6e94810d3eaeeed82f32cdece76d8bf62b74e6d74f7cd3",
+      "size": 34869,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_es_only_scoring.json",
+      "sha256": "4032970a62a2c277754cf9bcc3a0ec3f79b8b1fbb92dbcdc7e96766c7c2f9819",
+      "size": 3317177,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_es_only_xgb_model.pkl",
+      "sha256": "dc33b727ae59dbdccf69dc4386aac9b3bc8384105752aff3bab75c34b1ee45a0",
+      "size": 1631640,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_es_only_xgb_model.pricing.json",
+      "sha256": "0706a103dba4b4f7d7acc61a6f0d7e7a0b926fe35444bd188053c0d24acfa1dd",
+      "size": 736,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ev_es_only_price_dists.png",
+      "sha256": "8ea50d4491837736b9f2a4b6751f671705d095433aa998a40373593adb6a2ac6",
+      "size": 33881,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ev_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ev_es_only_scoring.json",
+      "sha256": "a39aa8b1395969591e44f496428f72cc8b11346051dd0b3c4ef9e0e2fa6ca72e",
+      "size": 2568535,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ev_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ev_es_only_xgb_model.pkl",
+      "sha256": "6aea275441793b4667f42f143636148f869ceb4117dd23bad51fed4f20ca0be3",
+      "size": 1480564,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ev_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ev_es_only_xgb_model.pricing.json",
+      "sha256": "b52efa6937a13d7cf36417dd30784a2b28ef74eb144be3dedf75583053c247c6",
+      "size": 739,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ev_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ev_only_price_dists.png",
+      "sha256": "12f693efc61df109125f87808e15b2a4e30159c27e0b982fb9728a5f48f5c4b8",
+      "size": 33549,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ev_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ev_only_scoring.json",
+      "sha256": "83945ada38ede8fc7516419f98176e875b6350b27416f2f4c1d2658a4262e57f",
+      "size": 3290210,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ev_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ev_only_xgb_model.pkl",
+      "sha256": "28ce4643a2d7540a10d257102c97ed684ef206be4a71c2f75f8b351029b8d054",
+      "size": 3754778,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ev_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/body_armour_ev_only_xgb_model.pricing.json",
+      "sha256": "0299829c9541c408ceda9048768dbb3eec806132e59e55f5f19dd814bb12c84e",
+      "size": 736,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__body_armour_ev_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_es_only_price_dists.png",
+      "sha256": "662377ba5cae6533f9200f349b9a125c29cf7a4f18757a0e0cdc098798844402",
+      "size": 34561,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_es_only_scoring.json",
+      "sha256": "ee46c1afa4e28da7b60b4cdcc4d29373c8760990fc5526a6600f50312cd5d6bc",
+      "size": 1749255,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_es_only_xgb_model.pkl",
+      "sha256": "1ace5054b2a398d3a6b12b08364676c98b35ff9e1f2891aed5e399a1b7eddf37",
+      "size": 3698720,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_es_only_xgb_model.pricing.json",
+      "sha256": "278d7c7053d0bce7cf0ed1a614678e6de6789b5d53f542e7e7b93adc141bdbb0",
+      "size": 719,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_ev_only_price_dists.png",
+      "sha256": "166ebca687c97af032b3e8c9a3a7e1c7ac7ee11638982fb941d65783f4f11294",
+      "size": 31137,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_ev_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_ev_only_scoring.json",
+      "sha256": "50500ed8b591b581898ee7e3e6b38d33dd5cea0cbc316b1457fe5d424d0613c4",
+      "size": 1893661,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_ev_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_ev_only_xgb_model.pkl",
+      "sha256": "dfc30b8ec91be100f4b9557dad76d0ad171bbd5511f234d0166629239832b0a8",
+      "size": 3981661,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_ev_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_ev_only_xgb_model.pricing.json",
+      "sha256": "90c56e14007175a50723674e254be55f9b6e8cece3633b7131cf7dfc7d57dc6b",
+      "size": 719,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_ev_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_only_price_dists.png",
+      "sha256": "4bdd08116b3344abe6092d8276e06f59021cfa7900b0e4d354feb3adf6af440e",
+      "size": 32367,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_only_scoring.json",
+      "sha256": "e920cfb432887e6e4827b322219b28cc10df4697f77246941d867da865df62a4",
+      "size": 2131792,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_only_xgb_model.pkl",
+      "sha256": "ac28d27d123cbed994aacea8e56914e7ef4e0053b4a6c71cd38e29ce35d0c04a",
+      "size": 3801015,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ar_only_xgb_model.pricing.json",
+      "sha256": "a5153fb47e6201d53dc45eb9689409826fd31fda9c3d9e2dd1ff3c6d2159da17",
+      "size": 716,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ar_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_es_only_price_dists.png",
+      "sha256": "b9ac92b85b6c1389a0e6def6005fb8d909694fd14775016366619cfdcb397fda",
+      "size": 31028,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_es_only_scoring.json",
+      "sha256": "e69aadf88e0144d8ee4fbfa0e8d006d6de4f580b73bbba7cd36c8a444b9d6ef1",
+      "size": 2120926,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_es_only_xgb_model.pkl",
+      "sha256": "f9ce6815da900a5dd045cbf37bb6314aaf70ef81737c8eb2896933563b27ba26",
+      "size": 1636493,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_es_only_xgb_model.pricing.json",
+      "sha256": "1fb4f58311c42ce704e8a6263b5e053178d3dc7c01ee6d94e772186fe3f60c9f",
+      "size": 716,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ev_es_only_price_dists.png",
+      "sha256": "0b52d781f232ea1a4c3d217b4d5801dae3ed7ea5bf54b6e01d01409b6fded45c",
+      "size": 39556,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ev_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ev_es_only_scoring.json",
+      "sha256": "e5ebe47a0432e2dbe64c1c53ec28a8d0cfa7c638afced2a62e8b05772f20def6",
+      "size": 2202980,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ev_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ev_es_only_xgb_model.pkl",
+      "sha256": "35811e764220757d6a057b14252dab15764d1730cb1c60ca6bd0f9be91a20ea3",
+      "size": 2442755,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ev_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ev_es_only_xgb_model.pricing.json",
+      "sha256": "5aa0f12de6de2ed3001d6cf53e3c8bc36d7b88727017523d95f48e2477f20f48",
+      "size": 719,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ev_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ev_only_price_dists.png",
+      "sha256": "e4546f925014473a327aba27c63800189eec252efb283d9936786c4cc754c6f4",
+      "size": 32676,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ev_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ev_only_scoring.json",
+      "sha256": "3f0233bf679bedb50cfb02faeb4ce6518ad02ac1ca1e9dbb92fed6d05441e2a2",
+      "size": 2389354,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ev_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ev_only_xgb_model.pkl",
+      "sha256": "97d512702f65a0356c22660c101dbfa442b852539365aa60f29453cad0b4dfa1",
+      "size": 1663386,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ev_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/boots_ev_only_xgb_model.pricing.json",
+      "sha256": "0c33dd0811fa48d2089130fbe047dd2ec3daa7eddf0a3d2db1bfe86c10b4a403",
+      "size": 716,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__boots_ev_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/bow_price_dists.png",
+      "sha256": "7ea4909df3422ced3f33046c7f9513c48020fac4d9be666c8c2dd1590a6bba96",
+      "size": 33206,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__bow_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/bow_scoring.json",
+      "sha256": "a2c073d20c304884d94e0fdf1601ef269f94272663460d1ebcbc358ffd4b2b76",
+      "size": 3960904,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__bow_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/bow_xgb_model.pkl",
+      "sha256": "b361f85b2a8ef70338eb0092f2b0c8faa061734d80f8cfe49271f6a61288fcdb",
+      "size": 1805773,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__bow_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/bow_xgb_model.pricing.json",
+      "sha256": "6f6f4e7fc94732e2163b7f46f4cc3edabfdc368ec12a222d9aaacae3bb96b46c",
+      "size": 708,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__bow_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/buckler_ev_only_price_dists.png",
+      "sha256": "055edfb2ed6fdd9cea648fd0229701f711b86b0d0118732d32b2a9d7cdb95bbb",
+      "size": 32544,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__buckler_ev_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/buckler_ev_only_scoring.json",
+      "sha256": "81057768a26c6f7ce1423cbee92cf8e7334c3174586646c9b2123e798d0b4c71",
+      "size": 1749387,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__buckler_ev_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/buckler_ev_only_xgb_model.pkl",
+      "sha256": "f16a3235222f10f51baeccb3253a782ac3dd2885715cb966b8fd20d0d1f60564",
+      "size": 3656910,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__buckler_ev_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/buckler_ev_only_xgb_model.pricing.json",
+      "sha256": "efab00c725229ff03fe3daf2bfc78c8ef910e5842bbf11f477162c9b13e524d6",
+      "size": 724,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__buckler_ev_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/category_segment_stats.json",
+      "sha256": "f2c69a0f6bf7363c39fb66e2f4cace0d2fcbea20458b3e142084bcacc98cfeb5",
+      "size": 248290,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__category_segment_stats.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/craft_oracle_affix_catalog.json",
+      "sha256": "e3dba27f9821f4883711574a80b9ea86dc004e8b6cfbb79d267c478aaaf0c4b6",
+      "size": 1948532,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__craft_oracle_affix_catalog.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/crossbow_price_dists.png",
+      "sha256": "8d9ca823593a712d20643e5ef6aa9df7f303459d5b8597b335d89c915dcd4bec",
+      "size": 36272,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__crossbow_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/crossbow_scoring.json",
+      "sha256": "dd65fea4c32bfbc64fecf3472ac5b0ca2de091617bcd9e9e8dc885c6e28067d8",
+      "size": 3826513,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__crossbow_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/crossbow_xgb_model.pkl",
+      "sha256": "e3628afa3494a886e1a6fa3699abda2c4846d85affaba406c4937f64fbe830d3",
+      "size": 1495958,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__crossbow_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/crossbow_xgb_model.pricing.json",
+      "sha256": "7727e0eed4b70017b81b8e5192d6e168d692f54306bfaff8488dc1baee88ea98",
+      "size": 720,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__crossbow_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/dagger_price_dists.png",
+      "sha256": "725dede69b197c87afc2e28673e829ddef06460d4f4249224de92b30f470c5e7",
+      "size": 33448,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__dagger_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/dagger_scoring.json",
+      "sha256": "ae6480811c42d1b63433d8662e2153a207de18aad993f02ba69fedeb82985019",
+      "size": 3045712,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__dagger_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/dagger_xgb_model.pkl",
+      "sha256": "77a0d89537278d00c9766faffe423de1bc7f5a6ce74514702a7139fa04979dcb",
+      "size": 3597562,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__dagger_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/dagger_xgb_model.pricing.json",
+      "sha256": "0dec3bd6695b11c3b2ab89aade5675a77a9298f4bc6c857ced65cbe375e8e3e4",
+      "size": 715,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__dagger_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/diamond_price_dists.png",
+      "sha256": "acd70033a2d51bb7edce8d623e97292519bf3a791db26cfba8f9382bdfd1f948",
+      "size": 34069,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__diamond_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/diamond_scoring.json",
+      "sha256": "238c9f264c8e0d9f57e65bf5838a07b5b3e8a0d7370f3797c5995a912aa65317",
+      "size": 340594,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__diamond_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/diamond_xgb_model.pkl",
+      "sha256": "3b29c5545738c2d3fbd1c916b2f99144839020766f0c2e62a15485291eed49f4",
+      "size": 992050,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__diamond_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/diamond_xgb_model.pricing.json",
+      "sha256": "7c3f37bc9f743c056897dbfb1578bce3b3bc6686a436e57aab23b7a905851fb5",
+      "size": 713,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__diamond_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/emerald_price_dists.png",
+      "sha256": "eba1db60ea2a0aeeeca489972eb31341d8c2f1e65acc36333fa61bc1db117b27",
+      "size": 34596,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__emerald_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/emerald_scoring.json",
+      "sha256": "928ecdf53ae274c97c637f71fd16919a015b14b1ba993b44404b6863d5c81ea8",
+      "size": 349821,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__emerald_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/emerald_xgb_model.pkl",
+      "sha256": "8af6ba7c8101e949c0bc03d5d89a697cf2d7f30ce7ee4d4b9d79458bd20cfc7d",
+      "size": 570022,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__emerald_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/emerald_xgb_model.pricing.json",
+      "sha256": "581f600768f8edb414beaaa961542eea1ad9fb386b138ea55aa4c14ccc844683",
+      "size": 713,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__emerald_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/feature_importances_index.json",
+      "sha256": "5c293cd29cfc01a63ab2ecd1ffcd77e4f0779ae0d998af4dee2513b3c43ca214",
+      "size": 506589,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__feature_importances_index.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/focus_es_only_price_dists.png",
+      "sha256": "d046999ec2809911bcf7fd00a3215367c048ef7faeec200ea5d263de794cafe2",
+      "size": 31108,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__focus_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/focus_es_only_scoring.json",
+      "sha256": "18acba49a55c1450b48899b87c23cc0b6045dbbcd0e7b41dca5e910de1e94a32",
+      "size": 2434146,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__focus_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/focus_es_only_xgb_model.pkl",
+      "sha256": "68b61145e96601a5a64be5ea47a51e06c3341435bd72cdcda93c01fac3ada570",
+      "size": 3288959,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__focus_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/focus_es_only_xgb_model.pricing.json",
+      "sha256": "d83e086d34ba2e1f36452ee0ca6c58de2d3ed2bae045b71bfa166b8458125249",
+      "size": 716,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__focus_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_es_only_price_dists.png",
+      "sha256": "96dd29479790f2e5d7a3a5e8b5e932fd328479d224da75169b4c137d154f82fa",
+      "size": 34866,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_es_only_scoring.json",
+      "sha256": "6be869b934c9255cd5232159b2912d888eb8b709c68b0369a4b5ca88a2fd8e08",
+      "size": 1930568,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_es_only_xgb_model.pkl",
+      "sha256": "903e7ae93675b8c878a27bc10382ec0b12e68e09536a879f90aad36c323357fd",
+      "size": 3779838,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_es_only_xgb_model.pricing.json",
+      "sha256": "35ea939fc93aaa70386faa8274a617dd6a17d401d5c42f45b19cbfe59a35c033",
+      "size": 722,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_ev_only_price_dists.png",
+      "sha256": "1a02993acf3362e35b8be44c6258a6c072b93e737ae21ef4a3589c42ef216455",
+      "size": 31753,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_ev_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_ev_only_scoring.json",
+      "sha256": "783da5a49013b0861fff18d3f31e7f6b3f274a6d75b41db5fc0d0acbf8bbc3df",
+      "size": 2706719,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_ev_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_ev_only_xgb_model.pkl",
+      "sha256": "b470ffcdcef3a1286b129bca4e01a83d62a164f7830b3ca5a769201f2fdbb1cf",
+      "size": 1566820,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_ev_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_ev_only_xgb_model.pricing.json",
+      "sha256": "f86d6ddfbc7e0cd80952fb9351cf6c2bffd3adb29edb095c2804839be931a628",
+      "size": 722,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_ev_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_only_price_dists.png",
+      "sha256": "ebe49bfafc63c6ae89db03a823623819cf8f4901089028414c4539a4f0559e03",
+      "size": 31383,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_only_scoring.json",
+      "sha256": "20faf34ed86a75f16f8a35ddc6d87f89ffa1a1f39d311f033d3e037b35d44f80",
+      "size": 2663369,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_only_xgb_model.pkl",
+      "sha256": "99bcf3949a5def0a4120ae80c95938815a4b6120a6d05d094546a13f8cf33713",
+      "size": 1632209,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ar_only_xgb_model.pricing.json",
+      "sha256": "1c3b73940b8638773b302b5be9f671072c778cdbab4725f4f06f03f72559a048",
+      "size": 719,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ar_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_es_only_price_dists.png",
+      "sha256": "783d90b83557bfb00f11b0a377f4533440b8351504388e541dfaf77aee321dd7",
+      "size": 31447,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_es_only_scoring.json",
+      "sha256": "64321b7e5672607f071edacbedb72880bbba02db291d9973cb4fdbba08b9db64",
+      "size": 2550708,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_es_only_xgb_model.pkl",
+      "sha256": "1fb663f8194bd474fa47447fa76d7ac880d04324a804dad3fe78d671d9925e85",
+      "size": 1529597,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_es_only_xgb_model.pricing.json",
+      "sha256": "982a1a3561e17bae45631e9b3cb0d535d2aec6a0774e9d28d0230b488b61f2c5",
+      "size": 719,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ev_es_only_price_dists.png",
+      "sha256": "1c837e0fe4698da1949894d0d7f1fb241c590bbe36f48109d9d685c287cb93f5",
+      "size": 31631,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ev_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ev_es_only_scoring.json",
+      "sha256": "da09db53d1d7f446f65d04b9a3c8ba18e3ef2e4bf3ff704acfcd7c066204d5f0",
+      "size": 2611708,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ev_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ev_es_only_xgb_model.pkl",
+      "sha256": "7d8890e6fd3b84dd2c5ecd0bcb813530e17783a49465f63d94faa2068a943f59",
+      "size": 1568454,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ev_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ev_es_only_xgb_model.pricing.json",
+      "sha256": "37439f053778b7d5d3f5c87d8a431b363ae0716a548595a0923ebb5a355fbb01",
+      "size": 722,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ev_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ev_only_price_dists.png",
+      "sha256": "d149378ae3495cc664a93090cbbc1ff554785c3839f6f41d043ff78b0f36dbac",
+      "size": 32514,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ev_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ev_only_scoring.json",
+      "sha256": "8484fc465b27ae4c2cae380b50f1e5383051a26fa9d672a82d1aa1b536f2762e",
+      "size": 2585395,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ev_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ev_only_xgb_model.pkl",
+      "sha256": "bd2184498556c63fceecc3c05e730f4f3ad7ffc572c5ba013f87c2e5ca81e36e",
+      "size": 1532346,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ev_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/gloves_ev_only_xgb_model.pricing.json",
+      "sha256": "930d874d5cdf0d6dfb45e97bc17a09022c1d6ed255554931066cf770851289ed",
+      "size": 719,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__gloves_ev_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_es_only_price_dists.png",
+      "sha256": "fcb4c393268c41b16e790d918d760b0e9574e4b015ba2fd9debd35115eaa0f00",
+      "size": 35416,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_es_only_scoring.json",
+      "sha256": "cbdf449d2c958398c3f8af49ed8359feffffa4c0503b34e2ba761f9727e29cf7",
+      "size": 1970965,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_es_only_xgb_model.pkl",
+      "sha256": "21c1fd68da0bd381f519cefc7b535afa195495d489409f98facec0668e3e0f5f",
+      "size": 1428816,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_es_only_xgb_model.pricing.json",
+      "sha256": "bc2065d0cfec8cd31b766fe2dc463a18929d1cda26434f87c63a590802e10f13",
+      "size": 726,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_ev_only_price_dists.png",
+      "sha256": "a7326763604c4029c592e36817ed052519c279112aac967895b6e3ba9cf69a87",
+      "size": 34393,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_ev_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_ev_only_scoring.json",
+      "sha256": "72541f48e83d52c42df429ef4585e06039a06dd0a12ee7a03e560551468ca253",
+      "size": 2280063,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_ev_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_ev_only_xgb_model.pkl",
+      "sha256": "6a254a043f94e2087045a6da893ac3fd008cd7aaad3cedc7b029ab1a160cbdb2",
+      "size": 1464316,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_ev_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_ev_only_xgb_model.pricing.json",
+      "sha256": "e409ec53604fecb53c766c7845be225a2b701d8aa0f460c57a6e2707a3d17c74",
+      "size": 726,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_ev_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_only_price_dists.png",
+      "sha256": "438bbf7420051eab72379a2419b1d934a41edd601d8001eca46496d6ce5ffd47",
+      "size": 35003,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_only_scoring.json",
+      "sha256": "80d00c8fef4eb503cdaf35a2bef6c8c4898c48b6ccfe8209a6df21cfb92c2315",
+      "size": 2503132,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_only_xgb_model.pkl",
+      "sha256": "72b2b4197bac24daaa325d2b1c132ca169c2e166053aebf5152e103109aa1758",
+      "size": 1612687,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ar_only_xgb_model.pricing.json",
+      "sha256": "fc545b496ca641cfbf986d76fa13ce9eea4feaeef95efe927e93b7ca74313adc",
+      "size": 723,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ar_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_es_only_price_dists.png",
+      "sha256": "4c7c656c8e80b3716206d8600c0c15c38dbcdfa592c97acff3133a538ef9d074",
+      "size": 33607,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_es_only_scoring.json",
+      "sha256": "bb8d8fd3950f6bac919a544ff0a2df5ccd501e8b066d4949d14bc76de08d6b85",
+      "size": 2944542,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_es_only_xgb_model.pkl",
+      "sha256": "4318ae8f22978da577a88cb2ad36b71e3f8aeb286ac41d5cd238554b99aade06",
+      "size": 1607744,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_es_only_xgb_model.pricing.json",
+      "sha256": "3e57ad6ebb8204839214bfb02f6268b73988792e575a3e64a7132d519749dc95",
+      "size": 723,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ev_es_only_price_dists.png",
+      "sha256": "28b8c6f808d6df6389ed935a1c73d94f082d87b1805e45c89c4d053640d5f032",
+      "size": 36905,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ev_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ev_es_only_scoring.json",
+      "sha256": "f4d226b666491877a1d94dd9e0cf9e3ee713517e2b6209a4f27391a8d1bace90",
+      "size": 2391307,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ev_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ev_es_only_xgb_model.pkl",
+      "sha256": "735c308fc182704e8c0c0cddc7c1b300108acb19728659034500d2325330a8c7",
+      "size": 1612473,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ev_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ev_es_only_xgb_model.pricing.json",
+      "sha256": "bce1197ba8e9b59279798e1b45ba79be02c00366fe940770844eaddbaa012c3f",
+      "size": 726,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ev_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ev_only_price_dists.png",
+      "sha256": "1c0dd76efe3f0f2626ff580bb6ece563f2cd10cb58a5b43a794d6231fa7847a0",
+      "size": 33829,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ev_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ev_only_scoring.json",
+      "sha256": "14b303080b3eafe5b595125531b4738f83d1feed681784e2c109340785aca743",
+      "size": 3321288,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ev_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ev_only_xgb_model.pkl",
+      "sha256": "19428a863bd0838486140e2335d2001388bd18cc7a314eacd2e764198a9a980e",
+      "size": 344967,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ev_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/helmet_ev_only_xgb_model.pricing.json",
+      "sha256": "67a58b1e90ba07c6376848f8c7afa862a62ee73819907f809a9982e36a690dbe",
+      "size": 723,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__helmet_ev_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/mace_one_hand_mace_price_dists.png",
+      "sha256": "4abf06a84f2f38e5cc1c51ef26b953343485e1721d3ac0fd086edc3a52302176",
+      "size": 36964,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__mace_one_hand_mace_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/mace_one_hand_mace_scoring.json",
+      "sha256": "2a27f4cac588fa7592cf5b8375c6f7b820710f9d3596cf2bc961a800dd28dc5a",
+      "size": 3271753,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__mace_one_hand_mace_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/mace_one_hand_mace_xgb_model.pkl",
+      "sha256": "f2f63f4add45ddd6028dbd1ebb0fceebc187970280660750a713da6911259518",
+      "size": 1544493,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__mace_one_hand_mace_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/mace_one_hand_mace_xgb_model.pricing.json",
+      "sha256": "87fc6037c1fbbbb4c4678dfc0773b480adca35a0e4b9269cc2cf7ff01fb6c13c",
+      "size": 733,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__mace_one_hand_mace_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/mace_two_hand_mace_price_dists.png",
+      "sha256": "0bd3ec16ac431ff1c8fadd15c9bd3e97e40aae8ff13eec9f92d25ddabd474791",
+      "size": 40632,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__mace_two_hand_mace_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/mace_two_hand_mace_scoring.json",
+      "sha256": "017e6447c0fea82cb05da768f23a4a6399dc0e1f7ea86e91bbf9f389b285a9db",
+      "size": 4075376,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__mace_two_hand_mace_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/mace_two_hand_mace_xgb_model.pkl",
+      "sha256": "4ef20a9baa0d92828e57ad10ee52a47b71e26a47d9cfc3c294463ad1254b3a7a",
+      "size": 1666590,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__mace_two_hand_mace_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/mace_two_hand_mace_xgb_model.pricing.json",
+      "sha256": "f18d6a540b5ccf5c2b1efaa853b89d2953909a495147f8ad31b78568f07e67c5",
+      "size": 733,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__mace_two_hand_mace_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/quarterstaff_price_dists.png",
+      "sha256": "e547425a20772e4b47b412dabefee511ab14b73ad9a53dd79f046de66b8136c6",
+      "size": 35207,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__quarterstaff_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/quarterstaff_scoring.json",
+      "sha256": "66f614ab9a45567604c200d03687eca5a2a677cdae738c9f2aa83a8dc6e06790",
+      "size": 4052148,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__quarterstaff_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/quarterstaff_xgb_model.pkl",
+      "sha256": "9dc979ff6013f14bcb54634ab08495dddbca547b66fa93cf5dc176e3a7827073",
+      "size": 1804724,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__quarterstaff_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/quarterstaff_xgb_model.pricing.json",
+      "sha256": "07cc71e12592dbd2f3d02397485d9b7e7360f1aa2b2fa2b44f012c32386ad25b",
+      "size": 730,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__quarterstaff_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/quiver_price_dists.png",
+      "sha256": "2eeeb270918646925afaa76289471f04a67485097c94c556e18ef69a715e1f5a",
+      "size": 33872,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__quiver_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/quiver_scoring.json",
+      "sha256": "9b30e081adaad1fff6cd428e25d1b21be33d4e80f16753fd246d7c34a20f8220",
+      "size": 3578785,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__quiver_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/quiver_xgb_model.pkl",
+      "sha256": "8528930ae5832ab3847ce5aa519cc55d5f047072eb7db8acfbb0f691add062fc",
+      "size": 1880595,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__quiver_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/quiver_xgb_model.pricing.json",
+      "sha256": "df0ad23d976efc8daf9174a75a418d32c9d26403b6f43860bdf331bee2653281",
+      "size": 713,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__quiver_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/ring_price_dists.png",
+      "sha256": "746a3199884b18c97a00fb62c4b102e6135c84dba155573df131bedefd56b225",
+      "size": 34339,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__ring_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/ring_scoring.json",
+      "sha256": "7d8d97213db868ea367976da82e206b7f47382372250ea94a8ce73fd980f1180",
+      "size": 5802118,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__ring_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/ring_xgb_model.pkl",
+      "sha256": "fe8f4c1b04d2c9580078fa836b98040370a68fa488235c6f858170810149a372",
+      "size": 1743198,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__ring_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/ring_xgb_model.pricing.json",
+      "sha256": "2a460220c9a1b687935157a5d9440a316d77fe2f2fa1ebd170a4188974a6ac03",
+      "size": 709,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__ring_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/ruby_price_dists.png",
+      "sha256": "7e9c211d39c2f629535f0a0b0dc7704ed81f2b6522277af8f0ae16564450541f",
+      "size": 33362,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__ruby_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/ruby_scoring.json",
+      "sha256": "15e21195ab50612833a828230bcdf7cbe3b34b2adbde60bd97da7c17fd3847ef",
+      "size": 341521,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__ruby_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/ruby_xgb_model.pkl",
+      "sha256": "f30be02ac6a9e0e70d0960323a4367af5ab4c1bff41d8cbf04391fa835111efe",
+      "size": 306523,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__ruby_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/ruby_xgb_model.pricing.json",
+      "sha256": "8787be8e2c871ba8fdaabd8ebb67371180bfe482b5cc36056104a5f327fce367",
+      "size": 707,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__ruby_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sapphire_price_dists.png",
+      "sha256": "6bc84a397291ca14cbedaf2b1aa6a38222a661a5ff9076e082d10592376be271",
+      "size": 36263,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sapphire_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sapphire_scoring.json",
+      "sha256": "b4f5756bf66426f058c852c43264f91165f6af2e10384b8adaa2f255afe26176",
+      "size": 344773,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sapphire_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sapphire_xgb_model.pkl",
+      "sha256": "4c5a95af90a252f400c3f5cc44af78a59fd4070c1c09440436ed2b498fb1339d",
+      "size": 1424998,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sapphire_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sapphire_xgb_model.pricing.json",
+      "sha256": "05a3af920a6edf566c6d2be5e98564cadbde644b86de6133bf47c5bed075d905",
+      "size": 715,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sapphire_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sceptre_price_dists.png",
+      "sha256": "b5a6655b3ef65266fdc6935487098cab6fa7607a31c170de4532dd72a2411b3e",
+      "size": 33107,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sceptre_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sceptre_scoring.json",
+      "sha256": "9710227b2f3b7c7a553fc0971f7e1bc5c5a1691736443aade394d95a9d4f7caf",
+      "size": 2027909,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sceptre_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sceptre_xgb_model.pkl",
+      "sha256": "28766189dcbaa898dba84602a870eb0cda5483687df29890bca113744a23a494",
+      "size": 4531790,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sceptre_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sceptre_xgb_model.pricing.json",
+      "sha256": "71495c0484ea36c74d1baa01fce7b30c634503f54eadf2b318ec612889308a8c",
+      "size": 716,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sceptre_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_es_only_price_dists.png",
+      "sha256": "26cbcbcc73df2a9511a86bee15c7b05452b632f9cc21ca5c1ef7567929ea25e2",
+      "size": 32253,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_es_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_es_only_scoring.json",
+      "sha256": "b1f6f294e2bd395f06878561befc9b21c82a3dd867817e5e09e5f310d1713910",
+      "size": 1663736,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_es_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_es_only_xgb_model.pkl",
+      "sha256": "372490113ad5ef19e62bd291ca72ecfecbbd05844ee4bc4b26070271c13bdc9d",
+      "size": 1459503,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_es_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_es_only_xgb_model.pricing.json",
+      "sha256": "ac647f642c2707bc75a1c198fa62cce1593bdc4e232524b8f546cbd8661f983e",
+      "size": 726,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_es_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_ev_only_price_dists.png",
+      "sha256": "f5203e39ba4542a26f01047a5a87c69af943e654d38c95e993701fe06dd9e50e",
+      "size": 32747,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_ev_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_ev_only_scoring.json",
+      "sha256": "7afb066dc59677679a205ad7ed92013f52a62b8be36d3c87284332b4b8034210",
+      "size": 1551083,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_ev_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_ev_only_xgb_model.pkl",
+      "sha256": "30367d156920e075073dbeae3b7331229d62f3e34e7e80795d75f5b702571352",
+      "size": 348338,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_ev_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_ev_only_xgb_model.pricing.json",
+      "sha256": "e8abed792576557e7852d781d5a80ff13392ec5132d247f1808da3929ed684db",
+      "size": 726,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_ev_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_only_price_dists.png",
+      "sha256": "775c9ea1cc5f8362842709b941497becaf6df5463c015c99bcb8eb517d35d18a",
+      "size": 33973,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_only_scoring.json",
+      "sha256": "2e5beee639a3dabdb713851417c667c9602945dc793f754c16188e2c0a0fc400",
+      "size": 2104211,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_only_xgb_model.pkl",
+      "sha256": "d80c4176e95bd6b9b147bfe844a09e4456f2abddbee260dcca6630a33da6e081",
+      "size": 1622459,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ar_only_xgb_model.pricing.json",
+      "sha256": "540f7d3979c2e581d143599815362f7b05afe45370782d933965860dbf8bf86e",
+      "size": 723,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ar_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ev_only_price_dists.png",
+      "sha256": "50a0c2b36569045d48c51c4fdae13d959134150cd951501359912fa733ff15bf",
+      "size": 34590,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ev_only_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ev_only_scoring.json",
+      "sha256": "3220e4c3ddbc1f66c12ff31cd90761b7938bbb4ffde41a424fa7720a1e472fd9",
+      "size": 1715311,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ev_only_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ev_only_xgb_model.pkl",
+      "sha256": "3ce84df05e3b2e1c407fe9764c757ad8d3176a92ec6c1923665fbfe8e9437331",
+      "size": 1464413,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ev_only_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/shield_ev_only_xgb_model.pricing.json",
+      "sha256": "acb885942eac2cf0b0c8dc8278f67ff5f2e204841ce572e8b54a33b3b20b8a2b",
+      "size": 723,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__shield_ev_only_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/spear_price_dists.png",
+      "sha256": "fabede86f0784a6016d02fd93fd625ea8e3fe63d81a4de8b705bfc031f64507f",
+      "size": 34707,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__spear_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/spear_scoring.json",
+      "sha256": "1afede7f61bc62dc04bc1a246dc7b44ecc6e310ac8033a2bb3f299ab2e1b1b26",
+      "size": 4549461,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__spear_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/spear_xgb_model.pkl",
+      "sha256": "d563b31581af0cc72f789781da04d84e8559057c9962d1dd0739b2d09596ca6d",
+      "size": 354956,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__spear_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/spear_xgb_model.pricing.json",
+      "sha256": "e067ac203fa21f643cba67f8bb2d2c89f672394a0d02dc062512e559613be2a5",
+      "size": 709,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__spear_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/staff_price_dists.png",
+      "sha256": "970a7b42d8d42fe929f3306911da2c65c50d17d760f4202bf201865dc27b4948",
+      "size": 32151,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__staff_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/staff_scoring.json",
+      "sha256": "d52da6ef4238a4cae257fa7774311ec092c98282c917780cb50041b7b31b4d65",
+      "size": 3354952,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__staff_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/staff_xgb_model.pkl",
+      "sha256": "8635287ec18f84d24f0945f60e874daba2d55576c59addd84037ef6b1ce74817",
+      "size": 1715587,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__staff_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/staff_xgb_model.pricing.json",
+      "sha256": "b838df7665719817ea3d65ba42ea528b69a993c934dec45ad56feb4ea136770d",
+      "size": 714,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__staff_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sword_one_hand_sword_price_dists.png",
+      "sha256": "00c4fe53d06bd22521514396035531e3e696a3ca63b90c0e58c4cd3ecc388405",
+      "size": 32527,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sword_one_hand_sword_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sword_one_hand_sword_scoring.json",
+      "sha256": "484280a63c6c605e23aad0e69c25ee827295189815a3c99abd0e074bf84d58f5",
+      "size": 2694015,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sword_one_hand_sword_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sword_one_hand_sword_xgb_model.pkl",
+      "sha256": "34fde5e0bf7d42be70a797eab2a8479a4b4b44616cdc67311dfe8b0fceb19150",
+      "size": 1448515,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sword_one_hand_sword_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sword_one_hand_sword_xgb_model.pricing.json",
+      "sha256": "33bf6235612948b0c443c49dba7d120d9e62bd32fda5cf3fd9fc82277f794703",
+      "size": 741,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sword_one_hand_sword_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sword_two_hand_sword_price_dists.png",
+      "sha256": "83c6be1b07b615f64e1475dfdf812e320ccb0e1849918258a18f97dc7c7f797b",
+      "size": 36120,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sword_two_hand_sword_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sword_two_hand_sword_scoring.json",
+      "sha256": "c8fd2e1d050a2afde118dacd2df19474f3e8a5c84d897b0f22e4a8acd9fcd8fe",
+      "size": 3589596,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sword_two_hand_sword_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sword_two_hand_sword_xgb_model.pkl",
+      "sha256": "72ec31009f7167d535b782caf27460e0db8e38b6102dd6d3af0754a056132bb7",
+      "size": 3711387,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sword_two_hand_sword_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/sword_two_hand_sword_xgb_model.pricing.json",
+      "sha256": "d106c18d404e9d3ef175d36d8bc0948d5ea99e89a0eb2a23de18ab2c8da15c40",
+      "size": 741,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__sword_two_hand_sword_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_abyss_price_dists.png",
+      "sha256": "07cf6ddd7284cd147a1f3aef50cd3a7b0f0a22a298dee795ae05b543774c66eb",
+      "size": 34870,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_abyss_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_abyss_scoring.json",
+      "sha256": "71f5d01557c2f6916e0167acd3c4d8095953bca83731bf231e36b782daa24521",
+      "size": 217199,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_abyss_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_abyss_xgb_model.pkl",
+      "sha256": "56d420dad8e771273b5d1c9e605d715ac1403f8664f487efa59398268120ae17",
+      "size": 900281,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_abyss_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_abyss_xgb_model.pricing.json",
+      "sha256": "63f71f7e74ea47434d8c5849ebcc30271c7c7424c0451f669bf64c3a497d42b0",
+      "size": 726,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_abyss_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_breach_price_dists.png",
+      "sha256": "1c2ae360bac2bbdcd75679fd5b272fc77df3eba74974c0bc2db13d33e7a9ced2",
+      "size": 37437,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_breach_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_breach_scoring.json",
+      "sha256": "2c441542d64201df6a481571df51de2308613d242ec43e99e6dff568e7dfa829",
+      "size": 306880,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_breach_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_breach_xgb_model.pkl",
+      "sha256": "cac78f2ef907aca52889bc12ae82eebf61dcd9b1e409ba36ae0e70d6ddf05858",
+      "size": 1065736,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_breach_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_breach_xgb_model.pricing.json",
+      "sha256": "69837d38e68f0e33b4ced132cd99af7d5af8985f4b7b1ee3a5f33dc46afe434b",
+      "size": 728,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_breach_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_delirium_price_dists.png",
+      "sha256": "a7a54a638eac7207aacbc785586e9257976c7038412984ef159b66253c93dda8",
+      "size": 38478,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_delirium_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_delirium_scoring.json",
+      "sha256": "738f04abf76b135c2a0c9109afbfcdc9971f8d76609639ce3fb722eb13a3ff50",
+      "size": 237923,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_delirium_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_delirium_xgb_model.pkl",
+      "sha256": "50d9089beac769438680ba9e98ec087fe958fc5c970bede642070dc69479e12e",
+      "size": 926658,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_delirium_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_delirium_xgb_model.pricing.json",
+      "sha256": "e25a7f42e4eef071dc3125dc746e764d9ffdd63c8d9c13d42111b07d286fd83b",
+      "size": 732,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_delirium_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_expedition_price_dists.png",
+      "sha256": "3d95541bebbdd7a830ce11d7aec6d6a379bf62282fb8f222c4a034a85c094168",
+      "size": 35142,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_expedition_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_expedition_scoring.json",
+      "sha256": "d1ed7b48e46fa64f86d324eace9b984310ad3b372680848b8b1f158af2876b1b",
+      "size": 333076,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_expedition_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_expedition_xgb_model.pkl",
+      "sha256": "320a94d847b33909bb5944130c8ccddfc1107cb82e5826b71c443dd1c1e12a53",
+      "size": 2199042,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_expedition_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_expedition_xgb_model.pricing.json",
+      "sha256": "2c3a92b17b5502e153d65bdd82b5b48f6fea5a82d94733f37dc0b250efb52118",
+      "size": 736,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_expedition_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_irradiated_price_dists.png",
+      "sha256": "c2ce0e01db5f85724abcda2d68c6f584981f9b216887fe751ff5e9d4a36ae0d1",
+      "size": 36892,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_irradiated_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_irradiated_scoring.json",
+      "sha256": "98bad693b35590c5d0d5f9ba1401a7bc9143fa5bfe6c2ee2f0173d3d1765393f",
+      "size": 308265,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_irradiated_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_irradiated_xgb_model.pkl",
+      "sha256": "8cec852e4c8d5c527cf04a5840e2f62a4a2966490187cf4e75f91d0cd10aae0a",
+      "size": 1083450,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_irradiated_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_irradiated_xgb_model.pricing.json",
+      "sha256": "8f2e2cb275745f05bf458fdb5807c47a58c0c01350582c90bd6c68c7345164af",
+      "size": 736,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_irradiated_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_overseer_price_dists.png",
+      "sha256": "012ec6259bbb70edd4bceed0739b6ebddfa5ac692ba5d6dbde044ef72509a662",
+      "size": 33676,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_overseer_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_overseer_scoring.json",
+      "sha256": "bcf1c408ef63d4f12f686efa082fe94b8767ca64427eb578fd5d3927b9cf7339",
+      "size": 307496,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_overseer_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_overseer_xgb_model.pkl",
+      "sha256": "017d138b624c782d651c43d475d1cb52802b71243f34aa576d5cf997d012cdf7",
+      "size": 986568,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_overseer_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_overseer_xgb_model.pricing.json",
+      "sha256": "6cc5eaefe9e372bcad5225378edef41eb46601f0e30b068e83cea24ca1fe7456",
+      "size": 732,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_overseer_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_ritual_price_dists.png",
+      "sha256": "9a903427d7c48545bf694f9007d989fabdf5e5d0567da810c02d0b7da81d2542",
+      "size": 33430,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_ritual_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_ritual_scoring.json",
+      "sha256": "f6658be1443c70b05614185a3ef59eecece4dfa77c9be3ab75ccff19d6da3f30",
+      "size": 230750,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_ritual_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_ritual_xgb_model.pkl",
+      "sha256": "13590cf577720c057178fa0dba5200c5fb73921eb94267fa9b3b0ed64a507980",
+      "size": 1999261,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_ritual_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_ritual_xgb_model.pricing.json",
+      "sha256": "de7277726a39f29aa015d00b7f3ecd0f71d8224af0ce8ec8ff9756b3fead47fb",
+      "size": 728,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_ritual_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_temple_price_dists.png",
+      "sha256": "9b293e9f25ffc6db65255d94989969fb986f7f0b3ba8706f2e56bff6784d98a4",
+      "size": 34683,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_temple_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_temple_scoring.json",
+      "sha256": "31920a318cf499a25e26e43f3ce6c04e269ad9b356906d727f55bcfae38fb4c8",
+      "size": 309568,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_temple_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_temple_xgb_model.pkl",
+      "sha256": "9880fcf96ca815cd1ad6deb627627ef2f13024aa09b8c1f1f039d350a6f797ad",
+      "size": 1200195,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_temple_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/tablet_temple_xgb_model.pricing.json",
+      "sha256": "e2a4c771ad818ab33f07918a6556a4d73d88a556313d9aeb74900c9249368360",
+      "size": 728,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__tablet_temple_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/talisman_price_dists.png",
+      "sha256": "fb9fbbeaf1cc5e93c794947950747d591ea493eee2e64c3fa070f0d4f3d8fe16",
+      "size": 32851,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__talisman_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/talisman_scoring.json",
+      "sha256": "814a211b94e79b78dda0a881dd3f073fc99337c00dc50991b3e5b887fa221c0e",
+      "size": 4086639,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__talisman_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/talisman_xgb_model.pkl",
+      "sha256": "c8a3e70457c8aed07364e9117db14646f100b25a38161b223abbf90e1e00bb03",
+      "size": 350041,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__talisman_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/talisman_xgb_model.pricing.json",
+      "sha256": "953de474f584e51c8c88a94f19a73feaed290d96c2fcadf2987dcd3f4b992132",
+      "size": 719,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__talisman_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_diamond_price_dists.png",
+      "sha256": "958bcd11690cde6bae1c0306e669c9edef5b94280ac85822b50e22f9af741126",
+      "size": 38821,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_diamond_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_diamond_scoring.json",
+      "sha256": "8f67f593796a44c940f55aad705c36da99a858bf4434cb6f03b00525495899ce",
+      "size": 116000,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_diamond_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_diamond_xgb_model.pkl",
+      "sha256": "0bb98f64f6e8725a172000fc78ee10d39effffe4f105792ec4fa841de77621a8",
+      "size": 858722,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_diamond_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_diamond_xgb_model.pricing.json",
+      "sha256": "021cea7380ecaa3e603273f120ae871c100941d89cfc4d8a3652640692318961",
+      "size": 733,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_diamond_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_emerald_price_dists.png",
+      "sha256": "424b3b8a909e22ae3a287c7d5785a9f8cbabfb28f874e74c5b452da801e3ba82",
+      "size": 35421,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_emerald_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_emerald_scoring.json",
+      "sha256": "3c5fb06b6b01f0bf908ae022986bae3960c698e99457b1e9f4fc8b6e89b572db",
+      "size": 342144,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_emerald_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_emerald_xgb_model.pkl",
+      "sha256": "5da6215cf4b89639cdc77c02dbaa0f54781d954a6ba37d923bfd162d2b8391dd",
+      "size": 839561,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_emerald_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_emerald_xgb_model.pricing.json",
+      "sha256": "eeba26f189c6a87acf6d3b5f059c90fc34c4e3dbdb2637dc09565adb14a18eca",
+      "size": 733,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_emerald_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_ruby_price_dists.png",
+      "sha256": "249580f443884f83a0a4caa4de104e24d6650a1c8da40f1f073bfa1ce5d5212b",
+      "size": 32514,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_ruby_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_ruby_scoring.json",
+      "sha256": "c7b1c349ec313f32d6115dae68256039b2fb6c019450c12e1f38af959d6219b8",
+      "size": 316899,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_ruby_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_ruby_xgb_model.pkl",
+      "sha256": "fe6b00de83e7d24f42c57595ae7c7481b5abeffcefe00f1588331598587ecd93",
+      "size": 1200725,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_ruby_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_ruby_xgb_model.pricing.json",
+      "sha256": "d5e233f13bd76d9b9cc6b3ba56eae0d2c6873ba1ccda405792bb620350a98460",
+      "size": 727,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_ruby_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_sapphire_price_dists.png",
+      "sha256": "a440a83bffb6048f2aa77a9bc7979bddc70cb6b537dc9fb5bf1618e18010da49",
+      "size": 38939,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_sapphire_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_sapphire_scoring.json",
+      "sha256": "f4178831cfc5731fe779a0fb97b09115303349e729bf95e371378fcfb110408e",
+      "size": 237273,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_sapphire_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_sapphire_xgb_model.pkl",
+      "sha256": "f2c3759c6d2375fb25409404116f048bef845edd00217d093641347fb9f6f2e7",
+      "size": 779737,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_sapphire_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/time-lost_sapphire_xgb_model.pricing.json",
+      "sha256": "11157db24899e4a6de77b3a6f0b0eacc2efc297634901683c9435834c0029a67",
+      "size": 735,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__time-lost_sapphire_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/trap_price_dists.png",
+      "sha256": "12e7f7be6af8f524a60cab6e65f72e5ef139ea903a0bc86e66c6d333af7f9a9f",
+      "size": 37302,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__trap_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/trap_scoring.json",
+      "sha256": "9687a2cfca3e5f3bd6d2ca7c3923b65785119d2f71ad7fb6dcded0b4ebb2da3d",
+      "size": 899936,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__trap_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/trap_xgb_model.pkl",
+      "sha256": "3370fea18df8e6defd68e73ad1846f8de1007cecbb42cefbd5900ecbe4b2afe3",
+      "size": 356082,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__trap_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/trap_xgb_model.pricing.json",
+      "sha256": "a1e2db7c18e4d14981a1f9279ca25731586993841cd4dce2a707010d8af6c546",
+      "size": 711,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__trap_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/wand_price_dists.png",
+      "sha256": "ea6b901143e34e5428119201e49b1812c500061a10218c31339081686762cd10",
+      "size": 31771,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__wand_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/wand_scoring.json",
+      "sha256": "495cc3e5ab9997a69d8ca50e33342d260f11fabddc2ad5863f4fa549a710ff5a",
+      "size": 2334490,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__wand_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/wand_xgb_model.pkl",
+      "sha256": "b06e6091198e4ee3ba256d5f40cbc4b6b025516d483db73825753b7e766c4907",
+      "size": 4061126,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__wand_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/wand_xgb_model.pricing.json",
+      "sha256": "1c8e173ce041b8eeb46604ffd8a071b5893226852647b11af2a8502a89b305bf",
+      "size": 707,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__wand_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t14_price_dists.png",
+      "sha256": "2c61153779a42f9bf92437b9cb2cee5c985589ce34ef8cbdd1715c9bc5ac8622",
+      "size": 37958,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t14_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t14_scoring.json",
+      "sha256": "2d09d76d6a8fcdb6ff455e2844557978b950529cf7ebbfccec68a5b7df5b6158",
+      "size": 289294,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t14_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t14_xgb_model.pkl",
+      "sha256": "c3d9a5d1e7960e4bc50d18c06664b7424f861816cfe77290c7355033664159d1",
+      "size": 1326639,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t14_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t14_xgb_model.pricing.json",
+      "sha256": "d4d4a039d240f915909977187e8fefd1f6bef8410d7e35624586b36c3a428a81",
+      "size": 726,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t14_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t15_price_dists.png",
+      "sha256": "30fb000252ffa02a4ed00dfb9ba17a16a3c74086c98a88add7c320b62af165e7",
+      "size": 32399,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t15_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t15_scoring.json",
+      "sha256": "3b814ababc7f068fa87fa77414da9e32fd47a121a9698d5b57743d367e9e8ed4",
+      "size": 337714,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t15_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t15_xgb_model.pkl",
+      "sha256": "4638a2c1e6bc419d51f05446fb967b7ff4957860e8ec8a5cad7494246b9583bb",
+      "size": 3183628,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t15_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t15_xgb_model.pricing.json",
+      "sha256": "d33fed5d89dc91009c518cdd6ee3b17f2bdf51f2faab39a818db31e720da2f23",
+      "size": 726,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t15_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t16_price_dists.png",
+      "sha256": "35abcd9e85abe45399847e2de81eab6a4ef8c76d16cd78ca6ea63d801d0c2fc3",
+      "size": 38898,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t16_price_dists.png"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t16_scoring.json",
+      "sha256": "08336ceb3cb9382c7d33228164822e181a222083a4a3f4a4d20f06d2958486f5",
+      "size": 225389,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t16_scoring.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t16_xgb_model.pkl",
+      "sha256": "93bf43a21f9a626e0bc6d4b2f6114569595c33fdb7f734285e5d8382f855369d",
+      "size": 1119566,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t16_xgb_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/super_models/waystone_t16_xgb_model.pricing.json",
+      "sha256": "3bd59a7ed21fc3c4efe1db8fb4308b29d742ad44801bbb5085ac6c56b0f22194",
+      "size": 726,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__super_models__waystone_t16_xgb_model.pricing.json"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/amulet_knn_model.pkl",
+      "sha256": "b604f390fce8dab304300b2b8e8029cf9fea552ea4830ffe90b9b017c31109a5",
+      "size": 52751977,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__amulet_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/belt_knn_model.pkl",
+      "sha256": "8c3d6bb4c9d1d68067369429faeba454b5c96fd32690df2f9c4bdaa82825d867",
+      "size": 32754009,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__belt_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/body_armour_all_three_knn_model.pkl",
+      "sha256": "b3f65edceeef5d41248c5bda6e0bb37520216fdfe1367575af5df332bffef7ae",
+      "size": 2596289,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__body_armour_all_three_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/body_armour_ar_es_only_knn_model.pkl",
+      "sha256": "261d0c81678a506abcd0021d087e4f034ea6736e3d60c2bc0a4e36ea77d01612",
+      "size": 23019497,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__body_armour_ar_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/body_armour_ar_ev_only_knn_model.pkl",
+      "sha256": "4a5ba8c07ff5d4bfa4f3a2e11f38f230735f89950fb71218da186661909afd36",
+      "size": 19849779,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__body_armour_ar_ev_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/body_armour_ar_only_knn_model.pkl",
+      "sha256": "18613df3f58ba1d2e714220b1c02f0afe19ac791b67b98b83befbc7c2863f1d0",
+      "size": 25800642,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__body_armour_ar_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/body_armour_es_only_knn_model.pkl",
+      "sha256": "700e2aecd80dc78057e12c3d0e561be7e425b94385b4a87829bacb1d8b1cbfd2",
+      "size": 25690852,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__body_armour_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/body_armour_ev_es_only_knn_model.pkl",
+      "sha256": "a068d0a5a8d1280bea2cf325f54ae6140bb2375b957414079c766afe296799ae",
+      "size": 19300127,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__body_armour_ev_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/body_armour_ev_only_knn_model.pkl",
+      "sha256": "b3ccc6bc6c7f315861d488ab8a453eb7ec06363863e8ced872fd076be0ac965d",
+      "size": 24902315,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__body_armour_ev_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/boots_ar_es_only_knn_model.pkl",
+      "sha256": "9600f8b1597ed2732e0b2cf824a25765eca549b5339f4ee937f79a1c404c5227",
+      "size": 8710618,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__boots_ar_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/boots_ar_ev_only_knn_model.pkl",
+      "sha256": "11eeda890cddf92d05294515d9ac557cad85ee00f750a265f199cb98a58e8361",
+      "size": 9054120,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__boots_ar_ev_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/boots_ar_only_knn_model.pkl",
+      "sha256": "f66eb2db85d98cc4567fd07e2828292a69f625b4dd4f5a983c342d1a247c6c4e",
+      "size": 10084828,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__boots_ar_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/boots_es_only_knn_model.pkl",
+      "sha256": "d0efa2384abe40dd2114d209379fa6870ef4c0aeb93f1109db1329df0c8f67e6",
+      "size": 10096275,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__boots_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/boots_ev_es_only_knn_model.pkl",
+      "sha256": "a19550748e3977af0ae2843ea9f604cf923bcf5ab88da8b9348f4c3fdcc23040",
+      "size": 10582805,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__boots_ev_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/boots_ev_only_knn_model.pkl",
+      "sha256": "bd1047dfb1d3c913a75f6d2032cbbf42530d38807349d30cdd0583382a461537",
+      "size": 11400380,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__boots_ev_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/bow_knn_model.pkl",
+      "sha256": "3aac01cfe64061946da5355e2515c4eb4a14c284df9f0eaa2b61fc09fcc9e36e",
+      "size": 20531294,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__bow_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/buckler_ev_only_knn_model.pkl",
+      "sha256": "adbf1c1809a05e1c8301a10104171ce9e9618ec3905a93fed034941bc2685b0a",
+      "size": 6204300,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__buckler_ev_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/crossbow_knn_model.pkl",
+      "sha256": "3ad397c6cfd8911cb9476243ef3051e3dc5d20ff1e1c903da464796763ed1c7d",
+      "size": 18828329,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__crossbow_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/dagger_knn_model.pkl",
+      "sha256": "a03153973ff8727fc9dc3c499aaaa8d5fafa9e52ec57b0bdcc9d3d9ad9e97fd8",
+      "size": 14657695,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__dagger_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/diamond_knn_model.pkl",
+      "sha256": "566b37f139f31e19acb3e03e5352f23823a93217adb63f9432c466a4904f83dc",
+      "size": 4300308,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__diamond_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/emerald_knn_model.pkl",
+      "sha256": "7188ba7a68bc48de8f81c2dc9dfd4fb359fc26564589c167366cf23a264a22cc",
+      "size": 2518962,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__emerald_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/focus_es_only_knn_model.pkl",
+      "sha256": "67c6b82dbb56643ba18dd5a179111a7c6ba42b5cf20684883487ed0df8b0dd44",
+      "size": 9874929,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__focus_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/gloves_ar_es_only_knn_model.pkl",
+      "sha256": "7f38cef9e22cb2cbb488a130977676f8912417331c8876b1da770cbe48b2196d",
+      "size": 13264994,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__gloves_ar_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/gloves_ar_ev_only_knn_model.pkl",
+      "sha256": "771e8a605935a3558366c727708c455b14e93ab12936756490c9825664dccda1",
+      "size": 18699489,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__gloves_ar_ev_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/gloves_ar_only_knn_model.pkl",
+      "sha256": "958e203dc7983c1027e18d7a1382b58813130afac2ec692f66e5601089d9b10d",
+      "size": 17745810,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__gloves_ar_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/gloves_es_only_knn_model.pkl",
+      "sha256": "6a0d0f9de9385d0eece0e9b199bcf5356060e4b3bcc36e932615201d91640e7b",
+      "size": 17614012,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__gloves_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/gloves_ev_es_only_knn_model.pkl",
+      "sha256": "38b46570566f71f70e8343ef6c942f72b23ebc1fd768f49bf8ed7062362c3e0e",
+      "size": 18379491,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__gloves_ev_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/gloves_ev_only_knn_model.pkl",
+      "sha256": "9bbd62d2e76a78b240b8658b02dca6e573b63e747196f4ca49f0014e264343c9",
+      "size": 17980272,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__gloves_ev_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/helmet_ar_es_only_knn_model.pkl",
+      "sha256": "9030804ed72100290396fec48d704dff3bddf423f4e00c437fda64032ab98530",
+      "size": 11058282,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__helmet_ar_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/helmet_ar_ev_only_knn_model.pkl",
+      "sha256": "2152edef35e72c09cca45ecba8c2406a14326f5c676f275ebd6b7e2fd163e6fa",
+      "size": 13051489,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__helmet_ar_ev_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/helmet_ar_only_knn_model.pkl",
+      "sha256": "e1e0bf43dc6854688d0e38e039401df2876f96c3f703c7de1e2475b83b28f44e",
+      "size": 14716251,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__helmet_ar_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/helmet_es_only_knn_model.pkl",
+      "sha256": "75b1ab32f9b9e875a0813d8ee5bf831e39232633ed60ce3a1d2784958d9c7b7e",
+      "size": 15867988,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__helmet_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/helmet_ev_es_only_knn_model.pkl",
+      "sha256": "1ac8f8fa46899789de931a890da2b9e1270b4ffa37fa9bec5a68f6cc24a50ff8",
+      "size": 13137022,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__helmet_ev_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/helmet_ev_only_knn_model.pkl",
+      "sha256": "d7d48add2145424ab9d5326bba1df53738c1504cdaefc448616e63ee67b97fce",
+      "size": 18686792,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__helmet_ev_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/mace_one_hand_mace_knn_model.pkl",
+      "sha256": "bd062f99869e3c67b8e78cbf15e989c3b5f0e59e770c21d9d8c74c1d638572cd",
+      "size": 15824414,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__mace_one_hand_mace_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/mace_two_hand_mace_knn_model.pkl",
+      "sha256": "733c03bc67f69e5b3cc6645aac6ae04967e2ee6a86aaa3734480f188aeb8c027",
+      "size": 19822240,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__mace_two_hand_mace_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/quarterstaff_knn_model.pkl",
+      "sha256": "07e0f770b8c9fc5c92a5430d5f24d337525e6cd3e40cd9081ab96e2f13ba98c6",
+      "size": 22309153,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__quarterstaff_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/quiver_knn_model.pkl",
+      "sha256": "c853f6e4d659f134fe0dd56fdddd2de98348431d82810823524aefd1f60be0b7",
+      "size": 10245722,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__quiver_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/ring_knn_model.pkl",
+      "sha256": "48f4376b09426b3f0331b4322b7a9d70371b3ef6940605112bdfb59fba6a1d88",
+      "size": 40491844,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__ring_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/ruby_knn_model.pkl",
+      "sha256": "04e6868b0cd1b9f7288a26f5cd92769088aabd009b44da23869d70f71ffe8bf2",
+      "size": 1893249,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__ruby_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/sapphire_knn_model.pkl",
+      "sha256": "9479a40ead0088de20dba37dffeb25b48dac33128553e131eee2c625c09c85b0",
+      "size": 2280132,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__sapphire_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/sceptre_knn_model.pkl",
+      "sha256": "1c6e34e27ccf5f5061a1d62b2b334b57c4d36eb6071bb8405ddc01a17a31e5e9",
+      "size": 6511358,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__sceptre_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/shield_ar_es_only_knn_model.pkl",
+      "sha256": "45041334f165b32462af0f0bf7898beae6fb30125e3d2fd03333fd4c53e92b7a",
+      "size": 7622431,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__shield_ar_es_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/shield_ar_ev_only_knn_model.pkl",
+      "sha256": "f16deb4a70e50087e83b6246d5fd8d0efcb15ae92e5f985a8928db17a9178475",
+      "size": 7061679,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__shield_ar_ev_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/shield_ar_only_knn_model.pkl",
+      "sha256": "a0fc7016b82b0237f433d0b8eb1b909cef25960ab177821d6efeceb53c4eee0d",
+      "size": 9333624,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__shield_ar_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/shield_ev_only_knn_model.pkl",
+      "sha256": "e5182cf423aebaec857721548689bbdab31357c05ac8ec55978090852fa86a76",
+      "size": 7603748,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__shield_ev_only_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/spear_knn_model.pkl",
+      "sha256": "4b2d5eb1a9618a7f31c5ab97c46abe3b647dda7a9f800f28d39638a2ceebd258",
+      "size": 24344481,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__spear_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/staff_knn_model.pkl",
+      "sha256": "78c86421d60cbef2aa9619e351e8b087f9238c50005f89450a0ea5cda4632d22",
+      "size": 16696280,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__staff_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/sword_one_hand_sword_knn_model.pkl",
+      "sha256": "a55614ce660190bfda6a4a9866d9ab648458ed73452b0a481e59b24a05e0a911",
+      "size": 13909597,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__sword_one_hand_sword_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/sword_two_hand_sword_knn_model.pkl",
+      "sha256": "e07c8a85d3ba1f99101568a2fd0588e4104c88322b134e5d72dc20665c3884bc",
+      "size": 19135330,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__sword_two_hand_sword_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/tablet_abyss_knn_model.pkl",
+      "sha256": "bcaf9aafe08b4ec39f524827bb3028bf8d7562dddf2f9172d0f7226e8b31f311",
+      "size": 546705,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__tablet_abyss_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/tablet_breach_knn_model.pkl",
+      "sha256": "c38582893ebf285183b29325ce13abdefcf44b51d51c3a00254d9ba701654f46",
+      "size": 775915,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__tablet_breach_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/tablet_delirium_knn_model.pkl",
+      "sha256": "ad7bcdee3abb9f707b2c688ca63939c6fd0e3d7f08bd3c0260f47ff0deec6213",
+      "size": 599252,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__tablet_delirium_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/tablet_expedition_knn_model.pkl",
+      "sha256": "b507293b12a9f4c6987c6c0aa798cf7136803c4096bc712c73d719f3e79b392a",
+      "size": 1050860,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__tablet_expedition_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/tablet_irradiated_knn_model.pkl",
+      "sha256": "480dfed96632d0942003a925c9e74f1e9a577be20be97c61e8525c66bce3c09f",
+      "size": 627555,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__tablet_irradiated_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/tablet_overseer_knn_model.pkl",
+      "sha256": "74abdfb75f50b7f7ee16ec9ef079e784c30737243364d7b4d17a5e2e30dbf32c",
+      "size": 829778,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__tablet_overseer_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/tablet_ritual_knn_model.pkl",
+      "sha256": "f8ba8904c6bb8aeea63ee7419c7b253f413f65b08756abbc5d67449a5cbf1f69",
+      "size": 609335,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__tablet_ritual_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/tablet_temple_knn_model.pkl",
+      "sha256": "b84df0f93da7527ae6e4278113046bcb406523f5e84a03a0e9b116a4c8562efb",
+      "size": 778596,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__tablet_temple_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/talisman_knn_model.pkl",
+      "sha256": "aca93683f0f229f081e1e74c4d3c57e248f81de46c11d287ffa479b987b42d42",
+      "size": 22394609,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__talisman_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/time-lost_diamond_knn_model.pkl",
+      "sha256": "7dc37b76005e2206e76741e6e1d162c05e90c2ed8e0b0553c22b8be6fe748cb3",
+      "size": 1360116,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__time-lost_diamond_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/time-lost_emerald_knn_model.pkl",
+      "sha256": "095a12899a05bda6cf2dcb86322549d157653becdaebd5ef8c42147eb3c59106",
+      "size": 2476160,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__time-lost_emerald_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/time-lost_ruby_knn_model.pkl",
+      "sha256": "2863fdfbb90cf883b13bbb0d05d68980d12bc368603e76dc9d146deafa2b9da4",
+      "size": 1724536,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__time-lost_ruby_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/time-lost_sapphire_knn_model.pkl",
+      "sha256": "8188d4a933a4733fb67bd1a367ba26688d3289c07ac0bdd3d48bf1c6c64d6e5b",
+      "size": 1350984,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__time-lost_sapphire_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/trap_knn_model.pkl",
+      "sha256": "73e0f30756dceaec33c534b97b0a00725b021d2c173886eb8793a9b8d156da3a",
+      "size": 3307399,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__trap_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/wand_knn_model.pkl",
+      "sha256": "7d34067976158560ecec9859c0148199eb67e8701bb3b5f5cf62116b039a4ec1",
+      "size": 11491496,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__wand_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/waystone_t14_knn_model.pkl",
+      "sha256": "04c23c8cefb89daeb12bccb8b435d7bf653605d22742a738ef1c88f732de6d88",
+      "size": 901065,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__waystone_t14_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/waystone_t15_knn_model.pkl",
+      "sha256": "7997bb90c454910daf0ae9ce484784525b6cddab1d03c34fd488f999406a30f4",
+      "size": 1024528,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__waystone_t15_knn_model.pkl"
+    },
+    {
+      "name": "model_sets",
+      "path": "conquerors-of-wraeclast/unsuper_models/waystone_t16_knn_model.pkl",
+      "sha256": "a307e8c2b3428ab708f8195697e9d6ca0b95ab2f3c673de7801b67ec464f4717",
+      "size": 676936,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/conquerors-of-wraeclast__unsuper_models__waystone_t16_knn_model.pkl"
+    }
+  ],
+  "build": {
+    "generated_at": "2026-12-29T00:32:55Z",
+    "payload_bytes": 1212320469
+  },
+  "mobile_pack": {
+    "version": "1.0.7",
+    "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/stashsage-mobile-pack-1.0.7.zip",
+    "sha256": "53467866ad6bd856fe0f64c9e12b2b0a02cbcf10a8017940d6c24dd63543598e",
+    "size": 40239722
+  },
+  "platforms": {
+    "linux": {
+      "kind": "browser-download",
+      "sha256": "ae2e9413f1b3dbb23cc8cb1dd76ff00a079695048c76b1f965f0bf5b2f3a9bb8",
+      "size": 1012870314,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/StashSageLinux.zip"
+    },
+    "windows": {
+      "kind": "portable-zip",
+      "sha256": "da5dc103fe06c342664fe8b8e694bc70a6996d2ff1a9c2f3e53bcff1a0fe1946",
+      "size": 477515820,
+      "url": "https://github.com/rheinze08/StashSage/releases/download/v1.0.7/StashSageWindows.zip"
+    }
+  },
+  "schema_version": 1
+}
