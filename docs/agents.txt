@@ -1,0 +1,124 @@
+---
+name: use-stashsage
+description: Price rare Path of Exile 2 items and control Sold! on your owner's desktop.
+---
+
+# Use StashSage for your owner
+
+StashSage is a free Path of Exile 2 price checker. Its machine-learning models
+estimate the value of rare items from live trade listings.
+
+## Ask your owner to request a hosted pricing key
+
+1. Join the StashSage Discord at https://discord.gg/k58TnRgFPb.
+2. In the server's member list, open the StashSage Serve bot's profile and
+   choose Message. Keep both commands in that private DM and out of public channels.
+3. Send `!apikey request <project name> - <use>`. The whole description after
+   `!apikey request` must be 10-300 characters.
+4. Keep the request number and leave DMs enabled while an administrator reviews
+   the request manually. Send `!apikey status` in the same DM to check progress.
+   Pending requests expire after seven days.
+5. If approved, the bot sends the API key privately. Save the key as a
+   server-side secret. The bot shows it only once.
+6. Keys expire after the lifetime chosen at request time (7, 30, or 90
+   days). Renew the same key in the same DM with `!apikey renew [7|30|90]`
+   (30 days when omitted): the extension runs from the current expiry, or
+   from now if the key already lapsed, and the key itself does not change,
+   so integrations keep working. Revoked keys cannot be renewed. Send
+   `!apikey status` to see the current expiry.
+
+## Price an item with the hosted API
+
+The hosted API's base URL is https://stashsage-serve.fly.dev. Use it as
+`$STASHSAGE_API_URL`. Send either `X-API-Key: <hosted-api-key>` or
+`Authorization: Bearer <hosted-api-key>` on every request.
+
+The old address (https://datawiseguysllc.pythonanywhere.com) closed on
+November 29, 2026. Please use the new address.
+
+1. `GET /leagues` takes no request body. Read `leagues` for the installed
+   league IDs and `default_league` for the server's default.
+2. `POST /predict` takes JSON with the full item text copied in game. Supply an
+   installed league ID as shown below or omit `league` to use the default.
+
+   {"item_text": "<full copied item text>", "league": "<installed league ID>"}
+
+3. Read `xgb.predictions.xgb` for the estimate in exalts and `knn.neighbors`
+   for the comparable listings.
+
+The limit is 30 prediction requests per 60 seconds per key, shared by
+`/predict` and `/predict-gui`. On HTTP 429, wait for the delay in `Retry-After`.
+
+Full hosted API reference
+https://rheinze08.github.io/StashSage/#api-docs
+
+## Control the owner's desktop app
+
+The desktop app is the controller: it holds the owner's watches and history,
+and it can price items with its own models. Ask your owner to:
+
+1. Open the API section in the desktop app, switch access on, and choose which
+   doors are open: item pricing, Sold! control, or both. The owner copies
+   the desktop access token there (and can regenerate it at any time, which
+   invalidates the old one).
+2. Run this once on the PC so the desktop gets a private HTTPS address.
+   Tailscale must be installed and signed in to the same account on the PC
+   and on your runner:
+
+   tailscale serve --bg --https=10000 http://127.0.0.1:5006
+
+3. Give you the HTTPS desktop URL (ending in `:10000`) and the desktop access
+   token, in your secure connection settings.
+
+Keep the PC awake with StashSage running. Send
+`Authorization: Bearer <desktop-access-token>` (or `X-API-Key: <token>`) to the
+desktop URL. A door that is off in the API section answers with a clear
+disabled error. If your runner is on the same PC as the app,
+http://127.0.0.1:5006 works directly, without Tailscale.
+
+With the pricing door open, `POST /predict` and `POST /predict-gui` price an
+item with the desktop's models, in exactly the hosted API's request and
+response shape. With the Sold! door open, the `/stash` endpoints create
+and control watches and read listing history.
+
+Connection setup and desktop API reference
+https://rheinze08.github.io/StashSage/#setup-agent-guide
+https://rheinze08.github.io/StashSage/#desktop-api
+
+## Desktop MCP tools register
+
+When desktop API access is enabled on the owner's PC, StashSage exposes a Model
+Context Protocol (MCP) JSON-RPC 2.0 Streamable HTTP register on the same
+listener:
+
+- Tailscale Serve endpoint (from another device on the same tailnet, after the
+  owner runs `tailscale serve --bg --https=10000 http://127.0.0.1:5006`):
+  `POST https://<machine>.<tailnet>.ts.net:10000/mcp`
+- Local endpoint (on the same PC):
+  `POST http://127.0.0.1:5006/mcp`
+- Authentication: send `Authorization: Bearer <desktop-access-token>` (or
+  `X-API-Key: <desktop-access-token>`) on every request. Unauthenticated
+  requests return HTTP 401.
+- Protocol surface: JSON-RPC 2.0 methods `initialize`, `ping`, `tools/list`,
+  and `tools/call` (supported `protocolVersion` values: `2025-06-18`,
+  `2025-03-26`, `2024-11-05`). Per-door toggles in the desktop app's API
+  section gate tool execution (`Item pricing` gates `predict`; `Sold!` gates
+  the other eight tools; if both doors are off, `/mcp` returns HTTP 403).
+
+Tools returned by `tools/list` and callable via `tools/call`:
+
+- `start_scrape` — Start a StashScrape on the desktop using locked desktop settings (username, listing type, wait between searches, save folder) for the selected categories. Arguments: `{"categories": ["<category>", ...]}` (`categories` required, non-empty array; Sold! door).
+- `arm_watch` — Arm the Sold! watch session on the desktop and begin baseline/sale detection. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+- `disarm_watch` — Disarm the active Sold! watch session on the desktop. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+- `get_status` — Get current Sold! watch session status, StashScrape status, sales this session, last pull time, and available categories. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+- `get_session_sales` — Get Sold! session totals, session history, and confirmed `listing_sold` events. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+- `predict` — Price a copied rare Path of Exile 2 item using the desktop's active model set (same surface as local `POST /predict`). Arguments: `{"item_text": "<copied item text>", "league": "<optional active league>"}` (`item_text` required; Item pricing door).
+- `list_watches` — List saved StashWatch configurations on the desktop. Arguments: `{}` (Sold! door).
+- `check_watch` — Trigger an immediate StashWatch poll on the desktop. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+- `get_listings` — Get currently visible listings from the desktop StashWatch store. Arguments: `{"watch_id": "<optional saved watch ID>"}` (Sold! door).
+
+## Companion apps
+
+A phone connects to the same desktop URL today through its browser, or
+through the Android app's desktop mode — same token, same doors. Dedicated
+native companion apps for Android and iPhone are in development.
